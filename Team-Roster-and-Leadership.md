@@ -1,5 +1,4 @@
 Welcome to the Team-Roster wiki!
-
 Student Leadership
 | Name            | NetID  | Position             |
 | --------------- | ------ | -------------------- |
