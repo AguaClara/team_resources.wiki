@@ -11,7 +11,7 @@
 |Mon 2/5| **Monday Night Class:** ProCoDA Training and New Member Orientation| |
 |Fri 2/9| |[ProCoDA Training](https://confluence.cornell.edu/display/AGUACLARA/ProCoDA+Training) Due and Detailed Task List/Task Map in Github Due|
 |Mon 2/12| **Monday Night Class:** Python and Fabrication Training and New Member Orientation| |
-|Fri 2/16| |[Python Training (Be sure to do the Atom Installation prior to attempting the interactive tutorial)](https://github.com/AguaClara/aguaclara_tutorial/) Due and Fabrication Training Due|
+|Fri 2/16| |[Python Training](https://github.com/AguaClara/aguaclara_tutorial/) Due (Be sure to do the [Atom Installation](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation) prior to attempting the interactive tutorial) and Fabrication Training Due|
 |Sat 2/17 - Tues 2/20 | **February Break No Class**| |
 |Mon 2/26| **Monday Night Class:** Technical Writing, How to Give a Presentation, and New Member Bonding||
 |Fri 3/2| |Feedback Form 1 Due|
