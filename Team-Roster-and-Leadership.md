@@ -36,71 +36,71 @@ Subteam Leads bolded
 | Connor Li             |   cl852    | AIDE Draw         |        |
 | Corson Chao           |  cac468     |  Horizontal Filtration        |        |
 | Cynthia Chan          |   Cc2467    |  AIDE Design        |        |
-| Desiree Sausele       |       |  Fluoride        |        |
-| Dylan Chiu            |       | AIDE API         |        |
-| **Dylan Vu**          |       | StaRS Filter Theory         |        |
-| Eldor Bekpulatov      |       |  AIDE GUI        |        |
-| Emma Sung             |       |  AIDE Draw        |        |
-| Eric Dalpe            |       |  AIDE Draw        |        |
-| Erica Marroquin       |       |  1 L/s        |        |
-| **Felix Yang**        |       |  HFFV        |        |
-| **Fletcher Chapin**   |       |  AIDE Design        |        |
-| Gabrielle Peralta     |       |  AIDE Draw        |        |
-| **Giancarlo Pacenza** |       |  POST        |        |
-| Hannah Si             |       |  Sensor Development        |        |
-| **Helen Hsu**         |       |  Public Relations        |        |
-| Ian Cullings          |       |  UASB        |        |
-| Isa Kaminsky          |       | Public Relations         |        |
-| Jacqueline Dokko      |       | Filter Constrictions         |        |
-| Jennifer Jackson      |       | UASB         |        |
-| Jenny Chan            |       | Investments         |        |
-| Jillian Whiting       |       | Trickling Filter         |        |
-| **Jonathan Harris**   |       | Filter Constrictions         |        |
-| **Jonathan Tsang**    |       | Investments         |        |
-| Julia Timko           |       | HFFV         |        |
-| Jun Sung Byun         |       | WKM          |        |
-| Justin Conneely       |       | HRS         |        |
-| Kanha Matai           |       | High G Flocculation         |        |
-| Karan Newatia         |       |  AIDE Document        |        |
-| Kevin Sarmiento       |       | Investments         |        |
-| Liz Cantlebary        |       |  StaRS Filter Theory        |        |
-| **Lois Lee**          |       |  Sensor Development        |        |
-| Madeleine Lee         |       |  Public Relations        |        |
-| Madeline Garell       |       |  AIDE Draw        |        |
-| **Maile McCann**      |       |  Ram Pump        |        |
-| **Matan Presberg**    |       |  AIDE API        |        |
-| **Matt Cimini**       |       |  AIDE Draw        |        |
-| Medhavi Gandhi        |       |  Floc App        |        |
-| Mehrin Selimgir       |       |  High G Flocculation        |        |
-| Melanie Lim           |       |  AIDE Draw        |        |
-| **Michael Zarecor**   |       |  HRS        |        |
-| Nathan Bala           |       | POST         |        |
-| Oliver Leung          |       | AIDE Document         |        |
-| Peter McGurk          |       | HAKFSM         |        |
-| Philip Akpan          |       | Fluoride         |        |
-| Rosie Krasnoff        |       | Trickling Filter         |        |
-| **Roswell Lo**        |       |  High G Flocculation        |        |
-| Ryan Kannanaikal      |       | Floc App         |        |
-| Samba Sowe            |       | HAKFSM         |        |
-| Shaima Parveen        |       |  POST        |        |
-| Shirley Chen          |       |    POST      |        |
-| Shiyao Sun            |       | AIDE Draw         |        |
-| Shoshana Swell        |       | Public Relations         |        |
-| Shuo Han              |       | Floc App         |        |
-| Sneha Kumar           |       | POST         |        |
-| Sneha Sharma          |       | HRS         |        |
-| Srilekha Vangavolu    |       |  Sensor Development        |        |
-| Stacy Wei             |       |   POST       |        |
-| Steven Lopez          |       | Ram Pump         |        |
-| **Sung Min Kim**      |       | 1 L/s         |        |
-| Thomas Bradford       |       | Filter Constrictions         |        |
-| Tigran Mehrabyan      |       |  Fluoride        |        |
-| **Vanessa Qi**        |       | HAKFSM         |        |
-| **Victoria Zhang**    |       |  Fluoride        |        |
-| Will Lopez            |       | Ram Pump         |        |
-| Yeonjin Yun           |       |  Contact Chamber        |        |
-| Yilin Lu              |       |  AIDE Document        |        |
-| **Yuhao Du**          |       | 2 Stage CARfHAR         |        |
-| **Zac Chen**          |       |  UASB        |        |
-| Zhen Xiao             |       |  Floc App        |        |
-| Zoe Maisel            |       |  AIDE Design        |        
+| Desiree Sausele       |  djs469     |  Fluoride        |        |
+| Dylan Chiu            |   dtc66    | AIDE API         |        |
+| **Dylan Vu**          |   dv236    | StaRS Filter Theory         |        |
+| Eldor Bekpulatov      |   eb654    |  AIDE GUI        |        |
+| Emma Sung             |   hs699    |  AIDE Draw        |        |
+| Eric Dalpe            |   ed422    |  AIDE Draw        |        |
+| Erica Marroquin       |  Em628     |  1 L/s        |        |
+| **Felix Yang**        |   fyy2    |  HFFV        |        |
+| **Fletcher Chapin**   |   ftc22    |  AIDE Design        |        |
+| Gabrielle Peralta     |   gp275    |  AIDE Draw        |        |
+| **Giancarlo Pacenza** |   gap75    |  POST        |        |
+| Hannah Si             |   hs649    |  Sensor Development        |        |
+| **Helen Hsu**         |    hh464   |  Public Relations        |        |
+| Ian Cullings          |  idc25     |  UASB        |        |
+| Isa Kaminsky          |   imk28    | Public Relations         |        |
+| Jacqueline Dokko      |   Jmd475    | Filter Constrictions         |        |
+| Jennifer Jackson      |    Jkj46   | UASB         |        |
+| Jenny Chan            |  Jc2764     | Investments         |        |
+| Jillian Whiting       |   jpw236    | Trickling Filter         |        |
+| **Jonathan Harris**   |  Jdh345     | Filter Constrictions         |        |
+| **Jonathan Tsang**    |   jct259    | Investments         |        |
+| Julia Timko           |   jt663    | HFFV         |        |
+| Jun Sung Byun         |  Jb2294     | WKM          |        |
+| Justin Conneely       |   jtc284    | HRS         |        |
+| Kanha Matai           | km694      | High G Flocculation         |        |
+| Karan Newatia         |  kn348     |  AIDE Document        |        |
+| Kevin Sarmiento       |   Ks2255    | Investments         |        |
+| Liz Cantlebary        |   elc227    |  StaRS Filter Theory        |        |
+| **Lois Lee**          |  ll556     |  Sensor Development        |        |
+| Madeleine Lee         |   ml895    |  Public Relations        |        |
+| Madeline Garell       |  mpg95     |  AIDE Draw        |        |
+| **Maile McCann**      |   mm2498    |  Ram Pump        |        |
+| **Matan Presberg**    |  mgp64     |  AIDE API        |        |
+| **Matt Cimini**       |   mhc92    |  AIDE Draw        |        |
+| Medhavi Gandhi        |   Mg2252    |  Floc App        |        |
+| Mehrin Selimgir       |   ms3442    |  High G Flocculation        |        |
+| Melanie Lim           |  ml876     |  AIDE Draw        |        |
+| **Michael Zarecor**   |  mnz8     |  HRS        |        |
+| Nathan Bala           |   nb378    | POST         |        |
+| Oliver Leung          |   oal22    | AIDE Document         |        |
+| Peter McGurk          |  pjm326     | HAKFSM         |        |
+| Philip Akpan          |    pa328   | Fluoride         |        |
+| Rosie Krasnoff        |  rkk57     | Trickling Filter         |        |
+| **Roswell Lo**        |  rl732     |  High G Flocculation        |        |
+| Ryan Kannanaikal      |   rk635    | Floc App         |        |
+| Samba Sowe            |   sas587    | HAKFSM         |        |
+| Shaima Parveen        |  sp822     |  POST        |        |
+| Shirley Chen          |  sc2552     |    POST      |        |
+| Shiyao Sun            |  ss2567     | AIDE Draw         |        |
+| Shoshana Swell        |  ses372     | Public Relations         |        |
+| Shuo Han              |   sh2439    | Floc App         |        |
+| Sneha Kumar           |  sk2279     | POST         |        |
+| Sneha Sharma          | ss3257      | HRS         |        |
+| Srilekha Vangavolu    |   sv397    |  Sensor Development        |        |
+| Stacy Wei             |  sw653     |   POST       |        |
+| Steven Lopez          |  sl2297     | Ram Pump         |        |
+| **Sung Min Kim**      |   sk2795    | 1 L/s         |        |
+| Thomas Bradford       |   tsb49    | Filter Constrictions         |        |
+| Tigran Mehrabyan      | tm545      |  Fluoride        |        |
+| **Vanessa Qi**        |  Zq33     | HAKFSM         |        |
+| **Victoria Zhang**    |  vxz3     |  Fluoride        |        |
+| Will Lopez            |  wml43     | Ram Pump         |        |
+| Yeonjin Yun           | yy374      |  Contact Chamber        |        |
+| Yilin Lu              | yl668      |  AIDE Document        |        |
+| **Yuhao Du**          |  yd342     | 2 Stage CARfHAR         |        |
+| **Zac Chen**          |  zc76     |  UASB        |        |
+| Zhen Xiao             | Zx36      |  Floc App        |        |
+| Zoe Maisel            | zam7      |  AIDE Design        |        
