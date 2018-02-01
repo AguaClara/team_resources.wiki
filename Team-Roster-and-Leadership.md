@@ -1,5 +1,3 @@
-Welcome to the Team-Roster wiki!
-Student Leadership
 | Name            | NetID  | Position             |
 | --------------- | ------ | -------------------- |
 | Janak Shah      | jhs373 | Team Lead            |
