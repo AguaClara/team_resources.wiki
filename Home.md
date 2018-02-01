@@ -1,0 +1,1 @@
+Welcome to the AguaClara Team Resources Wiki! You'll be able to find important documents like the Syllabus and Team Roster here.
