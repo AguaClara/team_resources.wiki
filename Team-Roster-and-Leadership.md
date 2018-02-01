@@ -11,7 +11,6 @@
 | Tanvi Naidu     | tn263  | Particle Removal RA  |
 | Zoe Maisel      | zam7   | Wastewater RA        |
 
-Subteam Leads bolded
 | Name                  | NetID | Subteam  | Course |
 | --------------------- | ----- | -------- | ------ |
 | **Aadil Bhatti**      | azb7  | AIDE API |        |
