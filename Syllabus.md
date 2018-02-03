@@ -9,7 +9,7 @@
 |Wed 1/31| Lab Tour, Hollister B60, 1:25 or 2:55 PM. Meet with your research advisor and begin team work! Research: [How Water Flows through the Plant](https://docs.google.com/presentation/d/1G2VXNo4ejddhECvrtEYv7FmmosF5WOBDWIksx0DuVLo/edit), Team Work ||
 |Fri 2/2| | Complete the [online lab safety training]|(https://confluence.cornell.edu/display/AGUACLARA/Lab+Access+Policy) by the time you arrive in class. Update Team Github wiki page. Group Discussion of past work/team challenges|
 |Mon 2/5| **Monday Night Class:** ProCoDA Training and New Member Orientation| |
-|Fri 2/9| |[ProCoDA Training](https://confluence.cornell.edu/display/AGUACLARA/ProCoDA+Training) Due and Detailed Task List/Task Map in Github Due. Begin looking at [Python Tutorial](https://github.com/AguaClara/aguaclara_tutorial/)|
+|Fri 2/9| |[ProCoDA Training](https://confluence.cornell.edu/display/AGUACLARA/ProCoDA+Training) Due and Detailed Task List in Github Issues Due. Begin looking at [Python Tutorial](https://github.com/AguaClara/aguaclara_tutorial/)|
 |Mon 2/12| **Monday Night Class:** Fabrication Training and New Member Orientation| |
 |Fri 2/16| |[Python Training](https://github.com/AguaClara/aguaclara_tutorial/) Due (Be sure to do the [Atom Installation](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation) prior to attempting the interactive tutorial) and Fabrication Training Due|
 |Sat 2/17 - Tues 2/20 | **February Break No Class**| |
