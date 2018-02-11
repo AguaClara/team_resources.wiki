@@ -10,6 +10,9 @@
 | Matt Cimini     | mhc92  | Fabrication RA       |
 | Tanvi Naidu     | tn263  | Particle Removal RA  |
 | Zoe Maisel      | zam7   | Wastewater RA        |
+| Natalie Mottl   | nlm42  | Grader               |
+| Casey Ching     | cc2623 | Grader               |
+| Mike Zarecor    |mnz8    | Grader               |
 
 | Name                  | NetID | Subteam  | Course |
 | --------------------- | ----- | -------- | ------ |
