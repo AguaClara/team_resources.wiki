@@ -14,8 +14,7 @@
 |Fri 2/16| |[Python Training](https://github.com/AguaClara/aguaclara_tutorial/) Due (Be sure to do the [Atom Installation](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation) prior to attempting the interactive tutorial) and Fabrication Training Due|
 |Sat 2/17 - Tues 2/20 | **February Break No Class**| |
 |Mon 2/26| **Monday Night Class:** Technical Writing, How to Give a Presentation, and New Member Bonding||
-|Fri 3/2| |Update your team's repository ReadMe  
-Feedback Form 1 Due|
+|Fri 3/2| |Update your team's repository ReadMe     Feedback Form 1 Due|
 |Mon 3/5| **Monday Night Class:** Global Health Presentation and Student Trip to Honduras Presentation||
 |Fri 3/9| | [Research Report 1](https://confluence.cornell.edu/display/AGUACLARA/Research+Reports) Due|
 |Mon 3/12| **Monday Night Class:** Symposiums!| |
