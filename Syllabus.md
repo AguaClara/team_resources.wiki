@@ -20,7 +20,7 @@
 |Mon 3/12| **Monday Night Class:** Symposiums!| |
 |Mon 3/19| **Monday Night Class:** Monroe's Motivational Lecture and Update from Honduras| |
 |Fri 3/23 | | Individual Contribution Github page Due|
-|Mon 3/26| **Monday Night Class:** AguaClara Internship Info Sessions| |
+|Mon 3/26| **Monday Night Class:** Ice Cream Social (maybe)| |
 |Sat 3/31 - Sun 4/8| **Spring Break!**| |
 |Mon 4/9| **Monday Night Class**| |
 |Fri 4/13| | Feedback Form 2 Due|
