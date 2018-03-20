@@ -19,7 +19,7 @@
 |Fri 3/9| | [Research Report 1](https://confluence.cornell.edu/display/AGUACLARA/Research+Reports) Due|
 |Mon 3/12| **Monday Night Class:** Symposiums!| |
 |Mon 3/19| **Monday Night Class:** Monroe's Motivational Lecture and Update from Honduras| |
-|Fri 3/23 | | Individual Contribution Github page Due|
+|Fri 3/23 | | |
 |Mon 3/26| **Monday Night Class:** Ice Cream Social (maybe)| |
 |Sat 3/31 - Sun 4/8| **Spring Break!**| |
 |Mon 4/9| **Monday Night Class**| |
