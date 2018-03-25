@@ -22,7 +22,7 @@
 |Fri 3/23 | | |
 |Mon 3/26| **Monday Night Class:** Ice Cream Social (maybe)| |
 |Sat 3/31 - Sun 4/8| **Spring Break!**| |
-|Mon 4/9| **Monday Night Class**| |
+|Mon 4/9| **Monday Night Class:** Leadership Structure Presentation| |
 |Fri 4/13| | Feedback Form 2 Due|
 |Mon 4/16| **Monday Night Class:** Entire Team Bonding| |
 |Fri 4/20| | Research Report 2 Due|
