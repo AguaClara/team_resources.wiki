@@ -30,5 +30,5 @@
 |Mon 4/30| **Monday Night Class:**| |
 |Fri 5/4| | |
 |Mon 5/7| **Monday Night Class:**| |
-|Fri 5/11| | Final Research Report Draft Due to **Research Adviser**|
-|Fri 5/18 | |Final Presentations due by 11 AM, Final Research Report Due by 11:59 PM to aguaclaragraders@gmail.com|
+|Fri 5/11| | Final Research Report Draft Due to **Research Adviser** by 11:59PM|
+|Fri 5/18 | |Final Presentations due by 11 AM, Final Research Report Due by 11 AM to aguaclaragraders@gmail.com|
