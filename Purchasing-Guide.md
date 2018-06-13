@@ -6,4 +6,6 @@
 
 3. Monroe will receive an email once you update the spreadsheet with your requests.  Once the order has been placed Monroe will fill out the "Total Spent from Account" and "Account Balance" columns.
 
+4. Pick up your items from Hollister 220 if they are not brought down to the lab.
+
  
