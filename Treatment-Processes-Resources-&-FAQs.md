@@ -34,7 +34,7 @@ Flocculations refers to particles in the water sticking together whereas coalesc
 **What is a floc blanket?**
 
 **What happens to the settled floc and how is the process self-cleaning?**
-When the floc settles into the floc blanket, the floc blanket begins to grow. There is a weir in the tank
+
 **How is the sedimentation tank self-cleaning?**
 
 **How long does it take?**
