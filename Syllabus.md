@@ -1,9 +1,9 @@
 
 |Date | Class Topic | Research Work Due |
 |---- | ----------- | ----------------- |
-|Wed 1/24| **Class: Intro to AguaClara and Subteams and Interview Signups**  Hollister 366 2:55 PM - 4:10PM ||
-|Th 1/25 | **Class: Intro to AguaClara and Subteams and Interview Signups**  Hollister 366 2:55 PM - 4:10PM | |
-|Th 1/25 - Sun 1/28| Interviews in the AguaClara Lab (Hollister B60 & B63 – in the basement). Interview results will be announced via email on Sunday evening.| |
+|Tu 8/28| **Class: Intro to AguaClara and Subteams and Interview Signups**  Hollister 312 2:55 PM - 4:10PM ||
+|Wed 8/29| **Class: Intro to AguaClara and Subteams and Interview Signups**  2:55 PM - 4:10PM | |
+|Wed 8/29 - Sun 9/2| Interviews in the AguaClara Lab (Hollister B60 & B63 – in the basement). Interview results will be announced via email by Monday evening.| |
 |Mon 1/29| **Monday Night Class: Administrative Essentials, Team Reveal** Hollister B14, 7:30 PM|Set up an event (coffee, lunch, etc.) outside of the lab with your subteam!|
 |Tues 1/30| Lab Tour, Hollister B60, 1:25 or 2:55 PM. Meet with your research advisor and begin team work! Research: [How Water Flows through the Plant](https://docs.google.com/presentation/d/1G2VXNo4ejddhECvrtEYv7FmmosF5WOBDWIksx0DuVLo/edit), Team Work| |
 |Wed 1/31| Lab Tour, Hollister B60, 1:25 or 2:55 PM. Meet with your research advisor and begin team work! Research: [How Water Flows through the Plant](https://docs.google.com/presentation/d/1G2VXNo4ejddhECvrtEYv7FmmosF5WOBDWIksx0DuVLo/edit), Team Work ||
