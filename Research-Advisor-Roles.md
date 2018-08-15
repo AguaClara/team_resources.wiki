@@ -1,8 +1,12 @@
 ## Fall 2018 Research Advisors
 Apps and Algorithms: Eldor Bekpulatov
+
 Fabrication: Maile McCann
+
 Going Global: Helen Hsu
+
 Wastewater: Zac Chen
+
 Particle Removal/Dissolved Species: Jonathan Harris, Cheer Tsang, and Victoria Zhang
 
 ## Research Advisor Secondary Roles
