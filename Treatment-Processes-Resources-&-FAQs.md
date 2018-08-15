@@ -23,21 +23,31 @@ Flocculations refers to particles in the water sticking together whereas coalesc
 **Is coagulant environmentally friendly?**
 
 **How can we make flocculation more efficient?**
+
 **What are the actual mechanisms of flocculation?**
+
 **Have you determined the set amount of coagulant to put in the water?**
+
 **How do you determine whether or not a baffle needs obstacles?**
 
 ### Sedimentation
-**What happens to the settled floc?**
-**How is the sedimentation tank self-cleaning?**
-**How long does it take?**
-**Why is sedimentation important when you can use filtration?**
-**How does the water leave the sedimentation tank?**
-**Why does the floc blanket keep degrading?**
 **What is a floc blanket?**
+
+**What happens to the settled floc and how is the process self-cleaning?**
+When the floc settles into the floc blanket, the floc blanket begins to grow. There is a weir in the tank
+**How is the sedimentation tank self-cleaning?**
+
+**How long does it take?**
+
+**Why is sedimentation important when you can use filtration?**
+
+**How does the water leave the sedimentation tank?**
+
+**Why does the floc blanket keep degrading?**
+
 **How do we determine the residence time for water in a sedimentation tank?**
 
-Filtration & Chlorination
+###Filtration & Chlorination
 **How is filtration in AguaClara plants set up?**
 Our plants use an AguaClara technology called Enclosed Stacked Rapid Sand (EStaRS) Filter. It is a vertically-oriented sand filter. Water first enters the entrance tank of the system and from there, enters into the inlets at multiple sections of the filter body. After passing through the sand, the water exits through the multiple outlets of the filter body and into the exit tank.
 
