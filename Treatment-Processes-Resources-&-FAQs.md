@@ -47,7 +47,7 @@ Flocculations refers to particles in the water sticking together whereas coalesc
 
 **How do we determine the residence time for water in a sedimentation tank?**
 
-###Filtration & Chlorination
+### Filtration & Chlorination
 
 **How is filtration in AguaClara plants set up?**
 Our plants use an AguaClara technology called Enclosed Stacked Rapid Sand (EStaRS) Filter. It is a vertically-oriented sand filter. Water first enters the entrance tank of the system and from there, enters into the inlets at multiple sections of the filter body. After passing through the sand, the water exits through the multiple outlets of the filter body and into the exit tank.
