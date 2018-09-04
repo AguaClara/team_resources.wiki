@@ -6,7 +6,7 @@
 |Wed 8/29 - Sun 9/2| Interviews in the AguaClara Lab (Hollister B60 & B63 – in the basement). Interview results will be announced via email by Monday evening.| |
 |Wed 9/5 & Th 9/6| Lab Tour, Hollister B60, 1:25 or 2:55 PM. Meet with your subteam lead and begin team work!| Set up an event (coffee, lunch, etc.) outside of the lab with your subteam!|
 |Mon 9/10 | **Monday Night Class: Administrative Essentials, Team Reveal** Hollister B14, 7:30 PM|Group Discussion of past work/team challenges|
-|Fri 9/14| | Complete the [online lab safety training]|(https://confluence.cornell.edu/display/AGUACLARA/Lab+Access+Policy) by the time you arrive in class. Update Team Github wiki page. Research: ProCoDA Training Due|
+|Fri 9/14| | Complete the [online lab safety training(https://confluence.cornell.edu/display/AGUACLARA/Lab+Access+Policy) by the time you arrive in class. Update Team Github wiki page. Research: ProCoDA Training Due|
 |Sat 9/15| **Water Treatment Plant Tour and Putlock Dinner at Monroe's** | |
 |Mon 9/17| **Monday Night Class:** New Member Orientation| |
 |Fri 9/21| |Detailed Task List in Github Issues Due. Fabrication Training Due, Begin looking at [Python Tutorial](https://github.com/AguaClara/aguaclara_tutorial/)|
