@@ -11,7 +11,7 @@
 |Mon 9/17| **Monday Night Class:** New Member Orientation| |
 |Fri 9/21| |Detailed Task List in Github Issues Due. Fabrication Training Due, Begin looking at [Python Tutorial](https://github.com/AguaClara/aguaclara_tutorial/)|
 |Mon 9/24| **Monday Night Class:** Presentation from Ken Roberts, Update from Honduras and Trip Explanation| |
-|Fri 9/28| |Research Report 1 Due (Abstract, Literature Review, and Previous Work), [Python Training](https://github.com/AguaClara/aguaclara_tutorial/) Due (Be sure to do the [Atom Installation](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation) prior to attempting the interactive tutorial)|
+|Fri 9/28| |Research Report 1 Due (Abstract, Introduction, Literature Review, and Previous Work), [Python Training](https://github.com/AguaClara/aguaclara_tutorial/) Due (Be sure to do the [Atom Installation](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation) prior to attempting the interactive tutorial)|
 |Mon 10/1| **Monday Night Class:** How to Give a Presentation| |
 |Fri 10/5| | [Feedback Form 1 Due]()|
 |Sat 10/6 - Tues 10/9 | **Fall Break Break No Class**| |
