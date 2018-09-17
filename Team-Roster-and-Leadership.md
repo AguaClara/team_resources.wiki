@@ -63,38 +63,32 @@
 | Madeline Garell       |  mpg95     |  String Digester        |    2550    |
 | Marcus Ng             |  mn444     |  StaRS FInE        |    2550    |
 | Matt Snyder           |   mss355    |  Ram Pump        |   2550     |
-| Matthew Lee           |  mbl222     |  Humic Acid        |   3090     |
+| Matthew Lee           |  mbl222     |  Humic Acid        |   2550     |
 | **Medhavi Gandhi**    |   Mg2252    |  Floc App        |    2550    |
-| Mehrin Selimgir       |   ms3442    |  High G Flocculation        |    5052    |
-| Melanie Lim           |  ml876     |  AIDE Draw        |    4550    |
-| **Michael Zarecor**   |  mnz8     |  HRS        |    5052    |
+| Meera Shah            |   mps292    |  C-NARC        |    2550    |
+| Michele Chen          |  mac545     |  Public Relations        |    2550    |
 | Nathan Bala           |   nb378    | POST         |   2550     |
-| Oliver Leung          |   oal22    | AIDE Document         |    2550    |
-| Peter McGurk          |  pjm326     | HAKFSM         |    2550    |
-| Philip Akpan          |    pa328   | Fluoride         |   4550     |
-| Rosie Krasnoff        |  rkk57     | Trickling Filter         |   2550     |
-| **Roswell Lo**        |  rl732     |  High G Flocculation        |   5052     |
-| Ryan Kannanaikal      |   rk635    | Floc App         |   2550     |
-| Samba Sowe            |   sas587    | HAKFSM         |    2550    |
+| Nicole Wang           |   new45    | Horizontal Filtration         |    2550    |
+| Nicolette Ocasio      |  neo7      | Investments         |    2550    |
+| Nina Blahut           |    nab238   | UASB         |   2550     |
+| Oliver Leung          |    oal22   | AIDE Design        |   2550     |
+| Paul Joo              |  pj93     | Ram Pump         |   2550     |
+| **Rosie Krasnoff**    |  rkk57     | String Digester         |   2550     |
+| Ryan Tang             |  rjt95     |  Floc App        |   5052     |
+| Samantha Hertle       |   sjh323    | 1 L/s         |   2550     |
+| Samba Sowe            |   sas587    | Fluoride Auto         |    2550    |
 | Shaima Parveen        |  sp822     |  POST        |     2550   |
 | Shirley Chen          |  sc2552     |    POST      |   2550     |
-| Shiyao Sun            |  ss2567     | AIDE Draw         |    4550    |
-| Shoshana Swell        |  ses372     | Public Relations         |    2550    |
-| Shuo Han              |   sh2439    | Floc App         |    5052    |
-| Sneha Kumar           |  sk2279     | POST         |    2550    |
-| Sneha Sharma          | ss3257      | HRS         |    2550    |
-| Srilekha Vangavolu    |   sv397    |  Sensor Development        |    2550    |
 | Stacy Wei             |  sw653     |   POST       |   2550     |
 | Steven Lopez          |  sl2297     | Ram Pump         |    2550    |
-| **Sung Min Kim**      |   sk2795    | 1 L/s         |    4550    |
-| Thomas Bradford       |   tsb49    | Filter Constrictions         |  2550      |
-| Tigran Mehrabyan      | tm545      |  Fluoride        |   2550     |
-| **Vanessa Qi**        |  Zq33     | HAKFSM         |     2550   |
-| **Victoria Zhang**    |  vxz3     |  Fluoride        |    2550    |
-| Will Lopez            |  wml43     | Ram Pump         |    2550    |
-| Yeonjin Yun           | yy374      |  Contact Chamber        |    2550    |
-| Yilin Lu              | yl668      |  AIDE Document        |    2550    |
-| **Yuhao Du**          |  yd342     | 2 Stage CARfHAR         |   5052     |
-| **Zac Chen**          |  zc76     |  UASB        |   2550     |
-| Zhen Xiao             | Zx36      |  Floc App        |   2550     |
-| Zoe Maisel            | zam7      |  AIDE Design        |      5052  
+| **Sung Min Kim**      |   sk2795    | 1 L/s         |    2550    |
+| Thomas Bradford       |   tsb49    | Dissolved Gas         |  2550      |
+| **Tigran Mehrabyan**  | tm545      |  Fluoride Auto       |   2550     |
+| Tony Martinez         |   apm234    | String Digester         |  2550      |
+| **Vanessa Qi**        |  Zq33     | Humic Acid         |     2550   |
+| Whitney Denison       |  wwd23     | StaRS FInE         |    2550    |
+| Yitzy Rosenberg       | yyr2      |  Investments        |    2550    |
+| Yvonne Chan           | yc686      |  AIDE Template        |    2550    |
+| Zhen Xiao             |  Zx36     | AIDE Code         |   2550     |
+| Zsofia Szegletes      |  zms28     |  String Digester        |   2550     |
+| Zoe Maisel            | zam7      |  Textbook        |      5051  
