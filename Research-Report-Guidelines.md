@@ -44,4 +44,4 @@ The report must be a stand-alone document. Important equations must be documente
 By the end of the night on Friday (by 11:59 PM), e-mail to the graders (aguaclaragraders@gmail.com) and cc all of your group members with the link to your report. Due dates for these reports can be found on the current semester syllabus. Late reports will be penalized 10% each day that they are not turned in.
 
 ## Grading
-
+See the rubric in your grading folder
