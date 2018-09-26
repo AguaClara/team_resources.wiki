@@ -84,8 +84,8 @@
 | **Tigran Mehrabyan**  | tm545      |  Fluoride Auto       |   2550     |
 | Tony Martinez         |   apm234    | String Digester         |  2550      |
 | **Vanessa Qi**        |  Zq33     | Humic Acid         |     2550   |
-| Whitney Denison       |  wwd23     | StaRS FInE         |    2550    |
-| Yitzy Rosenberg       | yyr2      |  Investments        |    2550    |
+| Whitney Denison       |  wwd23     | 1 L/s         |    2550    |
+| Yitzy Rosenberg       | yyr2      |  PR        |    2550    |
 | Yvonne Chan           | yc686      |  AIDE Template        |    2550    |
 | Zhen Xiao             |  Zx36     | AIDE Code         |   2550     |
 | Zsofia Szegletes      |  zms28     |  String Digester        |   2550     |
