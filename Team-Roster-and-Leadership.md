@@ -48,7 +48,7 @@
 | Janak Shah            |    jhs373   | Fluoride Auto         |   2550     |
 | Jenny Chan            |  Jc2764     | Investments         |    3090    |
 | **Jonathan Tsang**    |   jct259    | Investments         |   3090     |
-| Justin Conneely       |   jtc284    | HRS         |    2550    |
+| Justin Conneely       |   jtc284    | HRS   FlowRe      |    2550    |
 | **Kanha Matai**       | km694      | HRS BotGeo         |    2550    |
 | Kara Buhl             |  kab394     |  Dissolved Gas        |     2550   |
 | Kelly Fam             |  kjf63     |  Floc App        |     2550   |
@@ -56,12 +56,11 @@
 | Kinan Alsheikh        |   kta33    |  AIDE Code       |   2550     |
 | Lainey Reed           |   ekr42    |  StaRS Filter Theory       |   2550     |
 | Lawrence Li           |   ll678    |  Sensor Development       |   2550     |
-| Leena Sen             |   lps57    |  HRS BotGeo       |   2550     |
+| Leena Sen             |   lps57    |  HRS FlowRe       |   2550     |
 | Lily Falk             |   lmf238   |  1 L/s Plant Testing       |   2550     |
 | **Lois Lee**          |  ll556     |  Sensor Development        |   2550     |
 | Madeleine Lee         |   ml895    |  HRS BotGeo        |   2550     |
 | Madeline Garell       |  mpg95     |  String Digester        |    2550    |
-| Marcus Ng             |  mn444     |  StaRS FInE        |    2550    |
 | Matt Snyder           |   mss355    |  Ram Pump        |   2550     |
 | Matthew Lee           |  mbl222     |  Humic Acid        |   2550     |
 | **Medhavi Gandhi**    |   Mg2252    |  Floc App        |    2550    |
@@ -81,7 +80,6 @@
 | Shirley Chen          |  sc2552     |    POST      |   2550     |
 | Stacy Wei             |  sw653     |   POST       |   2550     |
 | Steven Lopez          |  sl2297     | Ram Pump         |    2550    |
-| **Sung Min Kim**      |   sk2795    | 1 L/s         |    2550    |
 | Thomas Bradford       |   tsb49    | Dissolved Gas         |  2550      |
 | **Tigran Mehrabyan**  | tm545      |  Fluoride Auto       |   2550     |
 | Tony Martinez         |   apm234    | String Digester         |  2550      |
