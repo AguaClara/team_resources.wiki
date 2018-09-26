@@ -12,7 +12,7 @@ These reports should take significant effort, time and thought. Supporting data 
 
 The report should include the following sections with some flexibility based on the scope of your project:
 
-* Abstract - Summarize the purpose, methods, results, and conclusions of your subteam. 100 words max.
+* **Abstract** - Summarize the purpose, methods, results, and conclusions of your subteam. 100 words max.
 * Introduction - Explain how your completion of your challenge will affect AguaClara and our mission of providing safe drinking water (or sustainable wastewater treatment!). If this is a continuing team, how will your contribution build upon previous research? What needs to be further discovered or defined? If this is a new team, what prompted the inclusion of this team?
 * Literature Review - Discuss what is already known about your research area. Connect your objectives with what is already known and explain what additional contribution you intend to make.
 * Previous Work - Discuss what is already known about your research area based on the work of AguaClara subteams. Connect your objectives with what past teams discovered and explain what additional contribution you intend to make. Make sure to add APA formatted in text citations.
