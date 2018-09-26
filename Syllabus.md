@@ -11,22 +11,22 @@
 |Mon 9/17| **Monday Night Class:** New Member Orientation| |
 |Fri 9/21|  |**Bi-Weekly Discussion Check**  Detailed Task List in Github Issues Due. Fabrication Training Due, Research: ProCoDA Training Due, Begin looking at [Python Tutorial](https://github.com/AguaClara/aguaclara_tutorial/)|
 |Mon 9/24| **Monday Night Class:** Presentation from Ken Roberts, Update from Honduras and Trip Explanation| |
-|Fri 9/28| |Research Report 1 Due (Abstract, Introduction, Literature Review, and Previous Work), [Python Training](https://github.com/AguaClara/aguaclara_tutorial/) Due (Be sure to do the [Atom Installation](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation) prior to attempting the interactive tutorial)|
+|Fri 9/28| |[Research Report 1 Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) (Abstract, Introduction, Literature Review, and Previous Work), [Python Training](https://github.com/AguaClara/aguaclara_tutorial/) Due (Be sure to do the [Atom Installation](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation) prior to attempting the interactive tutorial)|
 |Mon 10/1| **Monday Night Class:** How to Give a Presentation| |
 |Fri 10/5| |**Bi-Weekly Discussion Check**  [Feedback Form 1 Due]()|
 |Sat 10/6 - Tues 10/9 | **Fall Break Break No Class**| |
 |Mon 10/15| **Monday Night Class:** Global Health Presentation and AguaClara Global Context||
 |Fri 10/19| |**Bi-Weekly Discussion Check** |
 |Mon 10/22| **Monday Night Class:** Symposiums!| |
-|Fri 10/26| | [Research Report 2](https://confluence.cornell.edu/display/AGUACLARA/Research+Reports) Due|
+|Fri 10/26| | [Research Report 2](hhttps://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) Due|
 |Mon 10/29| **Monday Night Class:** Monroe's Motivational Lecture and Update from Honduras| |
 |Fri 11/2||**Bi-Weekly Discussion Check** |
 |Fri 11/9| | [Feedback Form 2 Due]()|
 |Mon 11/12| **Monday Night Class:**| |
-|Fri 11/16| |**Bi-Weekly Discussion Check** Research Report 3 Due|
+|Fri 11/16| |**Bi-Weekly Discussion Check** [Research Report 3 Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines)|
 |Mon 11/19| **Monday Night Class:**| |
 |Wed 11/21 - Sun 11/25| **Thanksgiving Break No Class**| |
 |Mon 11/26| **Monday Night Class:**| |
-|Fri 11/30| | **Bi-Weekly Discussion Check** Final Research Report Draft Due to **Research Adviser** by 11:59PM|
+|Fri 11/30| | **Bi-Weekly Discussion Check** [Final Research Report Draft Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) to **Research Adviser** by 11:59PM|
 |Mon 12/3| **Monday Night Class:**| |
 |Sat 12/8| |Final Research Report Due by 11 AM to aguaclaragraders@gmail.com|
