@@ -21,9 +21,9 @@ The report should include the following sections with some flexibility based on 
    - **Procedure** - Discuss your experimental procedure to explain how you ran your experiment, what you were testing, and the values of relevant parameters.
 * **Results and Analysis** - Connect your work to fundamental physics/chemistry/statics/fluid mechanics or whatever field is appropriate. Analyze your results and compare with theoretical expectations or if you have not yet done the experiments, describe your expectations based on established knowledge. Include implications of your results. How will your results influence the design of AguaClara plants? If possible provide clear recommendations for design changes that should be adopted.
 * **Conclusions** - Explain what you have learned and how that influences your next steps. Make sure that you defend your conclusions. (this is conclusions, not opinions!)
-* Future work - Describe your plan of action for the next several weeks of research.
-* References - Cite all references your team used here. 
-* Manual - Provide all of the guidance that would be necessary for future teams to pick your work up where you left off.
+* **Future work** - Describe your plan of action for the next several weeks of research.
+* **References** - Cite all references your team used here. 
+* **Manual** - Provide all of the guidance that would be necessary for future teams to pick your work up where you left off.
 
 It is too easy to create a report that is full of opinions and unsubstantiated conclusions. Defend your conclusions using your engineering skills. If you have an opinion (hypothesis) that you wish to include, explain how you will test your hypothesis.
 
