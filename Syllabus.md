@@ -13,7 +13,7 @@
 |Mon 9/24| **Monday Night Class:** Presentation from Ken Roberts, Update from Honduras and Trip Explanation| |
 |Fri 9/28| |[Research Report 1 Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) (Abstract, Introduction, Literature Review, and Previous Work), [Python Training](https://github.com/AguaClara/aguaclara_tutorial/) Due (Be sure to do the [Atom Installation](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation) prior to attempting the interactive tutorial)|
 |Mon 10/1| **Monday Night Class:** How to Give a Presentation| |
-|Fri 10/5| |**Bi-Weekly Discussion Check**  [Feedback Form 1 Due]()|
+|Fri 10/5| |**Bi-Weekly Discussion Check**  [Feedback Form 1 Due](https://goo.gl/forms/fNxj38Dx6EY7uVHY2)|
 |Sat 10/6 - Tues 10/9 | **Fall Break Break No Class**| |
 |Mon 10/15| **Monday Night Class:** Global Health Presentation and AguaClara Global Context||
 |Fri 10/19| |**Bi-Weekly Discussion Check** |
