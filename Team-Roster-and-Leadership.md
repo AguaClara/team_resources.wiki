@@ -11,6 +11,8 @@
 | Cheer Tsang     | ct542  | Particle Removal RA  |
 | Zac Chen        | zc76   | Wastewater RA        |
 | Clare O'Connor  | ceo45  | Grader               |
+| Shuo Han        | sh2439 | Grader               |
+| Erica Marroquin | em628  | Grader               |
 
 | Name                  | NetID | Subteam  | Course |
 | --------------------- | ----- | -------- | ------ |
@@ -19,12 +21,12 @@
 | Amanda Curtis         |   agc77    |   Public Relations       |    2550    |
 | Ananya Gangadhar      |  ag757     |   UASB       |    2550    |
 | Anishka Singh         |  as2643     |  AIDE Design        |    2550    |
-| **Ashley He**         |    Ach238   |    WKM      |    2550    |
+| **Ashley He**         |    ach238   |    WKM      |    2550    |
 | **Barbara Oramah**    |   bio4    |  StaRS Filter Theory        |   2550     |
 | **Canaan Delgado**    |  cad296     | Horizontal Filtration        |    2550    |
 | Cara Smith            |  cjs354      | UASB        |    2550    |
 | Carolyn Wang          |  jw2376     | Human Acid        |    2550    |
-| Cheer Tsang           |  Ct542     |  Contact Chamber        |    2550    |
+| Cheer Tsang           |  ct542     |  Contact Chamber        |    2550    |
 | **Ching Pang**        |   cp546    |  2 Stage CARfHAR        |   2550     |
 | Chloe Wang            |   yw358    |  Investments        |   2550     |
 | Cindy Jin             |   cj369    |  Investments        |   2550     |
@@ -44,15 +46,15 @@
 | Irena Gao             |  ijg24     |  Research IT        |   2550     |
 | **Isa Kaminsky**      |   imk28    | Public Relations         |    2550    |
 | Isaac Singer          |   ibs27    | Dissolved Gas         |   2550     |
-| Jacob Wyrick          |    jmw497   | AIDE Template         |   2550     |
-| Janak Shah            |    jhs373   | Fluoride Auto         |   2550     |
-| Jenny Chan            |  Jc2764     | Investments         |    3090    |
-| **Jonathan Tsang**    |   jct259    | Investments         |   3090     |
-| Justin Conneely       |   jtc284    | HRS   FlowRe      |    2550    |
+| Jacob Wyrick          |    jmw497  | AIDE Template         |   2550     |
+| Janak Shah            |    jhs373  | Fluoride Auto         |   2550     |
+| Jenny Chan            |  jc2764    | Investments         |    3090    |
+| **Jonathan Tsang**    |   jct259   | Investments         |   3090     |
+| Justin Conneely       |   jtc284   | HRS   FlowRe      |    2550    |
 | **Kanha Matai**       | km694      | HRS BotGeo         |    2550    |
-| Kara Buhl             |  kab394     |  Dissolved Gas        |     2550   |
+| Kara Buhl             |  kab394    |  Dissolved Gas        |     2550   |
 | Kelly Fam             |  kjf63     |  Floc App        |     2550   |
-| Kevin Sarmiento       |   Ks2255    | Fluoride Gravity         |   2550     |
+| Kevin Sarmiento       |   Ks2255   | Fluoride Gravity         |   2550     |
 | Kinan Alsheikh        |   kta33    |  AIDE Code       |   2550     |
 | Lainey Reed           |   ekr42    |  StaRS Filter Theory       |   2550     |
 | Lawrence Li           |   ll678    |  Sensor Development       |   2550     |
@@ -61,17 +63,16 @@
 | **Lois Lee**          |  ll556     |  Sensor Development        |   2550     |
 | Madeleine Lee         |   ml895    |  HRS BotGeo        |   2550     |
 | Madeline Garell       |  mpg95     |  String Digester        |    2550    |
-| Matt Snyder           |   mss355    |  Ram Pump        |   2550     |
-| Matthew Lee           |  mbl222     |  Humic Acid        |   2550     |
-| **Medhavi Gandhi**    |   Mg2252    |  Floc App        |    2550    |
-| Meera Shah            |   mps292    |  C-NARC        |    2550    |
-| Michele Chen          |  mac545     |  Public Relations        |    2550    |
+| Matt Snyder           |   mss355   |  Ram Pump        |   2550     |
+| Matthew Lee           |  mbl222    |  Humic Acid        |   2550     |
+| **Medhavi Gandhi**    |   Mg2252   |  Floc App        |    2550    |
+| Meera Shah            |   mps292   |  C-NARC        |    2550    |
+| Michele Chen          |  mac545    |  Public Relations        |    2550    |
 | Nathan Bala           |   nb378    | POST         |   2550     |
 | Nicole Wang           |   new45    | Horizontal Filtration         |    2550    |
 | Nicolette Ocasio      |  neo7      | Investments         |    2550    |
 | Nina Blahut           |    nab238   | UASB         |   2550     |
 | Oliver Leung          |    oal22   | AIDE Design        |   2550     |
-| Paul Joo              |  pj93     | Ram Pump         |   2550     |
 | **Rosie Krasnoff**    |  rkk57     | String Digester         |   2550     |
 | Ryan Tang             |  rjt95     |  Floc App        |   5052     |
 | Samantha Hertle       |   sjh323    | 1 L/s         |   2550     |
