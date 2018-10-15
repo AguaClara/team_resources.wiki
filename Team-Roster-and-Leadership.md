@@ -23,7 +23,6 @@
 | Anishka Singh         |  as2643     |  AIDE Design        |    2550    |
 | **Ashley He**         |    ach238   |    WKM      |    2550    |
 | **Barbara Oramah**    |   bio4    |  StaRS Filter Theory        |   2550     |
-| **Canaan Delgado**    |  cad296     | Horizontal Filtration        |    2550    |
 | Cara Smith            |  cjs354      | UASB        |    2550    |
 | Carolyn Wang          |  jw2376     | Human Acid        |    2550    |
 | Cheer Tsang           |  ct542     |  Contact Chamber        |    2550    |
@@ -80,7 +79,7 @@
 | Shaima Parveen        |  sp822     |  POST        |     2550   |
 | Shirley Chen          |  sc2552     |    POST      |   2550     |
 | Stacy Wei             |  sw653     |   POST       |   2550     |
-| Steven Lopez          |  sl2297     | Ram Pump         |    2550    |
+| Swastik Chaki         |  sc2267     | AIDE Design    |    2550    |
 | Thomas Bradford       |   tsb49    | Dissolved Gas         |  2550      |
 | **Tigran Mehrabyan**  | tm545      |  Fluoride Auto       |   2550     |
 | Tony Martinez         |   apm234    | String Digester         |  2550      |
