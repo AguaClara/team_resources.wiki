@@ -29,6 +29,6 @@
 |Wed 11/21 - Sun 11/25| **Thanksgiving Break No Class**| |
 |Mon 11/26| **Monday Night Class:**| |
 |Fri 11/30| | **Bi-Weekly Discussion Check** [Final Research Report Draft Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) to **Research Adviser** by 11:59PM|
-|Sun 12/2| **Final Presentations Due**| |
+|Sun 12/2| | Final Presentations Due @ 5 PM |
 |Mon 12/3| **Monday Night Class:** Leadership Meeting| |
-|Sat 12/8| |Final Research Report Due by 11 AM to aguaclaragraders@gmail.com|
+|Sat 12/8| |Final Research Report Due by 11 AM to aguaclaragraders@gmail.com, Presentation Critiques due at 11:59PM|
