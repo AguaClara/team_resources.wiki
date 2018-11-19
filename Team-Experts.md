@@ -1,0 +1,13 @@
+# Team Experts
+## Looking for someone who has knowledge to answer your questions about AguaClara? Look below to find experts in many different areas of AguaClara. If you know someone that you believe should be added to this list, please email the Team Leads at `aguaclara@cornell.edu.` 
+If you have a question for them, please create and issue and tag them in it, message them on slack, or email them directly using their Net-Id. 
+We will also try to compile FAQ's from each experts and post them on this page!
+
+### ProCoDA
+* Jillian Whiting (jpw236)
+* Cheer Tsang (ct542)
+### Fabrication
+Maile McCann (mm2498)
+Sidney Lok (sgl38)
+### OnShape
+Connor Li (cl852)
