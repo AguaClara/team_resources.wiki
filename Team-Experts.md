@@ -8,7 +8,7 @@ We will also try to compile FAQ's from each experts and post them on this page!
 * Jillian Whiting (jpw236)
 * Cheer Tsang (ct542)
 ## Fabrication
-Maile McCann (mm2498)
-Sidney Lok (sgl38)
+* Maile McCann (mm2498)
+* Sidney Lok (sgl38)
 ## OnShape
-Connor Li (cl852)
+* Connor Li (cl852)
