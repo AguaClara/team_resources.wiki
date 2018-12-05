@@ -32,3 +32,4 @@
 |Sun 12/2| | Final Presentations Due @ 5 PM |
 |Mon 12/3| **Monday Night Class:** Leadership Meeting| |
 |Sat 12/8| |Final Research Report Due by 11 AM to aguaclaragraders@gmail.com, Presentation Critiques due at 11:59PM|
+|Sat 12/15| |Cleanup Checklist - Must be completed with your RA|
