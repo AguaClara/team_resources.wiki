@@ -15,7 +15,7 @@
 |Sat 2/23 - Tues 2/26 | **February Break Break No Class**| |
 |Mon 3/4| **Monday Night Class:** ||
 |Fri 3/8| | |
-|Mon 3/11| **Monday Night Class:| |
+|Mon 3/11| **Monday Night Class:**| |
 |Fri 3/15| | [Research Report 2](hhttps://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) Due|
 |Mon 3/18| **Monday Night Class:** Symposiums!| |
 |Fri 3/22|||
