@@ -7,19 +7,19 @@
 |Mon 1/28 | **Monday Night Class: Administrative Essentials, Team Reveal** Hollister 110, 7:30 PM|Group Discussion of past work/team challenges|
 |Fri 2/1| | Complete the [online lab safety training](https://confluence.cornell.edu/display/AGUACLARA/Lab+Access+Policy) by the time you arrive in class. Update Team Github wiki page.|
 |Mon 2/4| **Monday Night Class:** New Member Orientation| |
-|Fri 2/8|  |**Bi-Weekly Discussion Check**  Detailed Task List in Github Issues Due. Fabrication Training Due, Research: ProCoDA Training Due, Begin looking at [Python Tutorial](https://github.com/AguaClara/aguaclara_tutorial/)|
+|Fri 2/8|  |Detailed Task List in Github Issues Due. Fabrication Training Due, Research: ProCoDA Training Due, Begin looking at [Python Tutorial](https://github.com/AguaClara/aguaclara_tutorial/)|
 |Mon 2/11| **Monday Night Class:** Presentation from Ken Roberts, Update from Honduras and Trip Explanation| |
-|Fri 2/15| |[Research Report 1 Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) (Abstract, Introduction, Literature Review, and Previous Work), [Python Training](https://github.com/AguaClara/aguaclara_tutorial/) Due (Be sure to do the [Atom Installation](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation) prior to attempting the interactive tutorial)|
+|Fri 2/15| | [Python Training](https://github.com/AguaClara/aguaclara_tutorial/) Due (Be sure to do the [Atom Installation](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation) prior to attempting the interactive tutorial)|
 |Mon 2/18| **Monday Night Class:** How to Give a Presentation| |
-|Fri 2/22| |**Bi-Weekly Discussion Check**  [Feedback Form 1 Due](https://goo.gl/forms/fNxj38Dx6EY7uVHY2)|
+|Fri 2/22| |[Research Report 1 Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) (Abstract, Introduction, Literature Review, and Previous Work) and [Feedback Form 1 Due](https://goo.gl/forms/fNxj38Dx6EY7uVHY2)|
 |Sat 2/23 - Tues 2/26 | **February Break Break No Class**| |
-|Mon 3/4| **Monday Night Class:** Global Health Presentation and AguaClara Global Context||
-|Fri 3/8| |**Bi-Weekly Discussion Check** |
-|Mon 3/11| **Monday Night Class:** Symposiums!| |
+|Mon 3/4| **Monday Night Class:** ||
+|Fri 3/8| | |
+|Mon 3/11| **Monday Night Class:| |
 |Fri 3/15| | [Research Report 2](hhttps://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) Due|
-|Mon 3/18| **Monday Night Class:** Monroe's Motivational Lecture and Update from Honduras| |
-|Fri 3/22||**Bi-Weekly Discussion Check** |
-|Mon 3/25|**Monday Night Class:** Subhani and AguaClara Reach update||
+|Mon 3/18| **Monday Night Class:** Symposiums!| |
+|Fri 3/22|||
+|Mon 3/25|**Monday Night Class:** ||
 |Fri 3/29| | [Feedback Form 2 Due](https://goo.gl/forms/RQ3NMvVelDjWXhS02)|
 |Sat 3/30 - Sun 4/7| **Spring Break No Class**| |
 |Mon 4/8| **Monday Night Class:**| |
