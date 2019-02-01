@@ -6,7 +6,7 @@
 |Wed 1/23 - Sun 1/26| Interviews in the AguaClara Lab (Hollister B60 & B63 – in the basement). Interview results will be announced via email by Monday evening.| |
 |Mon 1/28 | **Monday Night Class: Administrative Essentials, Team Reveal** Hollister 110, 7:30 PM|Group Discussion of past work/team challenges|
 |Fri 2/1| | Complete the [online lab safety training](https://confluence.cornell.edu/display/AGUACLARA/Lab+Access+Policy) by the time you arrive in class. Update Team Github wiki page.|
-|Mon 2/4| **Monday Night Class:** New Member Orientation| |
+|Mon 2/4| **Monday Night Class:** New Member Orientation, How Water Runs Through A Plant](https://drive.google.com/file/d/1NMzbHzjX46XuF4N0egBLV1AHBiVJ7pBb/view?usp=sharing) |
 |Fri 2/8|  |Detailed Task List in Github Issues Due. Fabrication Training Due, Research: ProCoDA Training Due, Begin looking at [Python Tutorial](https://github.com/AguaClara/aguaclara_tutorial/)|
 |Mon 2/11| **Monday Night Class:** | |
 |Fri 2/15| | [Python Training](https://github.com/AguaClara/aguaclara_tutorial/) Due (Be sure to do the [Atom Installation](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation) prior to attempting the interactive tutorial)|
