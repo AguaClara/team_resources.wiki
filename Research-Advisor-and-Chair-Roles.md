@@ -5,7 +5,7 @@ Fabrication: Maile McCann & Tigran Mehrabyan
 
 Going Global: Isa Kaminsky
 
-Wastewater: Ananya Gangadha
+Wastewater: Ananya Gangadhar
 
 Particle Removal/Dissolved Species: Jonathan Harris, Tigran Mehrabyan, and Kanha Matai
 
