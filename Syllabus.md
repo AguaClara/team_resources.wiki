@@ -24,7 +24,7 @@
 |Sat 3/30 - Sun 4/7| **Spring Break No Class**| |
 |Mon 4/8| **Monday Night Class:**| |
 |Fri 4/12| |[Research Report 3 Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines)|
-|Mon 4/15| **Monday Night Class:** | |
+|Mon 4/15| **Monday Night Class:** Latin American Studies Program - Professor Kenneth Roberts | |
 |Mon 4/22| **Monday Night Class:**| |
 |Fri 4/26| | [Final Research Report Draft Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) to **Research Adviser** by 11:59PM|
 |Sun 5/5| | Final Presentations Due @ 5 PM|
