@@ -15,79 +15,98 @@
 | Helen Hsu       | hh462  | Grader               |
 
 
-| Name                  | NetID | Subteam  | Course |
-| --------------------- | ----- | -------- | ------ |
-| Aaron Yao-Smith       | aty25  | AIDE Template |   2550     |
-| **Alycia Storch**     | ats228     | Ram Pump         |   2550     |
-| Amanda Curtis         |   agc77    |   Public Relations       |    2550    |
-| Ananya Gangadhar      |  ag757     |   UASB       |    2550    |
-| Anishka Singh         |  as2643     |  AIDE Design        |    2550    |
-| **Ashley He**         |    ach238   |    WKM      |    2550    |
-| **Barbara Oramah**    |   bio4    |  StaRS Filter Theory        |   2550     |
-| Cara Smith            |  cjs354      | UASB        |    2550    |
-| Carolyn Wang          |  jw2376     | Human Acid        |    2550    |
-| Cheer Tsang           |  ct542     |  Contact Chamber        |    2550    |
-| **Ching Pang**        |   cp546    |  2 Stage CARfHAR        |   2550     |
-| Chloe Wang            |   yw358    |  Investments        |   2550     |
-| Cindy Jin             |   cj369    |  Investments        |   2550     |
-| Clare O'Connor        |   ceo45    |   AIDE Design & Textbook       |   5051     |
-| Connor Li             |   cl852    | AIDE Template         |   2550     |
-| Dana Owens            |  dlo49     |  Sensor Development        |   2550     |
-| **Desiree Sausele**   |  djs469     |  C-NARC        |    2550    |
-| Elena Pertsalis       |   ep447    | AIDE Template         |    2550    |
-| Emily Gibson          |   erg95    | Horizontal Filtration         |   2550    |
-| Emily Spiek           |   eas397    |  StaRS Filter Theory        |    2550    |
-| Emma Sung             |   hs699    |  WKM        |     2550   |
-| **Eric Dalpe**        |   ed422    |  AIDE Template        |    2550    |
-| Eric Ma               |   exm4     |  AIDE Code        |    4550    |
-| **Giancarlo Pacenza** |   gap75    |  POST        |    2550    |
-| **Hannah Si**         |   hs649    |  Research IT        |   2550     |
-| **Ian Cullings**      |  idc25     |  UASB        |   2550     |
-| Irena Gao             |  ijg24     |  Research IT        |   2550     |
-| **Isa Kaminsky**      |   imk28    | Public Relations         |    2550    |
-| Isaac Singer          |   ibs27    | Dissolved Gas         |   2550     |
-| Jacob Wyrick          |    jmw497  | AIDE Template         |   2550     |
-| Janak Shah            |    jhs373  | Fluoride Auto         |   2550     |
-| Jenny Chan            |  jc2764    | Investments         |    3090    |
-| **Jonathan Tsang**    |   jct259   | Investments         |   3090     |
-| Justin Conneely       |   jtc284   | HRS   FlowRe      |    2550    |
-| **Kanha Matai**       | km694      | HRS BotGeo         |    2550    |
-| Kara Buhl             |  kab394    |  Dissolved Gas        |     2550   |
-| Kelly Fam             |  kjf63     |  Floc App        |     2550   |
-| Kevin Sarmiento       |   Ks2255   | Fluoride Gravity         |   2550     |
-| Kinan Alsheikh        |   kta33    |  AIDE Code       |   2550     |
-| Lainey Reed           |   ekr42    |  StaRS Filter Theory       |   2550     |
-| Lawrence Li           |   ll678    |  Sensor Development       |   2550     |
-| Leena Sen             |   lps57    |  HRS FlowRe       |   2550     |
-| Lily Falk             |   lmf238   |  1 L/s Plant Testing       |   2550     |
-| **Lois Lee**          |  ll556     |  Sensor Development        |   2550     |
-| Madeleine Lee         |   ml895    |  HRS BotGeo        |   2550     |
-| Madeline Garell       |  mpg95     |  String Digester        |    2550    |
-| Matt Snyder           |   mss355   |  Ram Pump        |   2550     |
-| Matthew Lee           |  mbl222    |  Humic Acid        |   2550     |
-| **Medhavi Gandhi**    |   Mg2252   |  Floc App        |    2550    |
-| Meera Shah            |   mps292   |  C-NARC        |    2550    |
-| Michele Chen          |  mac545    |  Public Relations        |    2550    |
-| Nathan Bala           |   nb378    | POST         |   2550     |
-| Nicole Wang           |   new45    | Horizontal Filtration         |    2550    |
-| Nicolette Ocasio      |  neo7      | Investments         |    2550    |
-| Nina Blahut           |    nab238   | UASB         |   2550     |
-| Oliver Leung          |    oal22   | AIDE Design        |   2550     |
-| **Rosie Krasnoff**    |  rkk57     | String Digester         |   2550     |
-| Ryan Tang             |  rjt95     |  Floc App        |   5052     |
-| Samantha Hertle       |   sjh323    | 1 L/s         |   2550     |
-| Samba Sowe            |   sas587    | Fluoride Auto         |    2550    |
-| Shaima Parveen        |  sp822     |  POST        |     2550   |
-| Shirley Chen          |  sc2552     |    POST      |   2550     |
-| Stacy Wei             |  sw653     |   POST       |   2550     |
-| Swastik Chaki         |  sc2267     | AIDE Design    |    2550    |
-| Thomas Bradford       |   tsb49    | Dissolved Gas         |  2550      |
-| **Tigran Mehrabyan**  | tm545      |  Fluoride Auto       |   2550     |
-| Tony Martinez         |   apm234    | String Digester         |  2550      |
-| **Vanessa Qi**        |  Zq33     | Humic Acid         |     2550   |
-| Whitney Denison       |  wwd23     | 1 L/s         |    2550    |
-| Yitzy Rosenberg       | yyr2      |  PR        |    2550    |
-| Yvonne Chan           | yc686      |  AIDE Template        |    2550    |
-| Zhen Xiao             |  Zx36     | AIDE Code         |   2550     |
-| Zsofia Szegletes      |  zms28     |  String Digester        |   2550     |
-| Zoe Maisel            | zam7      |  Textbook        |      5051  
+| Name                  | NetID | Subteam  |
+| Aaron Yao-Smith | aty25 | AIDE: Code |
+| Vinita Sinha | vs339 | AIDE: Code |
+| Zhen Xiao | zx36 | AIDE: Code |
+| Oliver Leung | oal22 | AIDE: Design |
+| Swastik Chaki | sc2267 | AIDE: Design |
+| Selena Kang | sk2426 | AIDE: Design |
+| Sneha Nagarajan | sn583 | AIDE: Design |
+| Julia Ahrens | jta44 | AIDE: Template |
+| Paul Rozzi | pgr38 | AIDE: Template |
+| Timothy Reeves | tjr239 | AIDE: Template |
+| Eric Dalpe | ed422 | AIDE: Template |
+| Lydia Choi | lc796 | AIDE: Template 1 LPS |
+| Connor Li | cl852 | AIDE: Template 1 LPS |
+| Jacob Wyrick | jmw497 | AIDE: Template 1 LPS |
+| Ada Lian | al894 | C-NARC |
+| Valentine Starnes | vs344 | C-NARC |
+| Yeonjin Yun | yy374 | C-NARC |
+| Emily Wood | ew465 | Dissolved Gas |
+| Saul Bernaber | sb883 | Dissolved Gas |
+| Thomas Bradford | tsb49 | Dissolved Gas |
+| Eric Ma | exm4 | Eric Ma |
+| Dana Owens | dlo49 | Floc App |
+| Natalie Gilbert Isak | ngi2 | Floc App |
+| Richard Yu | ry275 | Floc App |
+| Emily Spiek | eas397 | Fluoride: Auto |
+| Melissa Louie | ml897 | Fluoride: Auto |
+| Desiree Sausele | djs469 | Fluoride: Auto |
+| Dominic Grasso | dng35 | Fluoride: Auto |
+| Cindy Jin | cj359 | Fluoride: Grav |
+| Simar Kohli | sk2523 | Fluoride: Grav |
+| Sarah Huang | slh268 | Fluoride: Grav |
+| Emily Gibson | erg95 | HorFi |
+| Nicole Wang | new45 | HorFi |
+| Jessie Powell | jep355 | HorFi |
+| Luis Benitez | leb252 | HRS: Bot Geo |
+| Madeleine Lee | ml895 | HRS: Bot Geo |
+| Carmen Ortega Salan | co276 | HRS: Plate Settlers |
+| Luke Meyer | lcm227 | HRS: Plate Settlers |
+| Leena Sen | lps57 | HRS: Plate Settlers |
+| Carolyn Wang | jw2376 | Humic Acid |
+| Walter Guardado | wg249 | Humic Acid |
+| Matthew Lee | mbl222 | Humic Acid |
+| Cindy Jin | cj369 | Investments |
+| Christin Li | cl829 | Investments |
+| Maria Christina Kalogera | mk2472 | Investments |
+| Aditi Athavale | asa85 | Investments |
+| Jenny Chan | jc2764 | Investments |
+| Nicolette Ocasio | neo7 | Investments |
+| Chloe Wang | yw358 | Investments |
+| Giancarlo Pacenza | gap75 | POST |
+| Nathan Bala | nb378 | POST |
+| Ryan Richardson | rrr225 | POST |
+| Rishitha Thambireddy | rt457 | POST |
+| Ryan Tang | rjt95 | POST |
+| Chelsea Wang | yw299 | POST |
+| Ashley He | ach238 | PR |
+| Anishka Singh | as2643 | PR |
+| Charlie Thompson | cwt45 | PR |
+| Isa Kaminsky | imk28 | PR |
+| Kevin Sarmiento | ks2255 | PR |
+| Michele Chen | mac545 | PR |
+| Rachel Larrivee | rml282 | PR |
+| Yitzy Rosenberg | yyr2 | PR |
+| Kelly Ly | kl883 | PR |
+| Shirley Chen | sc2552 | PR |
+| Ching Pang | cp546 | Ram Pump |
+| Cheer Tsang | ct542 | Ram Pump |
+| Inigo Cabrera Goni | ic347 | Ram Pump |
+| Alyssa Ju | hj243 | Ram Pump |
+| Elena Pertsalis | ep447 | Research IT |
+| Hannah Si | hs649 | Research IT |
+| Lois Lee | ll556 | Sensor Dev |
+| Sonu Kapoor | stk53 | Sensor Dev |
+| Srilekha Vangavolu | sv397 | Sensor Dev |
+| Lawrence Li | ll678 | Sensor Dev |
+| Pablo Alonso Alguacil | pa396 | StaRS Filter Theory |
+| Ronya Strom | rs2472 | StaRS Filter Theory |
+| Barbara Oramah | bio4 | StaRS Filter Theory |
+| Lainey Reed | ekr42 | StaRS Filter Theory |
+| Sam Hertle | Sjh323 | StaRS FInE |
+| Whitney Denison | Wwd23 | StaRS FInE |
+| Lily falk | lmf238 | StaRS FInE |
+| Antonio Martinez | apm234 | String Digester |
+| Gabriela Sibel | gvs27 | String Digester |
+| Kiki Lo | jkl223 | String Digester |
+| Zsofia Szegletes | zms28 | String Digester |
+| Jillian Whiting | jpw236 | Textbook |
+| Emily Liu | ezl5 | UASB: Design |
+| Nina Blahut | nab238 | UASB: Design |
+| Shania Fang | sf449 | UASB: Design |
+| Kanha Matai | km694 | UASB: Design |
+| Cara Smith | cjs354 | UASB: Research |
+| Rafael Heryapriadi | rh563 | UASB: Research |
+| Sayeeda Aishee | sta48 | UASB: Research |
