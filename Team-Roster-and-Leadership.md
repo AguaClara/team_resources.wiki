@@ -16,6 +16,7 @@
 
 
 | Name                  | NetID | Subteam  |
+| --------------- | ------ | -------------------- |
 | Aaron Yao-Smith | aty25 | AIDE: Code |
 | Vinita Sinha | vs339 | AIDE: Code |
 | Zhen Xiao | zx36 | AIDE: Code |
