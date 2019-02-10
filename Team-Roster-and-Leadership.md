@@ -18,18 +18,19 @@
 | Name                  | NetID | Subteam  |
 | --------------- | ------ | -------------------- |
 | **Aaron Yao-Smith (STL)** | aty25 | AIDE: Code |
+| Eric Ma | exm4 | AIDE: Code |
 | Vinita Sinha | vs339 | AIDE: Code |
 | Zhen Xiao | zx36 | AIDE: Code |
-| Oliver Leung | oal22 | AIDE: Design |
+| **Oliver Leung (STL)** | oal22 | AIDE: Design |
 | Swastik Chaki | sc2267 | AIDE: Design |
 | Selena Kang | sk2426 | AIDE: Design |
 | Sneha Nagarajan | sn583 | AIDE: Design |
+| **Eric Dalpe (STL)** | ed422 | AIDE: Template |
 | Julia Ahrens | jta44 | AIDE: Template |
 | Paul Rozzi | pgr38 | AIDE: Template |
 | Timothy Reeves | tjr239 | AIDE: Template |
-| Eric Dalpe | ed422 | AIDE: Template |
+| **Connor Li** (STL) | cl852 | AIDE: Template 1 LPS |
 | Lydia Choi | lc796 | AIDE: Template 1 LPS |
-| Connor Li | cl852 | AIDE: Template 1 LPS |
 | Jacob Wyrick | jmw497 | AIDE: Template 1 LPS |
 | Ada Lian | al894 | C-NARC |
 | Valentine Starnes | vs344 | C-NARC |
@@ -37,7 +38,6 @@
 | Emily Wood | ew465 | Dissolved Gas |
 | Saul Bernaber | sb883 | Dissolved Gas |
 | Thomas Bradford | tsb49 | Dissolved Gas |
-| Eric Ma | exm4 | Eric Ma |
 | Dana Owens | dlo49 | Floc App |
 | Natalie Gilbert Isak | ngi2 | Floc App |
 | Richard Yu | ry275 | Floc App |
@@ -59,19 +59,20 @@
 | Carolyn Wang | jw2376 | Humic Acid |
 | Walter Guardado | wg249 | Humic Acid |
 | Matthew Lee | mbl222 | Humic Acid |
+| **Nicolette Ocasio (STL)** | neo7 | Investments |
 | Cindy Jin | cj369 | Investments |
 | Christin Li | cl829 | Investments |
 | Maria Christina Kalogera | mk2472 | Investments |
 | Aditi Athavale | asa85 | Investments |
 | Jenny Chan | jc2764 | Investments |
-| Nicolette Ocasio | neo7 | Investments |
 | Chloe Wang | yw358 | Investments |
-| Giancarlo Pacenza | gap75 | POST |
+| **Giancarlo Pacenza (STL)** | gap75 | POST |
 | Nathan Bala | nb378 | POST |
 | Ryan Richardson | rrr225 | POST |
 | Rishitha Thambireddy | rt457 | POST |
 | Ryan Tang | rjt95 | POST |
 | Chelsea Wang | yw299 | POST |
+| **Yitzy Rosenberg (STL)** | yyr2 | PR |
 | Ashley He | ach238 | PR |
 | Anishka Singh | as2643 | PR |
 | Charlie Thompson | cwt45 | PR |
@@ -79,15 +80,14 @@
 | Kevin Sarmiento | ks2255 | PR |
 | Michele Chen | mac545 | PR |
 | Rachel Larrivee | rml282 | PR |
-| Yitzy Rosenberg | yyr2 | PR |
 | Kelly Ly | kl883 | PR |
 | Shirley Chen | sc2552 | PR |
 | Ching Pang | cp546 | Ram Pump |
 | Cheer Tsang | ct542 | Ram Pump |
 | Inigo Cabrera Goni | ic347 | Ram Pump |
 | Alyssa Ju | hj243 | Ram Pump |
+| **Hannah Si (STL)** | hs649 | Research IT |
 | Elena Pertsalis | ep447 | Research IT |
-| Hannah Si | hs649 | Research IT |
 | Lois Lee | ll556 | Sensor Dev |
 | Sonu Kapoor | stk53 | Sensor Dev |
 | Srilekha Vangavolu | sv397 | Sensor Dev |
