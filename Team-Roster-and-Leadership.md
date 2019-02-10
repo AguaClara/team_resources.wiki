@@ -1,18 +1,19 @@
 | Name            | NetID  | Position             |
 | --------------- | ------ | -------------------- |
 | Matt Cimini     | mhc92  | Team Lead            |
-| Sidney Lok      | sgl38  | Team Lead            |
-| Jillian Whiting | jpw236 | Team Lead            |
-| Victoria Zhang  | vxz3   | Dissolved Species RA |
-| Helen Hsu       | hh462  | Going Global RA      |
-| Eldor Bekpulatov| eb654  | Apps & Algorithms RA |
-| Jonathan Harris | jdh345 | Particle Removal RA  |
+| Rosie Krasnoff  | rkk57  | Team Lead            | 
+| Justin Conneely | jtc284 | Team Lead            |
+| Isa Kaminsky    | imk28  | Going Global RA      |
+| Matt Cimini     | mhc92  | Apps & Algorithms RA |
+| Kanha Matai     | km694  | Dissolved Species/Particle Removal RA |
+| Jonathan Harris | jdh345 | Dissolved Species/Particle Removal RA  |
+| Tigran Mehrabyan| tm545  | Dissolved Species/Fabrication RA  |
 | Maile McCann    | mm2498 | Fabrication RA       |
-| Cheer Tsang     | ct542  | Particle Removal RA  |
-| Zac Chen        | zc76   | Wastewater RA        |
-| Clare O'Connor  | ceo45  | Grader               |
-| Shuo Han        | sh2439 | Grader               |
-| Erica Marroquin | em628  | Grader               |
+| Ananya Gangadhar| ag757  | Wastewater RA        | 
+| Felix Yang      | ceo45  | Grader               |
+| Sidney Lok      | sgl38  | Grader               |
+| Helen Hsu       | hh462  | Grader               |
+
 
 | Name                  | NetID | Subteam  | Course |
 | --------------------- | ----- | -------- | ------ |
