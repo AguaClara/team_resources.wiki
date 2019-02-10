@@ -7,8 +7,20 @@ We will also try to compile FAQ's from each experts and post them on this page!
 ## ProCoDA
 * Jillian Whiting (jpw236)
 * Cheer Tsang (ct542)
+
 ## Fabrication
 * Maile McCann (mm2498)
 * Sidney Lok (sgl38)
+
 ## OnShape
 * Connor Li (cl852)
+* Eric Dalpe (ed422)
+
+## python
+* Oliver Leung (oal22)
+* Hannah Si (hs649)
+
+## General Lab Techniques
+* Desiree Sausele (djs469)
+* Jillian Whiting (jpw236)
+
