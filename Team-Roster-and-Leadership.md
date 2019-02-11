@@ -17,7 +17,7 @@
 
 | Name                  | NetID | Subteam  |
 | --------------- | ------ | -------------------- |
-| **Aaron Yao-Smith (STL)** | aty25 | AIDE: Code |
+| *Aaron Yao-Smith (STL)* | aty25 | AIDE: Code |
 | Eric Ma | exm4 | AIDE: Code |
 | Vinita Sinha | vs339 | AIDE: Code |
 | Zhen Xiao | zx36 | AIDE: Code |
@@ -29,7 +29,7 @@
 | Julia Ahrens | jta44 | AIDE: Template |
 | Paul Rozzi | pgr38 | AIDE: Template |
 | Timothy Reeves | tjr239 | AIDE: Template |
-| **Connor Li** (STL) | cl852 | AIDE: Template 1 LPS |
+| **Connor Li (STL)** | cl852 | AIDE: Template 1 LPS |
 | Lydia Choi | lc796 | AIDE: Template 1 LPS |
 | Jacob Wyrick | jmw497 | AIDE: Template 1 LPS |
 | Ada Lian | al894 | C-NARC |
