@@ -13,6 +13,14 @@
 | Felix Yang      | fyy2   | Grader               |
 | Sidney Lok      | sgl38  | Grader               |
 | Helen Hsu       | hh462  | Grader               |
+| Cheer Tsang     | ct542  | Monday Night Class Chair|
+| Desiree Sausele | djs469 | Safety/Training Chair|
+| Lois Lee        | ll556  | Outreach/Professional Development Chair|
+| Eric Dalpe      | ed422  | Leadership/Feedback Sessions Chair|
+| Anishka Singh   | as2643 | Recruitment Chair    |
+| Ching Pang      | cp546  | Community Chair      |
+| Sidney Lok      | sgl38  | Apparel Chair        |
+
 
 
 | Name                  | NetID | Subteam  |
