@@ -15,14 +15,14 @@ We understand that some laboratory users may only use office space or computer f
 1. Complete Laboratory Safety and ChemWaste trainings.
 
 ## Proof of training procedure and gaining card access:
-* Complete the courses 
-* Go to the [plan home page](https://cornell.sabacloud.com/Saba/Web_spf/NA1PRD0089/common/profile/plans/emplo000000000075131/)
-* Under learning and certifications and the green circle, click completed
-* Click print certificate for EHS 2555 and EHS 2716 (perhaps print as pdf) or take a screenshot of the page showing you completed the two trainings. Name the file "yournetID proof of training"
-* send the two certificates from the completed courses to the safety chair, Desiree (djs469)
+1. Complete the courses `
+1. Go to the [plan home page](https://cornell.sabacloud.com/Saba/Web_spf/NA1PRD0089/common/profile/plans/emplo000000000075131/)`
+1. Under learning and certifications and the green circle, click completed`
+1. Click print certificate for EHS 2555 and EHS 2716 (perhaps print as pdf) or take a screenshot of the page showing you completed the two trainings. Name the file "yournetID proof of training"`
+1. send the two certificates from the completed courses to the safety chair, Desiree (djs469)`
 
 ## Check List
-** * Student ID Number (number that appears on your Cornell ID card)**
+* **Student ID Number (number that appears on your Cornell ID card)**
 * First and Last name and netID
 * Proof of training 
 * Email all the above info to [djs469@cornell.edu](mailto:djs469@cornell.edu) with title "yournetID proof of AguaClara training"
