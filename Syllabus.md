@@ -9,7 +9,7 @@
 |Mon 2/4| **Monday Night Class:** New Member Orientation, [How Water Flows Through A Plant](https://drive.google.com/open?id=1fBK_xIWLtS8J2mwtSIOruuky0Fnq-ZYS) |
 |Fri 2/8|  |Detailed Task List in Github Issues Due. Fabrication Training Due, Research: ProCoDA Training Due, Begin looking at [Python Tutorial](https://github.com/AguaClara/aguaclara_tutorial/)|
 |Mon 2/11| **Monday Night Class:** Technical Writing Tips with Will/Monroe's Motivational Speech | |
-|Fri 2/15| | [Python Training](https://github.com/AguaClara/aguaclara_tutorial/) Due (Be sure to do the [Atom Installation](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation) prior to attempting the interactive tutorial)|
+|Fri 2/15| | [Interactive Tutorials](https://github.com/AguaClara/aguaclara_tutorial/) Due (Be sure to do the [Atom Installation](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation) prior to attempting the interactive tutorial)|
 |Mon 2/18| **Monday Night Class:** Honduras Trip Update 2019 | |
 |Fri 2/22| |[Research Report 1 Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) (Abstract, Introduction, Literature Review, and Previous Work) and [Feedback Form 1 Due](https://goo.gl/forms/fNxj38Dx6EY7uVHY2)|
 |Sat 2/23 - Tues 2/26 | **February Break Break No Class**| |
