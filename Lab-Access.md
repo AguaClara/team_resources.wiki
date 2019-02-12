@@ -22,7 +22,7 @@ We understand that some laboratory users may only use office space or computer f
 * send the two certificates from the completed courses to the safety chair, Desiree (djs469)
 
 ## Check List
-*** Student ID Number (number that appears on your Cornell ID card)**
+** * Student ID Number (number that appears on your Cornell ID card)**
 * First and Last name and netID
 * Proof of training 
 * Email all the above info to [djs469@cornell.edu](mailto:djs469@cornell.edu) with title "yournetID proof of AguaClara training"
