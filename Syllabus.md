@@ -19,7 +19,7 @@
 |Fri 3/15| | [Research Report 2](hhttps://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) Due|
 |Mon 3/18| **Monday Night Class:** Symposiums!| |
 |Fri 3/22|||
-|Mon 3/25|**Monday Night Class:** ||
+|Mon 3/25|**Monday Night Class:** (Tentative) Alumni Panel - *Mandatory for all members* ||
 |Fri 3/29| | [Feedback Form 2 Due](https://goo.gl/forms/RQ3NMvVelDjWXhS02)|
 |Sat 3/30 - Sun 4/7| **Spring Break No Class**| |
 |Mon 4/8| **Monday Night Class:**| |
