@@ -1,4 +1,7 @@
 # Research Reports
+
+For technical writing tips, please see [Will's presentation](https://drive.google.com/file/d/1fBK_xIWLtS8J2mwtSIOruuky0Fnq-ZYS/view?usp=sharing) on how to write reports!
+
 ## Overview
 Research teams are required to submit a research report approximately every month, or as noted on the syllabus. The exercise is not intended to add extra work, but rather facilitate a joint team effort of learning and reflection.
 
