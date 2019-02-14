@@ -10,12 +10,12 @@
 |Fri 2/8|  |Detailed Task List in Github Issues Due. Fabrication Training Due, Research: ProCoDA Training Due, Begin looking at [Python Tutorial](https://github.com/AguaClara/aguaclara_tutorial/)|
 |Mon 2/11| **Monday Night Class:** [Technical Writing Tips with Will](https://drive.google.com/file/d/1fBK_xIWLtS8J2mwtSIOruuky0Fnq-ZYS/view?usp=sharing)/Monroe's Motivational Speech | |
 |Fri 2/15| | [Interactive Tutorials](https://github.com/AguaClara/aguaclara_tutorial/) Due (Be sure to do the [Atom Installation](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation) prior to attempting the interactive tutorial)|
-|Mon 2/18| **Monday Night Class:** Honduras Trip Update 2019 | |
+|Mon 2/18| **Monday Night Class:** Honduras Trip Update 2019 *Mandatory for all members* | |
 |Fri 2/22| |[Research Report 1 Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) (Abstract, Introduction, Literature Review, and Previous Work) and [Feedback Form 1 Due](https://goo.gl/forms/fNxj38Dx6EY7uVHY2)|
 |Sat 2/23 - Tues 2/26 | **February Break Break No Class**| |
 |Mon 3/4| **Monday Night Class:** ||
 |Fri 3/8| | |
-|Mon 3/11| **Monday Night Class:**| |
+|Mon 3/11| **Monday Night Class:** (Tentative) How to Give a Presentation *Mandatory for New Members* | |
 |Fri 3/15| | [Research Report 2](hhttps://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) Due|
 |Mon 3/18| **Monday Night Class:** Symposiums!| |
 |Fri 3/22|||
@@ -24,7 +24,7 @@
 |Sat 3/30 - Sun 4/7| **Spring Break No Class**| |
 |Mon 4/8| **Monday Night Class:**| |
 |Fri 4/12| |[Research Report 3 Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines)|
-|Mon 4/15| **Monday Night Class:** Latin American Studies Program - Professor Kenneth Roberts | |
+|Mon 4/15| **Monday Night Class:** Latin American Studies Program - Professor Kenneth Roberts *Mandatory for all members* | |
 |Mon 4/22| **Monday Night Class:**| |
 |Fri 4/26| | [Final Research Report Draft Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) to **Research Adviser** by 11:59PM|
 |Sun 5/5| | Final Presentations Due @ 5 PM|
