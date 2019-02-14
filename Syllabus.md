@@ -15,7 +15,7 @@
 |Sat 2/23 - Tues 2/26 | **February Break Break No Class**| |
 |Mon 3/4| **Monday Night Class:** ||
 |Fri 3/8| | |
-|Mon 3/11| **Monday Night Class:** (Tentative) How to Give a Presentation *Mandatory for New Members* | |
+|Mon 3/11| **Monday Night Class:** (Tentative) How to Give a Presentation - *Mandatory for New Members* | |
 |Fri 3/15| | [Research Report 2](hhttps://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) Due|
 |Mon 3/18| **Monday Night Class:** Symposiums!| |
 |Fri 3/22|||
@@ -24,7 +24,7 @@
 |Sat 3/30 - Sun 4/7| **Spring Break No Class**| |
 |Mon 4/8| **Monday Night Class:**| |
 |Fri 4/12| |[Research Report 3 Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines)|
-|Mon 4/15| **Monday Night Class:** Latin American Studies Program - Professor Kenneth Roberts *Mandatory for all members* | |
+|Mon 4/15| **Monday Night Class:** Latin American Studies Program - Professor Kenneth Roberts - *Mandatory for all members* | |
 |Mon 4/22| **Monday Night Class:**| |
 |Fri 4/26| | [Final Research Report Draft Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) to **Research Adviser** by 11:59PM|
 |Sun 5/5| | Final Presentations Due @ 5 PM|
