@@ -7,7 +7,7 @@
 |Mon 1/28 | **Monday Night Class: Administrative Essentials, Team Reveal** Hollister 110, 7:30 PM|Group Discussion of past work/team challenges|
 |Fri 2/1| | Complete the [online lab safety training](https://github.com/AguaClara/team_resources/wiki/Lab-Access) by the time you arrive in class. Update Team Github wiki page.|
 |Mon 2/4| **Monday Night Class:** New Member Orientation, [How Water Flows Through A Plant](https://drive.google.com/open?id=1fBK_xIWLtS8J2mwtSIOruuky0Fnq-ZYS) |
-|Fri 2/8|  |Detailed Task List in Github Issues Due. Fabrication Training Due, Research: ProCoDA Training Due, Begin looking at [Python Tutorial](https://github.com/AguaClara/aguaclara_tutorial/)|
+|Fri 2/8|  |Detailed Task List in Github Issues Due. [Fabrication Training](https://docs.google.com/document/d/1oKBYZPuqcfTBDP624jaRD7Ykl9NtZO3WvmRFSoPNW4g/edit?usp=sharing) Due, Research: ProCoDA Training Due, Begin looking at [Python Tutorial](https://github.com/AguaClara/aguaclara_tutorial/)|
 |Mon 2/11| **Monday Night Class:** [Technical Writing Tips with Will](https://drive.google.com/file/d/1fBK_xIWLtS8J2mwtSIOruuky0Fnq-ZYS/view?usp=sharing)/Monroe's Motivational Speech | |
 |Fri 2/15| | [Interactive Tutorials](https://github.com/AguaClara/aguaclara_tutorial/) Due (Be sure to do the [Atom Installation](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation) prior to attempting the interactive tutorial)|
 |Mon 2/18| **Monday Night Class:** Honduras Trip Update 2019 - *Mandatory for all members* | |
