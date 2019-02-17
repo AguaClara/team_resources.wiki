@@ -13,7 +13,7 @@
 |Mon 2/18| **Monday Night Class:** Honduras Trip Update 2019 - *Mandatory for all members* | |
 |Fri 2/22| |[Research Report 1 Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) (Abstract, Introduction, Literature Review, and Previous Work) |
 |Sat 2/23 - Tues 2/26 | **February Break Break No Class**| |
-|Fri 3/1| |[Feedback Form 1 Due](https://goo.gl/forms/fNxj38Dx6EY7uVHY2), meet with your RA to discuss by 3/8|
+|Fri 3/1| |Feedback Form 1 Due, meet with your RA to discuss by 3/8|
 |Mon 3/4| **Monday Night Class:** ||
 |Fri 3/8| | Have a feedback meeting with your RA by today |
 |Mon 3/11| **Monday Night Class:** (Tentative) How to Give a Presentation - *Mandatory for New Members* | |
