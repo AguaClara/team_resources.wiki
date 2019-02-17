@@ -11,10 +11,11 @@
 |Mon 2/11| **Monday Night Class:** [Technical Writing Tips with Will](https://drive.google.com/file/d/1fBK_xIWLtS8J2mwtSIOruuky0Fnq-ZYS/view?usp=sharing)/Monroe's Motivational Speech | |
 |Fri 2/15| | [Interactive Tutorials](https://github.com/AguaClara/aguaclara_tutorial/) Due (Be sure to do the [Atom Installation](https://github.com/AguaClara/aguaclara_tutorial/wiki/Tutorial:-Atom-IDE-Installation) prior to attempting the interactive tutorial)|
 |Mon 2/18| **Monday Night Class:** Honduras Trip Update 2019 - *Mandatory for all members* | |
-|Fri 2/22| |[Research Report 1 Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) (Abstract, Introduction, Literature Review, and Previous Work) and [Feedback Form 1 Due](https://goo.gl/forms/fNxj38Dx6EY7uVHY2)|
+|Fri 2/22| |[Research Report 1 Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) (Abstract, Introduction, Literature Review, and Previous Work) |
 |Sat 2/23 - Tues 2/26 | **February Break Break No Class**| |
+|Fri 3/1| |[Feedback Form 1 Due](https://goo.gl/forms/fNxj38Dx6EY7uVHY2), meet with your RA to discuss by 3/8|
 |Mon 3/4| **Monday Night Class:** ||
-|Fri 3/8| | |
+|Fri 3/8| | Have a feedback meeting with your RA by today |
 |Mon 3/11| **Monday Night Class:** (Tentative) How to Give a Presentation - *Mandatory for New Members* | |
 |Fri 3/15| | [Research Report 2](hhttps://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) Due|
 |Mon 3/18| **Monday Night Class:** Symposiums!| |
