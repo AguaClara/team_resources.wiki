@@ -14,13 +14,13 @@
 |Fri 2/22| |[Research Report 1 Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) (Abstract, Introduction, Literature Review, and Previous Work) |
 |Sat 2/23 - Tues 2/26 | **February Break Break No Class**| |
 |Fri 3/1| |Feedback Form 1 Due, meet with your RA to discuss by 3/8|
-|Mon 3/4| **Monday Night Class:** ||
+|Mon 3/4| **Monday Night Class:** [EARS](http://orgsync.rso.cornell.edu/org/ears)(Empathy, Assistance and Referral Service) Training - *Mandatory for All Members* ||
 |Fri 3/8| | Have a feedback meeting with your RA by today |
 |Mon 3/11| **Monday Night Class:** (Tentative) How to Give a Presentation - *Mandatory for New Members* | |
 |Fri 3/15| | [Research Report 2](hhttps://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) Due|
 |Mon 3/18| **Monday Night Class:** Symposiums!| |
 |Fri 3/22|||
-|Mon 3/25|**Monday Night Class:** (Tentative) Alumni Panel - *Mandatory for all members* ||
+|Mon 3/25|**Monday Night Class:** (Tentative) Alumni Panel (8:00 PM) - *Mandatory for all members* ||
 |Fri 3/29| | [Feedback Form 2 Due](https://goo.gl/forms/RQ3NMvVelDjWXhS02)|
 |Sat 3/30 - Sun 4/7| **Spring Break No Class**| |
 |Mon 4/8| **Monday Night Class:**| |
