@@ -1,3 +1,4 @@
+## Expectations, signed by all members
 [Expectations document](https://drive.google.com/file/d/1CuwvwWo91H7XQRXR02KZVFNXLXaIekyt/view?usp=sharing)
 
 ## How to turn in assignments
