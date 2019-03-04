@@ -8,7 +8,7 @@ We will also try to compile FAQ's from each experts and post them on this page!
 * Jillian Whiting (jpw236)
 * Cheer Tsang (ct542)
 
-## Fabrication - see the [Fabrication Training document](https://docs.google.com/document/d/1oKBYZPuqcfTBDP624jaRD7Ykl9NtZO3WvmRFSoPNW4g/edit?usp=sharing) to be refreshed on tools we have in the lab
+## Fabrication - see the [Fabrication Training document](https://docs.google.com/document/d/1oKBYZPuqcfTBDP624jaRD7Ykl9NtZO3WvmRFSoPNW4g/edit?usp=sharing) for a refresher on tools we have in the lab
 * Maile McCann (mm2498)
 * Sidney Lok (sgl38)
 
