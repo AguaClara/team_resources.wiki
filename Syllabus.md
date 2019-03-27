@@ -23,7 +23,7 @@
 |Mon 3/25|**Monday Night Class:** Alumni Panel (8:00 PM) - *Mandatory for all members* ||
 |Fri 3/29| | [Feedback Form 2 Due](https://docs.google.com/forms/d/e/1FAIpQLSfu0Ej-8SZOEcEkRB7jyewmH81ZtqEdIvEMjC2xtvKGgCfZcw/viewform?usp=sf_link), meet with your RA to discuss by 4/12|
 |Sat 3/30 - Sun 4/7| **Spring Break No Class**| |
-|Mon 4/8| **Monday Night Class:**n __Optional Discussion__ of Technical Feedback Sessions| |
+|Mon 4/8| **Monday Night Class:** [Optional] Discussion of Technical Feedback Sessions| |
 |Fri 4/12| |[Research Report 3 Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines)|
 |Mon 4/15| **Monday Night Class:** Latin American Studies Program - Professor Kenneth Roberts - *Mandatory for all members* | |
 |Mon 4/22| **Monday Night Class:** Python Analysis with Research IT| |
