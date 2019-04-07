@@ -29,6 +29,6 @@
 |Mon 4/22| **Monday Night Class:** Python Analysis with Research IT| |
 |Fri 4/26| | [Final Research Report Draft Due](https://github.com/AguaClara/team_resources/wiki/Research-Report-Guidelines) to **Research Adviser** by 11:59PM|
 |Sun 5/5| | Final Presentations Due @ 5 PM|
-|Mon 5/6| Leadership Transition Meeting - *Mandatory for all Spring 2019 and Fall 2019 Leadership*| |
+|Mon 5/6| **Monday Night Class:** Leadership Transition Meeting - *Mandatory for all Spring 2019 and Fall 2019 Leadership*| |
 |Tues 5/7| |Final Research Report Due by 11 AM to aguaclaragraders@gmail.com, Presentation Critiques due at 11:59PM|
 |Sat 5/12| |Cleanup Checklist - Must be completed with your RA|
