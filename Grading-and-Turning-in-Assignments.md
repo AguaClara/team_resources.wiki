@@ -1,6 +1,5 @@
 ## Expectations, signed by all members
 [Expectations document](https://drive.google.com/file/d/1CuwvwWo91H7XQRXR02KZVFNXLXaIekyt/view?usp=sharing)
-[Click me](https://docs.google.com/presentation/d/1HEkEorttXHNAPiMLl-n_UnZxbZBOzmYZu7aNquDV0YE/edit?usp=sharing)
 
 ## How to turn in assignments
 To turn in the interactive tutorial or report drafts, email the github link to the assignment to aguaclaragraders@gmail.com by 11:59 pm on the due date. Only one member of your subteam needs to email the grader and should copy everyone else on the subteam as well as your **research advisor.** If you ever have concerns about being able to complete a report by the due date, you are welcome to reach out to the graders and ask for a extension. If you are reasonable about your request, they will likely grant you more time to complete the assignment.
