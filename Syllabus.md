@@ -33,4 +33,4 @@
 |Mon 5/6| **Monday Night Class:** <br />7:30-8:30 Open forum to discuss 2 credit option - *Optional bonus MNC* <br /> 8:30-9:30 Leadership Transition Meeting - *Mandatory for all Spring 2019 and Fall 2019 Leadership*| |
 |Fri 5/10| |Final Research Report due to aguaclaragraders@gmail.com by 11:59PM (5PM if you want to rage at Matt's)|
 |Sun 5/12| |Cleanup Checklist - Must be completed with your RA|
-|Thurs 5/16| |Presentation Critiques due at 11:59PM|
+|Sat 5/18| |Presentation Critiques due at 11:59PM|
