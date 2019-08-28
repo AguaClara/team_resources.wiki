@@ -1,4 +1,12 @@
-Welcome to the AguaClara Team Resources Wiki! You'll be able to find important documents like the Syllabus and Team Roster here. 
+# Time to apply for Fall 2019!
+
+Information Sessions: September 4th and 5th, 3:30 - 4:30, Hollister McManus lounge 
+Deadline to apply: Thursday, September 4th
+Interviews: Sep 4th - 7th
+
+# Welcome to the AguaClara Team Resources Wiki! 
+
+You'll be able to find important documents like the [[Syllabus]] and [[Team Roster]] here. 
 
 [Team challenges for Fall 2019](https://docs.google.com/document/d/1E7r30M_aJlBU2SQ5DZODFRrgh-LjhgoqCIijCLenqO0/edit?usp=sharing)
 
