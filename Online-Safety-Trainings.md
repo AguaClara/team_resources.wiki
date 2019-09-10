@@ -7,8 +7,8 @@ We understand that some laboratory users may only use office space or computer f
 
 **Procedure for completing these trainings:**
 
-* Register for all EH&S Training (both classroom & on-line activities) via CU Learn:+ 
-* On the “Search Catalog” page, type the course number in the Search Catalog box (example: search for "2555" for lab safety training)
+* Navigate to the [CU Learn Homepage](https://cornell.sabacloud.com/Saba/Web_spf/NA1PRD0089/app/dashboard;spf-url=local%2F)
+* In the search bar at the top, type the course numbers in the Search Catalog box (example: search for "2555" for lab safety training)
 * Click on the [Enroll] to launch the training activity
 * Make sure your choose the web-based training module, not classroom.
 * Complete Laboratory Safety and ChemWaste trainings.
