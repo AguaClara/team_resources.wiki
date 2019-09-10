@@ -6,6 +6,7 @@
  | Friday, 9/20 |  | Detailed Task List in Github Issues Due. Fabrication Training Due, Research: ProCoDA Training Due, Begin looking at Python Tutorial | 
  | Monday, 9/23 | Monday Night Class: Honduras Trip Update 2019 - Mandatory for all members |  | 
  | Friday, 9/27 |  | Interactive Python Tutorials Due | 
+ | Saturday 9/28 | | Cornell Water Filtration Plant Tour: 4:30, followed by Weber-Shirk Potluck |
  | Monday, 9/30 | Monday Night Class: Python and Colab tutorial |  | 
  | Friday, 10/4 |  | Research Report 1 Due (Abstract, Introduction, Literature Review, and Previous Work) | 
  | Monday, 10/7 | Monday Night Class: Alumni Panel - Mandatory for all members | Feedback Form 1 Due, meet with your RA to discuss by 10/11 | 
