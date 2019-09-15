@@ -1,26 +1,24 @@
 | Name            | NetID  | Position             |
 | --------------- | ------ | -------------------- |
-| Matt Cimini     | mhc92  | Team Lead            |
 | Rosie Krasnoff  | rkk57  | Team Lead            | 
+| Ian Cullings | idc25 | Team Lead |
 | Justin Conneely | jtc284 | Team Lead            |
-| Isa Kaminsky    | imk28  | Going Global RA      |
-| Matt Cimini     | mhc92  | Apps & Algorithms RA |
-| Kanha Matai     | km694  | Dissolved Species/Particle Removal RA |
-| Jonathan Harris | jdh345 | Dissolved Species/Particle Removal RA  |
+| Yitzy Rosenberg | yyr2  | Going Global RA      |
+| Eric Dalpe     | ed422  | Apps & Algorithms RA |
+| Barbara Oramah | bio4  | Dissolved Species/Particle Removal RA |
+| Lainey Reed | ekr42 | Dissolved Species/Particle Removal RA  |
 | Tigran Mehrabyan| tm545  | Dissolved Species/Fabrication RA  |
-| Maile McCann    | mm2498 | Fabrication RA       |
+| Srilekha Vangavolu | sv397 | Fabrication RA       |
 | Ananya Gangadhar| ag757  | Wastewater RA        | 
-| Felix Yang      | fyy2   | Grader               |
-| Sidney Lok      | sgl38  | Grader               |
-| Helen Hsu       | hh462  | Grader               |
-| Cheer Tsang     | ct542  | Monday Night Class Chair|
-| Desiree Sausele | djs469 | Safety/Training Chair|
-| Lois Lee        | ll556  | Outreach/Professional Development Chair|
-| Eric Dalpe      | ed422  | Leadership/Feedback Sessions Chair|
-| Anishka Singh   | as2643 | Recruitment Chair    |
-| Ching Pang      | cp546  | Community Chair      |
-| Sidney Lok      | sgl38  | Apparel Chair        |
+| Luke Meyer     | lcm227  | Monday Night Class Chair|
+| Cara Smith | cjs354 | Safety, Training, & Finance Chair|
+| Sarah Huang | slh268 | Outreach & Professional Development Chair|
+| Sam Hertle | sjh323 | Leadership & Feedback Sessions Chair|
+| Ching Pang | cp546 | Recruitment & Community Co-Chair    |
+| Kiki Lo | jkl223  | Recruitment & Community Co-Chair      |
+| Nina Blahut| nab238 | Apparel Chair        |
 
+<br> </br>
 
 | Name | NetID | Subteam |
 | --- | --- | --- | 
