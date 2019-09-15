@@ -22,100 +22,90 @@
 | Sidney Lok      | sgl38  | Apparel Chair        |
 
 
-
-| Name                  | NetID | Subteam  |
-| --------------- | ------ | -------------------- |
-| **Aaron Yao-Smith (STL)** | aty25 | AIDE: Code |
-| Eric Ma | exm4 | AIDE: Code |
-| Vinita Sinha | vs339 | AIDE: Code |
-| Zhen Xiao | zx36 | AIDE: Code |
-| **Oliver Leung (STL)** | oal22 | AIDE: Design |
-| Swastik Chaki | sc2267 | AIDE: Design |
-| Selena Kang | sk2426 | AIDE: Design |
-| Sneha Nagarajan | sn583 | AIDE: Design |
-| **Eric Dalpe (STL)** | ed422 | AIDE: Template |
-| Julia Ahrens | jta44 | AIDE: Template |
-| Paul Rozzi | pgr38 | AIDE: Template |
-| Timothy Reeves | tjr239 | AIDE: Template |
-| **Connor Li (STL)** | cl852 | AIDE: Template 1 LPS |
-| Lydia Choi | lc796 | AIDE: Template 1 LPS |
-| Jacob Wyrick | jmw497 | AIDE: Template 1 LPS |
-| Ada Lian | al894 | C-NARC |
-| Valentine Starnes | vs344 | C-NARC |
-| Yeonjin Yun | yy374 | C-NARC |
-| Emily Wood | ew465 | Dissolved Gas |
-| Saul Bernaber | sb883 | Dissolved Gas |
-| Thomas Bradford | tsb49 | Dissolved Gas |
-| Dana Owens | dlo49 | Floc App |
-| Natalie Gilbert Isak | ngi2 | Floc App |
-| Richard Yu | ry275 | Floc App |
-| Emily Spiek | eas397 | Fluoride: Auto |
-| Melissa Louie | ml897 | Fluoride: Auto |
-| Desiree Sausele | djs469 | Fluoride: Auto |
-| Dominic Grasso | dng35 | Fluoride: Auto |
-| Cindy Jin | cj359 | Fluoride: Grav |
-| Simar Kohli | sk2523 | Fluoride: Grav |
-| Sarah Huang | slh268 | Fluoride: Grav |
-| Emily Gibson | erg95 | HorFi |
-| Nicole Wang | new45 | HorFi |
-| Jessie Powell | jep355 | HorFi |
-| Luis Benitez | leb252 | HRS: Bot Geo |
-| Madeleine Lee | ml895 | HRS: Bot Geo |
-| Carmen Ortega Salan | co276 | HRS: Plate Settlers |
-| Luke Meyer | lcm227 | HRS: Plate Settlers |
-| Leena Sen | lps57 | HRS: Plate Settlers |
-| Carolyn Wang | jw2376 | Humic Acid |
-| Walter Guardado | wg249 | Humic Acid |
-| Matthew Lee | mbl222 | Humic Acid |
-| **Nicolette Ocasio (STL)** | neo7 | Investments |
-| Cindy Jin | cj369 | Investments |
+| Name | NetID | Subteam |
+| --- | --- | --- | 
+| **Anishka Singh (STL)** | **as2643** | **Public Relations** |
+| **Rachel Larrivee (STL)** | **rml282** | **Public Relations** |
+| **Michele Chen (STL)** | **mac545** | **Public Relations** |
+| Pablo Zubia | pz249 | Public Relations |
+| Shirley Chen | sc2552 | Public Relations |
+| Ariya Fang | ayf9 | Public Relations |
+| Jennifer Horowitz | jlh486 | Public Relations |
+| Irena Gao | ijg24 | Public Relations |
+| **Cindy Jin (STL)** | **cj369** | **Investments** |
 | Christin Li | cl829 | Investments |
-| Maria Christina Kalogera | mk2472 | Investments |
-| Aditi Athavale | asa85 | Investments |
-| Jenny Chan | jc2764 | Investments |
-| Chloe Wang | yw358 | Investments |
-| **Giancarlo Pacenza (STL)** | gap75 | POST |
-| Nathan Bala | nb378 | POST |
-| Ryan Richardson | rrr225 | POST |
-| Rishitha Thambireddy | rt457 | POST |
+| Selena Kang | sk2426 | Investments |
+| Alice Kim | hk583 | Investments |
+| Rebecca Holstein | rah366 | Investments |
+| **Tim Reeves (STL)** | **tjr239** | **AIDE: Onshape** |
+| Julia Ahrens | jta44 | AIDE: Onshape |
+| Kiki Lo | jkl223 | AIDE: Onshape |
+| Jahin Aishee | sta48 | AIDE: Onshape |
+| Eric Miao | em648 | AIDE: Onshape |
+| **Oliver Leung (STL)** | **oal22** | **AIDE: FeatureScript** |
+| Alanna Kim | yk557 | AIDE: FeatureScript |
+| Vera Liu | kl532 | AIDE: FeatureScript |
+| Elena Pertsalis | ep447 | AIDE: FeatureScript |
+| **Ryan Richardson (STL)** | **rrr225** | **AIDE: Python** |
+| Sneha Nagarajan | sn583 | AIDE: Python |
+| Candela Lencina | cl922 | AIDE: Python |
+| **Nathan Bala (STL)** | **nb378** | **POST** |
 | Ryan Tang | rjt95 | POST |
-| Chelsea Wang | yw299 | POST |
-| **Yitzy Rosenberg (STL)** | yyr2 | PR |
-| Ashley He | ach238 | PR |
-| Anishka Singh | as2643 | PR |
-| Charlie Thompson | cwt45 | PR |
-| Isa Kaminsky | imk28 | PR |
-| Kevin Sarmiento | ks2255 | PR |
-| Michele Chen | mac545 | PR |
-| Rachel Larrivee | rml282 | PR |
-| Kelly Ly | kl883 | PR |
-| Shirley Chen | sc2552 | PR |
-| Ching Pang | cp546 | Ram Pump |
-| Cheer Tsang | ct542 | Ram Pump |
-| Inigo Cabrera Goni | ic347 | Ram Pump |
-| Alyssa Ju | hj243 | Ram Pump |
-| **Hannah Si (STL)** | hs649 | Research IT |
-| Elena Pertsalis | ep447 | Research IT |
-| Lois Lee | ll556 | Sensor Dev |
-| Sonu Kapoor | stk53 | Sensor Dev |
-| Srilekha Vangavolu | sv397 | Sensor Dev |
-| Lawrence Li | ll678 | Sensor Dev |
-| Pablo Alonso Alguacil | pa396 | StaRS Filter Theory |
-| Ronya Strom | rs2472 | StaRS Filter Theory |
-| Barbara Oramah | bio4 | StaRS Filter Theory |
-| Lainey Reed | ekr42 | StaRS Filter Theory |
-| Sam Hertle | Sjh323 | StaRS FInE |
-| Whitney Denison | Wwd23 | StaRS FInE |
-| Lily falk | lmf238 | StaRS FInE |
+| Rishitha Thambireddy | rt457 | POST |
+| Giancarlo Pacenza | gap75 | POST |
+| Will Gao | wg253 | POST |
+| Andrew Chen | alc298 | POST |
+| **Hannah Si (STL)** | **hs649** | **Research IT** |
+| Alice Zhao | az297 | Research IT |
+| Chelsea Choi | cc2583 | Research IT |
+| **Dana Owens (STL)** | **dlo49** | **Floc App** |
+| Natalie Isak | ngi2 | Floc App |
+| Jessica Lu | jal482 | Floc App |
+| Erika Hauschild | esh79 | Floc App |
+| Yoona Chang | yc635 | Floc App |
+| Shania Fang | sf449 | UASB: Fab |
+| Dominic Grasso | dng35 | UASB: Fab |
+| Valentine Starnes | vs344 | UASB: Fab |
+| Kyra Frederick | kcf29 | UASB: Fab |
+| Lydia LaGorga | lcl66 | UASB: Fab |
+| Emily Liu | ezl5 | UASB: Fab |
+| Emily Wood | ew465 | UASB: Pilot |
+| Cara Smith | cjs354 | UASB: Pilot |
+| Ahad Ishfaq | ai274 | UASB: Pilot |
+| Francesca Bard | fmb54 | UASB: Pilot |
+| Madeline Garell | mpg95 | String Digester |
 | Antonio Martinez | apm234 | String Digester |
-| Gabriela Sibel | gvs27 | String Digester |
-| Kiki Lo | jkl223 | String Digester |
-| Zsofia Szegletes | zms28 | String Digester |
-| Jillian Whiting | jpw236 | Textbook |
-| Emily Liu | ezl5 | UASB: Design |
-| Nina Blahut | nab238 | UASB: Design |
-| Shania Fang | sf449 | UASB: Design |
-| Kanha Matai | km694 | UASB: Design |
-| Cara Smith | cjs354 | UASB: Research |
-| Rafael Heryapriadi | rh563 | UASB: Research |
-| Sayeeda Aishee | sta48 | UASB: Research |
+| Gaby Sibel | gvs27 | String Digester |
+| Valentina Dai | ld466 | String Digester |
+| Luis Benitez | leb252 | Unit Processes |
+| Ada Lian | al894 | Unit Processes |
+| Andrea Rio | ar2385 | Unit Processes |
+| Jena Rozanski | jmr485 | Unit Processes |
+| Sarah Paquin | smp339 | Unit Processes |
+| Rafaella Bruzual | rb697 | Unit Processes |
+| Justin Lee | jl3524 | Unit Processes |
+| Tyson Reed | tnr7 | Unit Processes |
+| Carolyn Wang | jw2376 | Humic Acid |
+| Lawrence Li | ll678 | Humic Acid |
+| Maya Shanti  | ms2664 | Humic Acid |
+| Ronya Strom | rs2472 | Dissolved Gas |
+| Iratxe Lopez de Subijana | il283 | Dissolved Gas |
+| Nandika Nair | nn84 | Dissolved Gas |
+| Melissa Louie | ml897 | Fluoride |
+| Sarah Huang | slh268 | Fluoride |
+| Cindy Jin | cj359 | Fluoride |
+| Emily Yueh | ey84 | Fluoride |
+| Kelly Ly | kl883 | Filtration Theory |
+| Claire Kenwood | cek225 | Filtration Theory |
+| Wenjie Lu | wl424 | Filtration Theory |
+| Nicole Wang | new45 | PF200 |
+| Jacob Wyrick | jmw497 | PF200 |
+| Whitney Denison | wwd23 | PF200 |
+| Fernando Merino | fm438 | PF200 |
+| Amy You | aly22 | PF200 |
+| Ching Pang | cp546 | Ram Pump |
+| Alycia Storch | ats228 | Ram Pump |
+| Payton Hunter | prh64 | Ram Pump |
+| Sonu Kapoor | stk53 | Sensor Dev |
+| Saul Bernaber | sb883 | Sensor Dev |
+| Rishik Zaparde | rz293 | Sensor Dev |
