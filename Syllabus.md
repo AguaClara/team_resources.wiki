@@ -3,7 +3,7 @@
  | Monday, 9/9 | Monday Night Class: Administrative Essentials, Team Reveal Hollister 110, 7:30 PM | Group Discussion of past work/team challenges | 
  | Friday, 9/13 |  | Complete the online lab safety training by the time you arrive in class. Update Team Github wiki page. | 
  | Monday, 9/16 | Monday Night Class: New Member Orientation, How Water Flows Through A Plant |  | 
- | Friday, 9/20 |  | Detailed Task List in Github Issues Due. Fabrication Training Due, Research: ProCoDA Training Due, Begin looking at Python Tutorial | 
+ | Friday, 9/20 |  |Fabrication Training Due, Begin looking at Python Tutorial | 
  | Monday, 9/23 | Monday Night Class: Honduras Trip Update 2019 - Mandatory for all members |  | 
  | Friday, 9/27 |  | Interactive Python Tutorials Due | 
  | Saturday 9/28 | | Cornell Water Filtration Plant Tour: 4:30, followed by Weber-Shirk Potluck |
