@@ -11,9 +11,9 @@
  | Friday, 10/4 |  | Research Report 1 Due (Abstract, Introduction, Literature Review, and Previous Work) | 
  | Monday, 10/7 | Monday Night Class: Alumni Panel - Mandatory for all members | Feedback Form 1 Due, meet with your RA to discuss by 10/11 | 
  | Sat 10/12 - Tues 10/15 | Fall Break Break No Class |  | 
-" | Mon, 10/21 | Monday Night Class: Economics in AguaClara	 |  | "
+ | Mon, 10/21 | Monday Night Class: Economics in AguaClara - Mandatory for all members |  |
  | Fri, 10/25 |  | Research Report 2 Due | 
- | Mon, 10/28 | Monday Night Class: Symposiums! |  | 
+ | Mon, 10/28 | Monday Night Class: Symposiums! - Mandatory for all members|  | 
  | Fri, 11/1 |  |  | 
  | Mon, 11/4 | Monday Night Class: |  | 
  | Fri, 11/8 |  | Feedback Form 2 Due, meet with your RA to discuss by 4/12 | 
@@ -24,7 +24,7 @@
  | Tues, 11/26 |  | Final Research Report Draft Due to Research Adviser by 11:59PM | 
  | Mon, 12/2 | Monday Night Class: Talent Show? |  | 
  | Sun, 12/8 |  | Final Presentations Due @ 11:59 PM | 
- | Mon, 12/9 | Leadership Transition Meeting |  | 
+ | Mon, 12/9 | Leadership Transition Meeting - Mandatory for old/new leadership |  | 
  | Fri, 12/13 |  | Final Research Report due to aguaclaragraders@gmail.com by 11:59PM| 
  | Sun, 12/15 |  | Cleanup Checklist - Must be completed with your RA | 
  | Sat, 12/21 |  | Presentation Critiques due at 11:59PM | 
