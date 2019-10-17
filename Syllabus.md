@@ -15,14 +15,14 @@
  | Fri, 10/25 |  | Research Report 2 Due | 
  | Mon, 10/28 | Monday Night Class: Symposiums! - Mandatory for all members|  | 
  | Fri, 11/1 |  |  | 
- | Mon, 11/4 | Monday Night Class: |  | 
+ | Mon, 11/4 | Monday Night Class: Talking with AguaClara Reach and AguaClara El Pueblo	|  | 
  | Fri, 11/8 |  | Feedback Form 2 Due, meet with your RA to discuss by 4/12 | 
- | Mon, 11/11 | Monday Night Class: |  | 
+ | Mon, 11/11 | Monday Night Class: How to Present & Technical Writing	|  | 
  | Fri, 11/15 |  | Research Report 3 Due | 
- | Mon, 11/18 | Monday Night Class: |  | 
- | Mon, 11/25 | Monday Night Class: |  | 
+ | Mon, 11/18 | Monday Night Class: Monroe's Motivational Speech	|  | 
+ | Mon, 11/25 | No MNC, enjoy Thanksgiving Break! |  | 
  | Tues, 11/26 |  | Final Research Report Draft Due to Research Adviser by 11:59PM | 
- | Mon, 12/2 | Monday Night Class: Talent Show? |  | 
+ | Mon, 12/2 | Monday Night Class: Talent Show and Freshmen Present |  | 
  | Sun, 12/8 |  | Final Presentations Due @ 11:59 PM | 
  | Mon, 12/9 | Leadership Transition Meeting - Mandatory for old/new leadership |  | 
  | Fri, 12/13 |  | Final Research Report due to aguaclaragraders@gmail.com by 11:59PM| 
