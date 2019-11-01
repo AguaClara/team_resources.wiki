@@ -6,6 +6,6 @@ You'll be able to find important documents like the [[Syllabus]] and [[Team Rost
 
 [Template for reports](https://github.com/AguaClara/team_resources/blob/dbcf72631327c8e31748fd6b95f689fe22d4cecb/TemplateUpdated.md)
 
-[Data from our plants](https://fusiontables.google.com/DataSource?docid=1lgxjPxZ8_V6OyA0Wa19iGpuZKKn1mBf1chJOgkqU#rows:id=1)
+[Data from our plants](https://gpacenza.github.io/post-site/plant)
 
 [AguaClara Textbook](https://aguaclara.github.io/Textbook/)
