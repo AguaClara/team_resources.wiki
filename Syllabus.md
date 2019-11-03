@@ -16,7 +16,7 @@
  | Mon, 10/28 | Monday Night Class: Symposiums! - Mandatory for all members|  | 
  | Fri, 11/1 |  |  | 
  | Mon, 11/4 | Monday Night Class: Talking with AguaClara Reach and AguaClara El Pueblo	|  | 
- | Fri, 11/8 |  | Feedback Form 2 Due, meet with your RA to discuss by 4/12 | 
+ | Fri, 11/8 |  | Feedback Form 2 Due, meet with your RA to discuss by 11/15 | 
  | Mon, 11/11 | Monday Night Class: How to Present & Technical Writing	|  | 
  | Fri, 11/15 |  | Research Report 3 Due | 
  | Mon, 11/18 | Monday Night Class: Monroe's Motivational Speech	|  | 
