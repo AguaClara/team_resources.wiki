@@ -42,8 +42,6 @@
 | Eric Miao | em648 | AIDE: Onshape |
 | **Oliver Leung (STL)** | **oal22** | **AIDE: FeatureScript** |
 | Alanna Kim | yk557 | AIDE: FeatureScript |
-| Vera Liu | kl532 | AIDE: FeatureScript |
-| Elena Pertsalis | ep447 | AIDE: FeatureScript |
 | **Ryan Richardson (STL)** | **rrr225** | **AIDE: Python** |
 | Sneha Nagarajan | sn583 | AIDE: Python |
 | Candela Lencina | cl922 | AIDE: Python |
@@ -55,7 +53,6 @@
 | Andrew Chen | alc298 | POST |
 | **Hannah Si (STL)** | **hs649** | **Research IT** |
 | Alice Zhao | az297 | Research IT |
-| Chelsea Choi | cc2583 | Research IT |
 | **Natalie Isak (STL)** | **ngi2** | **Floc App** |
 | Jessica Lu | jal482 | Floc App |
 | Erika Hauschild | esh79 | Floc App |
