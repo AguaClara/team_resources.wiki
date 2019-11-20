@@ -56,8 +56,7 @@
 | **Hannah Si (STL)** | **hs649** | **Research IT** |
 | Alice Zhao | az297 | Research IT |
 | Chelsea Choi | cc2583 | Research IT |
-| **Dana Owens (STL)** | **dlo49** | **Floc App** |
-| Natalie Isak | ngi2 | Floc App |
+| **Natalie Isak (STL)** | **ngi2** | **Floc App** |
 | Jessica Lu | jal482 | Floc App |
 | Erika Hauschild | esh79 | Floc App |
 | Yoona Chang | yc635 | Floc App |
