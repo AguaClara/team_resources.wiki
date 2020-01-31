@@ -1,8 +1,8 @@
  | Date | Class Topic | Research Work Due | 
  | ---- | ------ | ------ | 
- | Monday, 2/3 | Monday Night Class: Administrative Essentials, Team Reveal Kimball B11, 7:30 PM | [Review Challenges Doc](https://docs.google.com/document/d/1-ho2_sVBizHmAGyc8va70AYPuCBV_RvoNBqngVLivLU/edit#heading=h.xrj65a54xsl3) | 
- | Friday, 9/13 |  | Complete the online lab safety training by the time you arrive in class. Update Team Github wiki page. | 
- | Monday, 9/16 | Monday Night Class: New Member Orientation, How Water Flows Through A Plant |  | 
+ | Monday, 2/3 | Monday Night Class: Administrative Essentials, Team Reveal Kimball B11, 7:30 PM | [Review Challenges Doc](https://docs.google.com/document/d/1-ho2_sVBizHmAGyc8va70AYPuCBV_RvoNBqngVLivLU/edit#heading=h.xrj65a54xsl3).  Create Meeting Times with team members and RAs. | 
+ | Friday, 2/7 |  | Complete the online lab safety training. Update Team Github wiki page. | 
+ | Monday, 2/10 | Monday Night Class: Github/Python Tutorial, Lab Work time |  | 
  | Friday, 9/20 |  |Fabrication Training Due, Begin looking at Python Tutorial | 
  | Monday, 9/23 | Monday Night Class: Honduras Trip Update 2019 - Mandatory for all members |  | 
  | Friday, 9/27 |  | Interactive Python Tutorials Due | 
