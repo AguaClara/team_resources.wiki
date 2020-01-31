@@ -1,6 +1,6 @@
  | Date | Class Topic | Research Work Due | 
  | ---- | ------ | ------ | 
- | Monday, 9/9 | Monday Night Class: Administrative Essentials, Team Reveal Hollister 110, 7:30 PM | Group Discussion of past work/team challenges | 
+ | Monday, 2/3 | Monday Night Class: Administrative Essentials, Team Reveal Kimball B11, 7:30 PM | [Review Challenges Doc](https://docs.google.com/document/d/1-ho2_sVBizHmAGyc8va70AYPuCBV_RvoNBqngVLivLU/edit#heading=h.xrj65a54xsl3) | 
  | Friday, 9/13 |  | Complete the online lab safety training by the time you arrive in class. Update Team Github wiki page. | 
  | Monday, 9/16 | Monday Night Class: New Member Orientation, How Water Flows Through A Plant |  | 
  | Friday, 9/20 |  |Fabrication Training Due, Begin looking at Python Tutorial | 
