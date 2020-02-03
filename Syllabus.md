@@ -1,6 +1,6 @@
  | Date | Class Topic | Research Work Due | 
  | ---- | ------ | ------ | 
- | Monday, 2/3 | Monday Night Class: Administrative Essentials, Team Reveal Kimball B11, 7:30 PM | [Review Challenges Doc](https://docs.google.com/document/d/1-ho2_sVBizHmAGyc8va70AYPuCBV_RvoNBqngVLivLU/edit#heading=h.xrj65a54xsl3).  Create Meeting Times with team members and RAs. | 
+ | Monday, 2/3 | Monday Night Class: Administrative Essentials, Team Reveal Kimball B11, 7:30 PM | [Review Challenges Doc](https://docs.google.com/document/d/1-ho2_sVBizHmAGyc8va70AYPuCBV_RvoNBqngVLivLU/edit#heading=h.xrj65a54xsl3).  [Complete both Lab Safety Trainings](https://github.com/AguaClara/team_resources/wiki/Online-Safety-Trainings) and [Upload your certificate of completion](https://docs.google.com/forms/d/e/1FAIpQLSefvkXsLsmFQxOTU3yD5GLU06Jtg5dII8gk4B3984qQSi7v7g/viewform?usp=sf_link)  Create Meeting Times with team members and RAs. | 
  | Friday, 2/7 |  | Complete the online lab safety training. Update Team Github wiki page. | 
  | Monday, 2/10 | Monday Night Class: Github/Python Tutorial, Lab Work time |  | 
  | Friday, 9/20 |  |Fabrication Training Due, Begin looking at Python Tutorial | 
