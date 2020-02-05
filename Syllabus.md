@@ -22,8 +22,7 @@
  | Tues, 4/26 |  | Final Research Report Draft Due to Research Adviser by 11:59PM | 
  | Monday, 4/27 | Monday Night Class: Talent Show  |  | 
  | Monday, 5/4 | Leadership Transition Meeting - Mandatory for old/new leadership |  | 
- | Sunday, 5/10 |  | Final Presentations Due @ 11:59 PM | 
-|
+ | Sunday, 5/10 |  | Final Presentations Due @ 11:59 PM | |
  | Friday, 5/15 |  | Final Research Report due to aguaclaragraders@gmail.com by 11:59PM| 
  | Friday, 5/15 |  | Cleanup Checklist - Must be completed with your RA | 
  | Friday, 5/15 |  | Presentation Critiques due at 11:59PM | 
