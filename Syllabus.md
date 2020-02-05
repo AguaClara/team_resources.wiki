@@ -13,7 +13,6 @@
  | Monday, 3/9 | How to Present + How To Write Technical Reports| Feedback Form 1 Due, meet with your RA to discuss by 3/13 | 
  |  | Friday, 3/13 |  | Research Report 2 Due |   |
  | Monday, 3/16 | Monday Night Class: Symposiums! - Mandatory for all members|  | 
- | 
  | Monday, 3/23 | Monday Night Class: Honduras Trip Update 2019 - Mandatory for all members	|  | 
  | Friday, 3/27 |  | Feedback Form 2 Due, meet with your RA to discuss by 3/25 | 
  | Friday, 3/28 - Monday 4/6 | SPRING BREAK!! 	|  | 
