@@ -4,27 +4,27 @@
  | Friday, 2/7 |  | Complete the online lab safety training. Update Team Github wiki page. | 
  | Monday, 2/10 | Monday Night Class: Github/Python Tutorial, Lab Work time |  | 
  | Friday, 2/14 |  |Research and Fab teams: Fabrication Training Due, [ProCoDa Training Due](https://monroews.github.io/EnvEngLabTextbook/ProCoDA/ProCoDA.html#tutorial) Begin looking at Python Tutorial | 
- | Monday, 9/23 | Monday Night Class: Honduras Trip Update 2019 - Mandatory for all members |  | 
- | Friday, 9/27 |  | Interactive Python Tutorials Due | 
- | Saturday 9/28 | | Cornell Water Filtration Plant Tour: 4:30, followed by Weber-Shirk Potluck |
- | Monday, 9/30 | Monday Night Class: Python and Colab tutorial |  | 
- | Friday, 10/4 |  | Research Report 1 Due (Abstract, Introduction, Literature Review, and Previous Work) | 
- | Monday, 10/7 | Monday Night Class: Alumni Panel - Mandatory for all members | Feedback Form 1 Due, meet with your RA to discuss by 10/11 | 
- | Sat 10/12 - Tues 10/15 | Fall Break Break No Class |  | 
- | Mon, 10/21 | Monday Night Class: Economics in AguaClara - Mandatory for all members |  |
- | Fri, 10/25 |  | Research Report 2 Due | 
- | Mon, 10/28 | Monday Night Class: Symposiums! - Mandatory for all members|  | 
- | Fri, 11/1 |  |  | 
- | Mon, 11/4 | Monday Night Class: Talking with AguaClara Reach and AguaClara El Pueblo	|  | 
- | Fri, 11/8 |  | Feedback Form 2 Due, meet with your RA to discuss by 11/15 | 
- | Mon, 11/11 | Monday Night Class: How to Present & Technical Writing	|  | 
- | Fri, 11/15 |  | Research Report 3 Due | 
- | Mon, 11/18 | Monday Night Class: Monroe's Motivational Speech	|  | 
- | Mon, 11/25 | No MNC, enjoy Thanksgiving Break! |  | 
- | Tues, 11/26 |  | Final Research Report Draft Due to Research Adviser by 11:59PM | 
- | Mon, 12/2 | Monday Night Class: Talent Show and Freshmen Present |  | 
- | Sun, 12/8 |  | Final Presentations Due @ 11:59 PM | 
- | Mon, 12/9 | Leadership Transition Meeting - Mandatory for old/new leadership |  | 
- | Fri, 12/13 |  | Final Research Report due to aguaclaragraders@gmail.com by 11:59PM| 
- | Sun, 12/15 |  | Cleanup Checklist - Must be completed with your RA | 
- | Sat, 12/21 |  | Presentation Critiques due at 11:59PM | 
+ | Friday 2/14 | | Cornell Water Filtration Plant Tour: 4pm, followed by Weber-Shirk Potluck |
+ | Monday, 2/17 | How Water Flows Through a Plant + New Member Orientation |  | 
+| Friday, 2/21 |  | Interactive Python Tutorials Due | 
+ | Saturday, 2/24 - Tuesday, 2/26 | FEB BREAK! NO CLASS!|  | 
+ | Monday, 3/2 | Talking with AguaClara Reach and AguaClara El Pueblo  |  | 
+ | Friday, 3/6 |  | Research Report 1 Due (Abstract, Introduction, Literature Review, and Previous Work) | 
+ | Monday, 3/9 | How to Present + How To Write Technical Reports| Feedback Form 1 Due, meet with your RA to discuss by 3/13 | 
+ |  | Friday, 3/13 |  | Research Report 2 Due |   |
+ | Monday, 3/16 | Monday Night Class: Symposiums! - Mandatory for all members|  | 
+ | 
+ | Monday, 3/23 | Monday Night Class: Honduras Trip Update 2019 - Mandatory for all members	|  | 
+ | Friday, 3/27 |  | Feedback Form 2 Due, meet with your RA to discuss by 3/25 | 
+ | Friday, 3/28 - Monday 4/6 | SPRING BREAK!! 	|  | 
+ | Monday, 4/13 | Monday Night Class: Monroe's Motivational Speech	| |
+ | Friday, 4/17 |  | Research Report 3 Due | 
+ |  | Monday, 4/20 | Monday Night Class: Professional Development  |  | 
+ | Tues, 4/26 |  | Final Research Report Draft Due to Research Adviser by 11:59PM | 
+ | Monday, 4/27 | Monday Night Class: Talent Show  |  | 
+ | Monday, 5/4 | Leadership Transition Meeting - Mandatory for old/new leadership |  | 
+ | Sunday, 5/10 |  | Final Presentations Due @ 11:59 PM | 
+|
+ | Friday, 5/15 |  | Final Research Report due to aguaclaragraders@gmail.com by 11:59PM| 
+ | Friday, 5/15 |  | Cleanup Checklist - Must be completed with your RA | 
+ | Friday, 5/15 |  | Presentation Critiques due at 11:59PM | 
