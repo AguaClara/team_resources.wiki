@@ -18,7 +18,7 @@
  | Friday, 3/28 - Monday 4/6 | SPRING BREAK!! 	|  | 
  | Monday, 4/13 | Monday Night Class: Monroe's Motivational Speech	| |
  | Friday, 4/17 |  | Research Report 3 Due | 
- |  | Monday, 4/20 | Monday Night Class: Professional Development  |  | 
+ |   Monday, 4/20 | Monday Night Class: Professional Development  |  | 
  | Tues, 4/26 |  | Final Research Report Draft Due to Research Adviser by 11:59PM | 
  | Monday, 4/27 | Monday Night Class: Talent Show  |  | 
  | Monday, 5/4 | Leadership Transition Meeting - Mandatory for old/new leadership |  | 
