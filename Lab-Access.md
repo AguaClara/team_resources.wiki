@@ -25,4 +25,4 @@ We understand that some laboratory users may only use office space or computer f
 * **Student ID Number (number that appears on your Cornell ID card)**
 * First and Last name and netID
 * Proof of training 
-* Email all the above info to [djs469@cornell.edu](mailto:djs469@cornell.edu) with title "yournetID proof of AguaClara training"
+* Email all the above info to [as2643@cornell.edu](mailto:as2643@cornell.edu) with title "yournetID proof of AguaClara training"
