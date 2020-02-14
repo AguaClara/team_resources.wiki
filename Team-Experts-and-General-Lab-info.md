@@ -5,22 +5,23 @@ If you have a question for them, please create and issue and tag them in it, mes
 We will also try to compile FAQ's from each experts and post them on this page!
 
 ## ProCoDA
-* Jillian Whiting (jpw236)
-* Cheer Tsang (ct542)
+* Ada Lian (al894)
+* Melissa Louie (ml897)
 
 ## Fabrication - see the [Fabrication Training document](https://docs.google.com/document/d/1oKBYZPuqcfTBDP624jaRD7Ykl9NtZO3WvmRFSoPNW4g/edit?usp=sharing) for a refresher on tools we have in the lab
-* Maile McCann (mm2498)
-* Sidney Lok (sgl38)
+* Srilekha Vangavolu (sv397)
+* Ching Pang (cp546)
 
 ## OnShape
 * Connor Li (cl852)
 * Eric Dalpe (ed422)
 
-## python
+## Python
 * Oliver Leung (oal22)
 * Hannah Si (hs649)
+* Alice Zhao (az297)
 
 ## General Lab Techniques
-* Desiree Sausele (djs469)
-* Jillian Whiting (jpw236)
-
+* Ada Lian (al894)
+* Melissa Louie (ml897)
+* Justin Conneely (jc284)
