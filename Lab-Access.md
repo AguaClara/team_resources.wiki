@@ -19,10 +19,8 @@ We understand that some laboratory users may only use office space or computer f
 1. Go to the [plan home page](https://cornell.sabacloud.com/Saba/Web_spf/NA1PRD0089/common/profile/plans/emplo000000000075131/)`
 1. Under learning and certifications and the green circle, click completed`
 1. Click print certificate for EHS 2555 and EHS 2716 (perhaps print as pdf) or take a screenshot of the page showing you completed the two trainings. Name the file "yournetID proof of training"`
-1. Send the two certificates from the completed courses to the following address, aguaclara@cornell.edu. Please include your first and last name and netID.
 
-## Check List
-* **Student ID Number (number that appears on your Cornell ID card)**
-* First and Last name and netID
-* Proof of training 
-* Email all the above info to [aguaclara@cornell.edu](mailto:aguaclara@cornell.edu) with title "yournetID proof of AguaClara training"
+**Proof on training procedure and gaining card access:**
+
+* Take a screenshot of your certificate of completion
+* Upload it to [this form](https://docs.google.com/forms/d/e/1FAIpQLSefvkXsLsmFQxOTU3yD5GLU06Jtg5dII8gk4B3984qQSi7v7g/viewform)
