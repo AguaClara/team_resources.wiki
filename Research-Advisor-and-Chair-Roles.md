@@ -1,13 +1,14 @@
-## Spring 2019 Research Advisors
-Apps and Algorithms: Matt Cimini
+## Spring 2020 Research Advisors
+Apps and Algorithms: Tim Reeves; Oliver Leung
 
-Fabrication: Maile McCann & Tigran Mehrabyan
+Fabrication: Srilekha Vangavolu
 
-Going Global: Isa Kaminsky
+Going Global: Yitzy Rosenburg
 
-Wastewater: Ananya Gangadhar
+Wastewater: Cara Smith
 
-Particle Removal/Dissolved Species: Jonathan Harris, Tigran Mehrabyan, and Kanha Matai
+Particle Removal/Dissolved Species: Maddy Lee; Emily Speik; Justin Conneely
+
 
 ## Chair Roles
 Chairs are respoinsible for some of the more logistical and higher level operations of the subteam. If you ever have questions or comments about a specfic aspect of the team that concerns a chair, feel free to talk to them. 
