@@ -4,101 +4,100 @@
 | Luke Meyer | lcm227 | Team Lead |
 | Anishka Singh | as2643 | Team Lead            |
 | Yitzy Rosenberg | yyr2  | Going Global RA      |
-| Tim Reeves     | ed422  | Apps & Algorithms RA |
-| Justin Conneely | bio4  | Dissolved Species/Particle Removal RA |
-| Emily Spiek | ekr42 | Dissolved Species/Particle Removal RA  |
-| Madeleine Lee | tm545  | Dissolved Species/Fabrication RA  |
+| Tim Reeves     | tjr239  | Apps & Algorithms RA |
+| Justin Conneely | jtc284  | Dissolved Species/Particle Removal RA |
+| Emily Spiek | eas397 | Dissolved Species/Particle Removal RA  |
+| Madeleine Lee | ml895  | Dissolved Species/Fabrication RA  |
 | Srilekha Vangavolu | sv397 | Fabrication RA       |
-| Cara Smith | ag757  | Wastewater RA        | 
-| Ananya Gangadhar     | lcm227  | Monday Night Class Chair|
-| Ashley He | cjs354 | Webmaster|
+| Cara Smith | cjs354  | Wastewater RA        | 
+| Ananya Gangadhar     | ag757  | Monday Night Class Chair|
+| Ashley He | ach238 | Webmaster|
 | Sarah Huang | slh268 | Outreach & Professional Development Chair|
-| Cindy Jin | sjh323 | Apparel |
-| Sonu Kapoor | cp546 | Community Chair    |
+| Cindy Jin | cj369 | Apparel |
+| Sonu Kapoor | stk53 | Community Chair    |
 | Kiki Lo | jkl223  | Recruitment Chair      |
 
 <br> </br>
 
 | Name | NetID | Subteam |
 | --- | --- | --- | 
-| **Jennifer Horowitz (STL)** | **as2643** | **Public Relations** |
-| **Ariya Feng (STL)** | **rml282** | **Public Relations** |
-| Ritik Shrestha | pz249 | Public Relations |
-| Samantha Landsman | sc2552 | Public Relations |
-| Anna Canny | ayf9 | Public Relations |
-| Kimberly Garcia | jlh486 | Public Relations |
-| Jack Otto | ijg24 | Public Relations |
+| **Jennifer Horowitz (STL)** | **jlh486** | **Public Relations** |
+| **Ariya Feng (STL)** | **ayf9** | **Public Relations** |
+| Ritik Shrestha | rbs297 | Public Relations |
+| Samantha Landsman | sil24 | Public Relations |
+| Anna Canny | aec272 | Public Relations |
+| Kimberly Garcia | kjg85 | Public Relations |
+| Jack Otto | jmo97 | Public Relations |
 | **Cindy Jin (STL)** | **cj369** | **Investments** |
-| Alice Kim | cl829 | Investments |
-| Keikei De Maqua | sk2426 | Investments |
-| Rebbeca Holstein | hk583 | Investments |
-| Matthew Tan | rah366 | Investments |
-| **Tim Reeves (STL)** | **tjr239** | **AIDE: Onshape** |
-| Julia Ahrens | jta44 | AIDE: Onshape |
-| Eric Miao | jkl223 | AIDE: Onshape |
-| Sergio Diaz | sta48 | AIDE: Onshape |
-| Nicole Wang | em648 | AIDE: Onshape |
-| Paul Rozzi | em648 | AIDE: Onshape |
-| Meili Bowden | em648 | AIDE: Onshape |
-| **Dana Kim (STL)** | **oal22** | **AIDE: FeatureScript** |
-| Michelle Gao | yk557 | AIDE: FeatureScript |
-| Maitreyi Chatterjee | yk557 | AIDE: FeatureScript |
-| Erika Hauschild | yk557 | AIDE: FeatureScript |
-| **Sneha Nagarajan (STL)** | **rrr225** | **AIDE: Python** |
-| Jessica Lu | sn583 | AIDE: Python |
-| Jeffrey Shen | cl922 | AIDE: Python |
+| Alice Kim | ajk258 | Investments |
+| Keikei De Maqua | --- | Investments |
+| Rebbeca Holstein | rah366 | Investments |
+| Matthew Tan | mjt297 | Investments |
+| **Julia Ahrens** | **jta44** | **AIDE: Onshape** |
+| Eric Miao | em648 | AIDE: Onshape |
+| Sergio Diaz | spd75 | AIDE: Onshape |
+| Nicole Wang | new45 | AIDE: Onshape |
+| Paul Rozzi | pgr38 | AIDE: Onshape |
+| Meili Bowden | mab365 | AIDE: Onshape |
+| **Dana Kim (STL)** | **dk757** | **AIDE: FeatureScript** |
+| Michelle Gao | mtg86 | AIDE: FeatureScript |
+| Maitreyi Chatterjee | mc2259 | AIDE: FeatureScript |
+| Erika Hauschild | esh79 | AIDE: FeatureScript |
+| **Sneha Nagarajan (STL)** | **sn583** | **AIDE: Python** |
+| Jessica Lu | jal482 | AIDE: Python |
+| Jeffrey Shen | jcs528 | AIDE: Python |
 | **Nathan Bala (STL)** | **nb378** | **POST** |
-| Andrew Chen | rjt95 | POST |
-| Will Gao | rt457 | POST |
+| Andrew Chen | asc259 | POST |
+| Will Gao | wg253 | POST |
 | Giancarlo Pacenza | gap75 | POST |
-| Candela Lencina | wg253 | POST |
-| Radha Patel | alc298 | POST |
-| **Alice Zhao (STL)** | **hs649** | **Research IT** |
-| Arianna Curillo | az297 | Research IT |
-| David Chen | az297 | Research IT |
-| Lawrence Xing | az297 | Research IT |
+| Candela Lencina | cl922 | POST |
+| Radha Patel | rdp89 | POST |
+| **Alice Zhao (STL)** | **az297** | **Research IT** |
+| Arianna Curillo | asc327 | Research IT |
+| David Chen | dc854 | Research IT |
+| Lawrence Xing | lx246 | Research IT |
 | **Natalie Isak (STL)** | **ngi2** | **Floc App** |
-| Alanna Kim | jal482 | Floc App |
-| Yoona Chang | esh79 | Floc App |
-| Luke Bowsher | yc635 | Floc App |
-| Kelly Cheng | yc635 | Floc App |
-| Francesca Bard | sf449 | UASB: Fab |
-| Emily Liu | dng35 | UASB: Fab |
-| Tyson Reed | vs344 | UASB: Fab |
-| Winnie Chan | kcf29 | UASB: Fab |
+| Alanna Kim | yk557 | Floc App |
+| Yoona Chang | yc635 | Floc App |
+| Luke Bowsher |lcb98 | Floc App |
+| Kelly Cheng | --- | Floc App |
+| Francesca Bard | fmb54 | UASB: Fab |
+| Emily Liu | el642 | UASB: Fab |
+| Tyson Reed | tnr7 | UASB: Fab |
+| Winnie Chan | wc436 | UASB: Fab |
 | Emily Wood | ew465 | UASB: Pilot |
-| Lydia LaGorga | cjs354 | UASB: Pilot |
-| Katrina Chen | ai274 | UASB: Pilot |
+| Lydia LaGorga | lcl66 | UASB: Pilot |
+| Katrina Chen | kc778 | UASB: Pilot |
 | Madeline Garell | mpg95 | String Digester |
-| Shania Fang | apm234 | String Digester |
-| Madeline Keep | gvs27 | String Digester |
-| Adam Kulaczkowski | ld466 | String Digester |
-| Justin Lee | leb252 | Unit Processes: pH |
-| Sarah Paquin | al894 | Unit Processes: pH |
-| Malini Balachandran | ar2385 | Unit Processes: pH |
-| Sanjana Uddin | jmr485 | Unit Processes: pH |
-| Joseph Yoon | smp339 | Unit Processes: Coagulant Dose Respond |
+| Shania Fang | sf449 | String Digester |
+| Madeline Keep | mpk83 | String Digester |
+| Adam Kulaczkowski | apk73 | String Digester |
+| Justin Lee | jl3542 | Unit Processes: pH |
+| Sarah Paquin | smp339 | Unit Processes: pH |
+| Malini Balachandran | mvb37 | Unit Processes: pH |
+| Sanjana Uddin | ssu3 | Unit Processes: pH |
+| Joseph Yoon | sy555 | Unit Processes: Coagulant Dose Respond |
 | Rafaella Bruzual | rb697 | Unit Processes: Coagulant Dose Respond |
-| Rachael Mends | jl3524 | Unit Processes: Coagulant Dose Respond |
-| Marguerite Lorenzo | tnr7 | Unit Processes: Coagulant Dose Respond |
-| Andrea Lu | jw2376 | Filtration Theory |
-| Claire Kenwood | ll678 | Filtration Theory |
-| Valentina Dai | ms2664 | Filtration Theory |
-| Maya Shanti | rs2472 | Activated Carbon |
-| Jena Rozanski | il283 | Activated Carbon |
-| Brenda Solorzano Cuesta | nn84 | Activated Carbon |
-| Dorothy Leung | nn84 | Activated Carbon |
-| Amber Hsu | ml897 | Fluoride |
-| Nathan Catoera | slh268 | Fluoride |
+| Rachael Mends | rem367 | Unit Processes: Coagulant Dose Respond |
+| Marguerite Lorenzo | mhl95 | Unit Processes: Coagulant Dose Respond |
+| Andrea Lu | wl424 | Filtration Theory |
+| Claire Kenwood | cek225 | Filtration Theory |
+| Valentina Dai | ld466 | Filtration Theory |
+| Maya Shanti | ms2664 | Activated Carbon |
+| Jena Rozanski | jmr485 | Activated Carbon |
+| Brenda Solorzano Cuesta | --- | Activated Carbon |
+| Dorothy Leung | dhl84 | Activated Carbon |
+| Amber Hsu | jh2226 | Fluoride |
+| Nathan Catoera | nlc36 | Fluoride |
 | Cindy Jin | cj359 | Fluoride |
-| Claudia Buchard | ey84 | Fluoride |
-| Matthew Lee | kl883 | Humic Acid |
-| Carolyn Wang | kl883 | Humic Acid |
-| Tommy Bradford | kl883 | Humic Acid |
-| Bridget Childs | kl883 | Humic Acid |
-| Whitney Denison | new45 | PF200 |
-| Sandra Cangelosi | jmw497 | PF200 |
-| Ashley Zeng | wwd23 | PF200 |
+| Claudia Buchard | cgb83 | Fluoride |
+| Matthew Lee | mbl222 | Humic Acid |
+| Carolyn Wang | jw2367 | Humic Acid |
+| Tommy Bradford | tsb49 | Humic Acid |
+| Bridget Childs | bac258 | Humic Acid |
+| Whitney Denison | wwd23 | PF200 |
+| Sandra Cangelosi | sc2749 | PF200 |
+| Ashley Zeng | az342 | PF200 |
 | Ching Pang | cp546 | Ram Pump |
 | Alycia Storch | ats228 | Ram Pump |
 | Payton Hunter | prh64 | Ram Pump |
