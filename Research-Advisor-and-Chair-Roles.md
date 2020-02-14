@@ -12,18 +12,11 @@ Particle Removal/Dissolved Species: Jonathan Harris, Tigran Mehrabyan, and Kanha
 ## Chair Roles
 Chairs are respoinsible for some of the more logistical and higher level operations of the subteam. If you ever have questions or comments about a specfic aspect of the team that concerns a chair, feel free to talk to them. 
 
-### Class Development: Cheer Tsang
+### Class Development: Ananya Gangadhar
 * Plan and coordinate Monday Night Classes
 * Track attendance
 
-### Safety/Training: Desiree Sausele
-* Coordinate/create and run trainings
-* Lab organization
-* Lab Safety trainings with Tim and Paul
-* Clean-up schedule
-* Broken Equipment/Inventory
-
-### Outreach/ Professional Development: Lois Lee
+### Outreach/ Professional Development: Sarah Huang
 * Material prep
 * Press/articlesd
 * Posters/New Trifold
@@ -35,13 +28,7 @@ Chairs are respoinsible for some of the more logistical and higher level operati
 * Headshots
 * Resume and interview sessions
 
-### Leadership/ Feedback Sessions: Eric Dalpe
-* Lead (SL) monthly meetings
-* Develop SL trainings
-* Feedback sessions
-* RA meeting coordinator
-
-### Recruitment: Anishka Singh
+### Recruitment: Kiki Lo
 * Set up tabling events to advertise 
 * AguaClara Respond to emails concerning recruitment
 * Organize Info Sessions
@@ -51,8 +38,19 @@ Chairs are respoinsible for some of the more logistical and higher level operati
 * Update recruitment forms for next semester, especially interview form
 
 
-### Community: Ching Pang
+### Community: Sonu Kapoor
 * Team Bonding Events
 * Putlock/Dinners
 * Formal
 * General team experience
+
+### Webmaster: Ashley He
+* Update website with recruitment info
+* Work on new website designs
+* Coordinate with PR
+
+### Apparel: Cindy Jin
+* Design new merchandise
+* Poll team 
+* Order merchandise
+* Distribute to team
