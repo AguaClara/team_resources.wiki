@@ -8,8 +8,8 @@
  | Monday, 2/17 | How Water Flows Through a Plant + New Member Orientation |  | 
 | Friday, 2/21 |  | Interactive Python Tutorials Due | 
  | Saturday, 2/24 - Tuesday, 2/26 | FEB BREAK! NO CLASS!|  | 
- | Monday, 3/2 | Talking with AguaClara Reach  |  | 
- | Friday, 3/6 |  | Research Report 1 Due (Abstract, Introduction, Literature Review, Previous Work, and Initial Results) | 
+ | Monday, 3/2 | Monday Night Class: Talking with AguaClara Reach  |  | 
+ | Friday, 3/6 |  | [Research Report 1 Due](https://github.com/AguaClara/team_resources/blob/master/Report_Template_Spring2020.ipynb) (Abstract, Introduction, Literature Review, Previous Work, and Initial Results) | 
  | Monday, 3/9 | How to Present + How To Write Technical Reports| Feedback Form 1 Due, meet with your RA to discuss by 3/13 | 
  | Monday, 3/16 | Monday Night Class: Symposiums! - Mandatory for all members|  | 
  | Monday, 3/23 | Monday Night Class: Honduras Trip Update 2019 - Mandatory for all members	|  | 
