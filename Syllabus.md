@@ -11,7 +11,7 @@
  | Monday, 3/2 | Monday Night Class: Talking with AguaClara Reach  |  | 
  | Friday, 3/6 |  | [Research Report 1 Due](https://github.com/AguaClara/team_resources/blob/master/Report_Template_Spring2020.ipynb) (Abstract, Introduction, Literature Review, Previous Work, and Initial Results) | 
  | Monday, 3/9 | How to Present + How To Write Technical Reports|Meet with your RA to discuss by 3/16  | 
- | Monday, 3/16 | Monday Night Class: Symposiums! - Mandatory for all members| Feedback Form 1 Due (Before Feedback meeting) | 
+ | Monday, 3/16 | Monday Night Class: Symposiums! - Mandatory for all members| Feedback Form 1 Due (Before Feedback meeting) [Symposium Template](https://docs.google.com/presentation/d/1LguWhUnSEFsSHUcDCr1njpbi3_sOgswGAjTalFIDfik/edit#slide=id.g11134c9c49_0_0) | 
  | Monday, 3/23 | Monday Night Class: Honduras Trip Update 2019 - Mandatory for all members	|  | 
  | Friday, 3/27 |  | Feedback Form 2 Due, meet with your RA to discuss by 3/25 | 
  | Saturday, 3/28 - Monday 4/6 | SPRING BREAK!! 	|  | 
