@@ -11,3 +11,5 @@ You'll be able to find important documents like the [[Syllabus]] and [[Team Rost
 [Data from our plants](https://gpacenza.github.io/post-site/plant)
 
 [AguaClara Textbook](https://aguaclara.github.io/Textbook/)
+
+[Lab Inventory](https://docs.google.com/spreadsheets/d/1wudowSpczbe6yPKUR80zUitbigH7TvL7HzBxD0qg9yo/edit?usp=sharing)
