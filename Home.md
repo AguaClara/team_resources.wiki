@@ -8,7 +8,7 @@ You'll be able to find important documents like the [[Syllabus]] and [[Team Rost
 
 [Outreach Events](https://docs.google.com/spreadsheets/d/1nGoIKb4Nfm81VIeBRWuCChSa1Ji5su-aBtXBo3re29A/edit?usp=sharing)
 
-[Data from our plants](https://gpacenza.github.io/post-site/plant)
+[Data from our plants](https://aguaclara.github.io/post.site/)
 
 [AguaClara Textbook](https://aguaclara.github.io/Textbook/)
 
