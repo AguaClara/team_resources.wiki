@@ -4,9 +4,9 @@
  | Friday, 9/11 |  | Complete the Zoom Links for regular subteam meetings  | 
  | Monday, 9/14 | Monday Night Class: Orientation + Team Bonding |  | 
  | Friday, 9/18 |  |Research and Fab teams: Fabrication Training Due, [ProCoDa Training Due](https://monroews.github.io/EnvEngLabTextbook/ProCoDA/ProCoDA.html#tutorial) Update Team Github wiki page. Begin looking at Python Tutorial | 
- | Monday, 9/21 |  | Professional Development with ProfDev Chair | 
+ | Monday, 9/21 | Monday Night Class: Professional Development with ProfDev Chair |  | 
 | Friday, 9/25 |  | Interactive Python Tutorials Due | 
-| Monday, 9/28 |  | How Water Flows Through a Plant + New Member Orientation | 
+| Monday, 9/28 |  | Monday Night Class: How Water Flows Through a Plant + New Member Orientation | 
  | Monday, 10/5 | Monday Night Class: Talking with AguaClara Reach  |  | 
  | Friday, 10/10 |  | [Research Report 1 Due](https://github.com/AguaClara/team_resources/blob/master/Report_Template_Spring2020.ipynb) (Abstract, Introduction, Literature Review, Previous Work, and Initial Results) | 
  | Monday, 10/13 | How to Present + How To Write Technical Reports|Meet with your RA to discuss by 3/16  | 
