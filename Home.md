@@ -2,7 +2,7 @@
 
 You'll be able to find important documents like the [[Syllabus]] and [[Team Roster and Leadership]] here. 
 
-[Team challenges for Spring 2020](https://docs.google.com/document/d/1-ho2_sVBizHmAGyc8va70AYPuCBV_RvoNBqngVLivLU/edit)
+[Team challenges for Fall 2020](https://docs.google.com/document/d/1WgtwnkNqR79-obVlurci_6iWUQLn48m2wPhof4S8xNo/edit#heading=h.wj7tcphbik9j)
 
 [Template for reports](https://github.com/AguaClara/team_resources/blob/dbcf72631327c8e31748fd6b95f689fe22d4cecb/TemplateUpdated.md)
 
