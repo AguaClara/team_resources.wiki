@@ -29,6 +29,7 @@
 | **Jennifer Horowitz (STL)** | **jlh486** | **Public Relations** |
 | **Samantha Landsman (STL)** | **sil24** | **Public Relations** |
 | Kimberly Garcia | kjg85 | Public Relations |
+| Ritik Shrestha | rbs297 | Public Relations |
 | **Alice Kim  (STL)** | **ajk258** | **Investments** |
 | Matthew Tan | mjt297 | Investments |
 | Eric Miao | em648 | Investments |
