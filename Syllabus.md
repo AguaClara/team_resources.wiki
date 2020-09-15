@@ -1,15 +1,14 @@
  | Date | Class Topic | Research Work Due | 
  | ---- | ------ | ------ | 
- | Monday, 9/7 | Monday Night Class: Administrative Essentials, Team Reveal Kimball B11, 7:30 PM | [Review Challenges Doc](https://docs.google.com/document/d/1-ho2_sVBizHmAGyc8va70AYPuCBV_RvoNBqngVLivLU/edit#heading=h.xrj65a54xsl3).  [Complete both Lab Safety Trainings](https://github.com/AguaClara/team_resources/wiki/Online-Safety-Trainings) and [Upload your certificate of completion](https://docs.google.com/forms/d/e/1FAIpQLSefvkXsLsmFQxOTU3yD5GLU06Jtg5dII8gk4B3984qQSi7v7g/viewform?usp=sf_link)  Create Meeting Times with team members and RAs. | 
+ | Monday, 9/7 | Monday Night Class: Administrative Essentials, Team Reveal Kimball B11, 7:30 PM | [Review Challenges Doc](https://docs.google.com/document/d/1WgtwnkNqR79-obVlurci_6iWUQLn48m2wPhof4S8xNo/edit#heading=h.wj7tcphbik9j). Create Meeting Times with team members and RAs. | 
  | Friday, 9/11 |  | Complete the Zoom Links for regular subteam meetings  | 
  | Monday, 9/14 | Monday Night Class: Orientation + Team Bonding |  | 
- | Friday, 9/18 |  |Research and Fab teams: Fabrication Training Due, [ProCoDa Training Due](https://monroews.github.io/EnvEngLabTextbook/ProCoDA/ProCoDA.html#tutorial) Update Team Github wiki page. Begin looking at Python Tutorial | 
- | Monday, 9/21 | Monday Night Class: Professional Development with ProfDev Chair |  | 
-| Friday, 9/25 |  | Interactive Python Tutorials Due | 
-| Monday, 9/28 | Monday Night Class: How Water Flows Through a Plant + New Member Orientation |  | 
+ | Monday, 9/21 | Monday Night Class: Professional Development by Professional Development Chair! |  | 
+ | Monday, 9/28 | Monday Night Class: How Water Flows Through a Plant + New Member Orientation |  | 
  | Monday, 10/5 | Monday Night Class: Talking with AguaClara Reach  |  | 
  | Friday, 10/10 |  | [Research Report 1 Due](https://github.com/AguaClara/team_resources/blob/master/Report_Template_Spring2020.ipynb) (Abstract, Introduction, Literature Review, Previous Work, and Initial Results) | 
  | Monday, 10/12 | Monday Night Class: Zamorano University Forum |Meet with your RA to discuss by 3/16  | 
+ | Friday, 10/17 |  | Subteam trainings are due! | 
  | Monday, 10/19 | Monday Night Class: Presentations on new subteams| Feedback Form 1 Due (Before Feedback meeting)  | 
  | Monday, 10/26 | Monday Night Class: Mid-semester Symposiums	| [Symposium Template](https://docs.google.com/presentation/d/1LguWhUnSEFsSHUcDCr1njpbi3_sOgswGAjTalFIDfik/edit#slide=id.g11134c9c49_0_0) | 
  | Friday, 10/30 |  | Feedback Form 2 Due, meet with your RA to discuss by 3/25 | 
