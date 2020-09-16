@@ -8,15 +8,19 @@
  | Monday, 10/5 | Monday Night Class: Talking with AguaClara Reach  |  | 
  | Friday, 10/10 |  | [Research Report 1 Due](https://github.com/AguaClara/team_resources/blob/master/Report_Template_Fall2020.ipynb) (Abstract, Introduction, Literature Review, Previous Work, and Initial Results) | 
  | Monday, 10/12 | Monday Night Class: Zamorano University Forum |Meet with your RA to discuss by 3/16  | 
+ | Monday, 10/14 | Cornell break - No Classes | | 
  | Friday, 10/17 |  | Subteam trainings are due! | 
  | Monday, 10/19 | Monday Night Class: Presentations on new subteams| Feedback Form 1 Due (Before Feedback meeting)  | 
  | Monday, 10/26 | Monday Night Class: Mid-semester Symposiums	| [Symposium Template](https://docs.google.com/presentation/d/1T-bT_8ocPVT6dS67-PXiT2wyKScHrunTSpmPbuC6EKw/edit#slide=id.p6) | 
- | Friday, 10/30 |  | Feedback Form 2 Due, meet with your RA to discuss by 3/25 | 
+ | Friday, 10/30 |  | Feedback Form 2 Due, meet with your RA to discuss by 10/30 | 
  | Monday, 11/2 | Monday Night Class: The Confusing ProCoDa| |
  | Friday, 11/6 |  | Research Report 2 Due | 
- | Monday, 11/9 | Monday Night Class: NSF I-Corp Program  |  | 
- | Tues, 11/10 |  | Final Research Report Draft Due to Research Adviser by 11:59PM | 
+ | Monday, 11/9 | Monday Night Class: NSF I-Corp Program  |  |
+ | Saturday, 11/14 | Beginning of Semi-finals - no Classes |  |  
+ | Wednesday, 11/25 to Sunday, 11/29 | Beginning of Thanksgiving - no Classes |  |  
  | Monday, 11/30 | Monday Night Class: Ohio State Neeting |  | 
+ | Wednesday, 12/02 |  | Third Report Due to Research Adviser by 11:59PM | 
+ | Friday, 12/04 |  | Final Report Due by 11:59PM | 
  | Monday, 12/07 | Points Galore (talent show + ppt palooza) |  | 
  | Sunday, 12/10 |  | Final Presentations Due @ 11:59 PM | |
  | Monday, 12/14 | Leadership Transition - Mandatory for all members |  | 
