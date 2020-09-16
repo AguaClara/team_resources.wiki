@@ -17,7 +17,7 @@
  | Friday, 11/6 |  | Research Report 2 Due | 
  | Monday, 11/9 | Monday Night Class: NSF I-Corp Program  |  |
  | Saturday, 11/14 | Beginning of Semi-finals - no Classes |  |  
- | Wednesday, 11/25 to Sunday, 11/29 | Beginning of Thanksgiving - no Classes |  |  
+ | Wednesday, 11/25 to Sunday, 11/29 | Thanksgiving Break- no Classes |  |  
  | Monday, 11/30 | Monday Night Class: Ohio State Neeting |  | 
  | Wednesday, 12/02 |  | Third Report Due to Research Adviser by 11:59PM | 
  | Friday, 12/04 |  | Final Report Due by 11:59PM | 
