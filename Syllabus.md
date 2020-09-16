@@ -10,7 +10,7 @@
  | Monday, 10/12 | Monday Night Class: Zamorano University Forum |Meet with your RA to discuss by 3/16  | 
  | Friday, 10/17 |  | Subteam trainings are due! | 
  | Monday, 10/19 | Monday Night Class: Presentations on new subteams| Feedback Form 1 Due (Before Feedback meeting)  | 
- | Monday, 10/26 | Monday Night Class: Mid-semester Symposiums	| [Symposium Template](https://docs.google.com/presentation/d/1LguWhUnSEFsSHUcDCr1njpbi3_sOgswGAjTalFIDfik/edit#slide=id.g11134c9c49_0_0) | 
+ | Monday, 10/26 | Monday Night Class: Mid-semester Symposiums	| [Symposium Template](https://docs.google.com/presentation/d/1T-bT_8ocPVT6dS67-PXiT2wyKScHrunTSpmPbuC6EKw/edit#slide=id.p6) | 
  | Friday, 10/30 |  | Feedback Form 2 Due, meet with your RA to discuss by 3/25 | 
  | Monday, 11/2 | Monday Night Class: The Confusing ProCoDa| |
  | Friday, 11/6 |  | Research Report 2 Due | 
