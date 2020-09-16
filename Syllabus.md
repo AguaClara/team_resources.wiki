@@ -6,7 +6,7 @@
  | Monday, 9/21 | Monday Night Class: Professional Development by Professional Development Chair! |  | 
  | Monday, 9/28 | Monday Night Class: How Water Flows Through a Plant + New Member Orientation |  | 
  | Monday, 10/5 | Monday Night Class: Talking with AguaClara Reach  |  | 
- | Friday, 10/10 |  | [Research Report 1 Due](https://github.com/AguaClara/team_resources/blob/master/Report_Template_Spring2020.ipynb) (Abstract, Introduction, Literature Review, Previous Work, and Initial Results) | 
+ | Friday, 10/10 |  | [Research Report 1 Due](https://github.com/AguaClara/team_resources/blob/master/Report_Template_Fall2020.ipynb) (Abstract, Introduction, Literature Review, Previous Work, and Initial Results) | 
  | Monday, 10/12 | Monday Night Class: Zamorano University Forum |Meet with your RA to discuss by 3/16  | 
  | Friday, 10/17 |  | Subteam trainings are due! | 
  | Monday, 10/19 | Monday Night Class: Presentations on new subteams| Feedback Form 1 Due (Before Feedback meeting)  | 
