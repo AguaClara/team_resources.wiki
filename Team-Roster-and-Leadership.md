@@ -30,9 +30,13 @@
 | **Samantha Landsman (STL)** | **sil24** | **Public Relations** |
 | Kimberly Garcia | kjg85 | Public Relations |
 | Ritik Shrestha | rbs297 | Public Relations |
+| Michaela Murphy | msm366 | Public Relations |
+| Maxine Mangubat | mnm77 | Public Relations |
+| Adrian Ramirez | ar983 | Public Relations |
 | **Alice Kim  (STL)** | **ajk258** | **Investments** |
 | Matthew Tan | mjt297 | Investments |
 | Eric Miao | em648 | Investments |
+| David Dascher | djd282 | Investments |
 | **Paul Rozzi** | **pgr38** | **AIDE: Onshape** |
 | Julia Ahrens | jta44| AIDE: Onshape |
 | **Maitreyi Chatterjee** | **mc2259** | **AIDE: FeatureScript** |
@@ -42,15 +46,20 @@
 | Sneha Nagarajan (STL) | sn583 | AIDE: Python |
 | David Chen | dc854 | AIDE: Python |
 | **Will Gao **| **wg253** | **POST** |
+|Lawrence Xing | lx246| POST |
+| Shirley Ren | sjr255 | POST |
+| Tiffany Song | ts547 | POST |
 | Lawrence Xing | lx246 | Research IT |
 | **Hannah Si (STL)** | **hs649** | **Research IT** |
 | Arianna Curillo | asc327 | Research IT |
+| Anabelle Lin |all273 | Research IT |
 | **Luke Bowsher** |**lcb98** | **Floc App** |
 | Claudia Buchard | cgb83 | Floc App |
-| Nicole Wang | new45 | Ram Pump |
-| Ching Pang | cp546 | Ram Pump |
-| Alycia Storch | ats228 | Ram Pump |
-| Payton Hunter | prh64 | Ram Pump |
+| Eric Zhang | all273 | Floc App |
+| Nicole Wang | new45 | PLaF |
+| Ching Pang | cp546 | PLaF |
+| Alycia Storch | ats228 | PLaF |
+| Yang Han | yh925 | PLaF
 | Madeline Keep | mpk83 | Grant Work |
 | Lydia LaGorga | lcl66 | Grant Work |
 | Adam Kulaczkowski | apk73 | AC Conference |
@@ -60,10 +69,14 @@
 | Malini Balachandran | mvb37 | Filtration Model|
 | Cindy Jin | cj359 | Onshape Fluid Simulation |
 | Justin Lee | jl3542 | Onshape Fluid Simulation|
+| Kent Dong | kd327 | Onshape Fluid Simulation |
 | Sanjana Uddin | ssu3 | Sensor Development|
 | Winnie Chan | wc436 | Sensor Development |
+| Payton Hunter | prh64 | Sensor Development |
+| Kaleigh Soucy | krs258 | Sensor Development |
 | Lainey Reed | ekr42| Textbook |
 | Amber Hsu | jh2226| Textbook |
+| Rachel Schneider | rls457 | Textbook |
 | Gaby Sibel | gvs27| AC for Dummies |
 | Katrina Chen | kc778 | AC for Dummies |
 | Maya Shanti | ms2664 | AC for Dummies  |
