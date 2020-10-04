@@ -6,10 +6,10 @@
  | Monday, 9/21 | Monday Night Class: Professional Development by Professional Development Chair! |  | 
  | Monday, 9/28 | Monday Night Class: How Water Flows Through a Plant + New Member Orientation |  | 
  | Monday, 10/5 | Monday Night Class: Talking with AguaClara Reach  |  | 
- | Friday, 10/10 |  | [Research Report 1 Due](https://github.com/AguaClara/team_resources/blob/master/Report_Template_Fall2020.ipynb) (Abstract, Introduction, Literature Review, Previous Work, and Initial Results) | 
+ | Friday, 10/9 |  | Subteam trainings are due! |  
+| Friday, 10/10 |  | [Research Report 1 Due](https://github.com/AguaClara/team_resources/blob/master/Report_Template_Fall2020.ipynb) (Abstract, Introduction, Literature Review, Previous Work, and Initial Results) | 
  | Monday, 10/12 | Monday Night Class: Zamorano University Forum |Meet with your RA to discuss by 3/16  | 
  | Monday, 10/14 | Cornell break - No Classes | | 
- | Friday, 10/17 |  | Subteam trainings are due! | 
  | Monday, 10/19 | Monday Night Class: Presentations on new subteams| Feedback Form 1 Due (Before Feedback meeting)  | 
  | Monday, 10/26 | Monday Night Class: Mid-semester Symposiums	| [Symposium Template](https://docs.google.com/presentation/d/1T-bT_8ocPVT6dS67-PXiT2wyKScHrunTSpmPbuC6EKw/edit#slide=id.p6) | 
  | Friday, 10/30 |  | Feedback Form 2 Due, meet with your RA to discuss by 10/30 | 
