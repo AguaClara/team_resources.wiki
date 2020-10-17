@@ -1,0 +1,119 @@
+Below is the list of the currently active and inactive subteams. 
+
+## Fall 2020 ##
+
+### Apps and Algorithms ###
+
+AIDE: Onshape
+
+[AIDE: Featurescript](https://github.com/AguaClara/aide_featurescript/wiki)
+
+AIDE: Python
+
+[Floc Size and Count App (Floc App)](https://github.com/AguaClara/floc_app/wiki)
+
+[Horizontal Filtration (HorFi)](https://github.com/AguaClara/horizontal_filtration-DEPRECATED/wiki)
+
+[Onshape Fluid Simulation](https://github.com/AguaClara/Onshape_Fluid_Simulation/wiki)
+
+[Plant Operations Smartphone Tracker (POST)](https://github.com/AguaClara/POST/wiki)
+
+Research IT
+ 
+### Documentation ###
+
+[AC Textbook Updates](https://github.com/AguaClara/Textbook/wiki) 
+
+AguaClara for Dummies Development 
+
+Animation of Water Flowing Through the Plant 
+
+### Expanding AguaClara ###
+
+AC Conference 
+
+Grant Work 
+
+### Going Global ###
+
+AguaClara Connections 
+
+[Investments and Grants](https://github.com/AguaClara/investments/wiki)
+
+[Public Relations](https://github.com/AguaClara/public_relations/wiki) 
+
+### Research and Fabrication ###
+
+Experiment Execution 
+
+[Filtration Model](https://github.com/AguaClara/Filtration_Model/wiki) 
+
+PVC Loads and Forces (PLaF) 
+
+[Sensor Development - Low Cost Turbidimeter](https://github.com/AguaClara/sensor_dev/wiki) 
+
+[Ram Pump](https://github.com/AguaClara/ram_pump/wiki) 
+
+---
+
+## Inactive Subteams ## 
+
+### Apps and Algorithms ###
+
+### Going Global ###
+
+[Webmasters](https://github.com/AguaClara/aguaclaracornell/wiki) 
+
+### Research and Fabrication ###
+
+#### Dissolved Species Removal ####
+
+[2 Stage Coagulant Addition](https://github.com/AguaClara/2_stage_coag_addition/wiki) 
+
+[Dissolved Gas](https://github.com/AguaClara/Dissolved-Gas-DEPRECATED/wiki) 
+
+[Fluoride Auto](https://github.com/AguaClara/Fluoride-Auto/wiki)
+
+[Fluoride Gravity](https://github.com/AguaClara/Fluoride_Gravity-DEPRECATED/wiki) 
+
+[Humic Acid Removal](https://github.com/AguaClara/humic_acid/wiki) 
+
+[Activated Carbon](https://github.com/AguaClara/activated_carbon/wiki) 
+
+#### Particle Removal ####
+
+[1 L/s](1-LPS-DEPRECATED)
+
+[Coagulant Nanoparticle Attachment Rate Characterization (CNARC)](https://github.com/AguaClara/Coagulant_nanoparticle_attachment_rate_characterization-DEPRECATED/wiki)
+
+[Contact Chamber](https://github.com/AguaClara/contact_chamber-DEPRECATED/wiki) 
+
+[Filter Constrictions](https://github.com/AguaClara/filter-constrictions/wiki) 
+
+[High G Flocculation](https://github.com/AguaClara/high_g_flocculation-DEPRECATED/wiki) 
+
+[High Rate Sedimentation: Bottom Geometry](https://github.com/AguaClara/HRS-Bot-Geo-DEPRECATED/wiki) 
+
+[High Rate Sedimentation: Flow Recycle](https://github.com/AguaClara/HRS-Flow-Recycle-DEPRECATED/wiki) 
+
+[High Rate Sedimentation: Sedimentation](https://github.com/AguaClara/high_rate_sedimentation-DEPRECATED/wiki) 
+
+[Unit Process Analysis: pH](https://github.com/AguaClara/Floc_pH/wiki)
+
+[Unit Process Analysis: Coagulant Dose Response](https://github.com/AguaClara/coagulant_dose_response/wiki) 
+
+[StaRS Filtration Theory](https://github.com/AguaClara/filtration-theory/wiki) 
+
+#### Wastewater Treatment ####
+
+[Upflow Anaerobic Sludge Blanket (UASB)](https://github.com/AguaClara/UASB/wiki) 
+
+[String Digester](https://github.com/AguaClara/String-Digester/wiki) 
+
+#### Fabrication #####
+
+[High Flow Float Valve](https://github.com/AguaClara/float_valve/wiki) 
+
+[PF200](https://github.com/AguaClara/PF200/wiki) 
+
+[StaRS Fine](https://github.com/AguaClara/StaRSFine-DEPRECATED/wiki) 
