@@ -14,8 +14,8 @@
  | Monday, 10/26 | Monday Night Class: Mid-semester Symposiums	| [Symposium Template](https://docs.google.com/presentation/d/1T-bT_8ocPVT6dS67-PXiT2wyKScHrunTSpmPbuC6EKw/edit#slide=id.p6) | 
  | Friday, 10/30 |  | Feedback Form 2 Due, meet with your RA to discuss by 10/30 | 
  | Monday, 11/2 | Monday Night Class: The Confusing ProCoDa| |
- | Friday, 11/6 |  | Research Report 2 Due | 
  | Monday, 11/9 | Monday Night Class: NSF I-Corp Program  |  |
+ | Friday, 11/13 |  | Research Report 2 Due | 
  | Saturday, 11/14 | Beginning of Semi-finals - no Classes |  |  
  | Wednesday, 11/25 to Sunday, 11/29 | Thanksgiving Break- no Classes |  |  
  | Monday, 11/30 | Monday Night Class: Ohio State Neeting |  | 
