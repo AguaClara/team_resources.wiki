@@ -19,11 +19,10 @@
  | Saturday, 11/14 | Beginning of Semi-finals - no Classes |  |  
  | Wednesday, 11/25 to Sunday, 11/29 | Thanksgiving Break- no Classes |  |  
  | Monday, 11/30 | Monday Night Class: Ohio State Neeting |  | 
- | Wednesday, 12/02 |  | Third Report Due to Research Adviser by 11:59PM | 
- | Friday, 12/04 |  | Final Report Due by 11:59PM | 
  | Monday, 12/07 | Points Galore (talent show + ppt palooza) |  | 
- | Sunday, 12/10 |  | Final Presentations Due @ 11:59 PM | |
+ | Wednesday, 12/09 |  | Third Report Due to Research Adviser by 11:59PM | 
+ | Friday, 12/11 |  | Final Report Due by 11:59PM | 
  | Monday, 12/14 | Leadership Transition - Mandatory for all members |  | 
- | Friday, 12/15 |  | Final Research Report due to aguaclaragraders@gmail.com by 11:59PM| 
+ | Sunday, 12/15 |  | Final Presentations Due @ 11:59 PM | |
  | Friday, 12/15 |  | Cleanup Checklist - Must be completed with your RA | 
- | Friday, 12/15 |  | Presentation Critiques due at 11:59PM | 
+ | Monday, 12/21 |  | Presentation Critiques due at 11:59PM | 
