@@ -23,6 +23,6 @@
  | Wednesday, 12/09 |  | Third Report Due to Research Adviser by 11:59PM | 
  | Friday, 12/11 |  | Final Report Due by 11:59PM | 
  | Monday, 12/14 | Leadership Transition - Mandatory for all members |  | 
- | Sunday, 12/15 |  | Final Presentations Due @ 11:59 PM | |
- | Friday, 12/15 |  | Cleanup Checklist - Must be completed with your RA | 
+ | Tuesday, 12/15 |  | Final Presentations Due @ 11:59 PM | |
+ | Tuesday, 12/15 |  | Cleanup Checklist - Must be completed with your RA | 
  | Monday, 12/21 |  | Presentation Critiques due at 11:59PM | 
