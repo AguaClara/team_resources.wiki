@@ -82,7 +82,7 @@ Experiment Execution
 
 #### Particle Removal ####
 
-[1 L/s](1-LPS-DEPRECATED)
+[1 L/s](https://github.com/AguaClara/1-LPS-DEPRECATED/wiki) 
 
 [Coagulant Nanoparticle Attachment Rate Characterization (CNARC)](https://github.com/AguaClara/Coagulant_nanoparticle_attachment_rate_characterization-DEPRECATED/wiki)
 
