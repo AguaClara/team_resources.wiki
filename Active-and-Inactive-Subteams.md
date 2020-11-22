@@ -4,11 +4,11 @@ Below is the list of the currently active and inactive subteams.
 
 ### Apps and Algorithms ###
 
-AIDE: Onshape
+[AIDE: Onshape](https://github.com/AguaClara/aide/wiki)
 
 [AIDE: Featurescript](https://github.com/AguaClara/aide_featurescript/wiki)
 
-AIDE: Python
+[AIDE: Python](https://github.com/AguaClara/aide/wiki)
 
 [Floc Size and Count App (Floc App)](https://github.com/AguaClara/floc_app/wiki)
 
@@ -18,19 +18,19 @@ AIDE: Python
 
 [Plant Operations Smartphone Tracker (POST)](https://github.com/AguaClara/POST/wiki)
 
-Research IT
+[Research IT](https://github.com/AguaClara/aguaclara/wiki/About-the-Developers)
  
 ### Documentation ###
 
 [AC Textbook Updates](https://github.com/AguaClara/Textbook/wiki) 
 
-AguaClara for Dummies Development 
+[AguaClara for Dummies Development](https://github.com/AguaClara/AC_for_Dummies/wiki)
 
 Animation of Water Flowing Through the Plant 
 
 ### Expanding AguaClara ###
 
-AC Conference 
+[AC Conference](https://github.com/AguaClara/AC-conference/wiki)
 
 Grant Work 
 
@@ -48,7 +48,7 @@ Experiment Execution
 
 [Filtration Model](https://github.com/AguaClara/Filtration_Model/wiki) 
 
-PVC Loads and Forces (PLaF) 
+[PVC Loads and Forces (PLaF)](https://github.com/AguaClara/PLaF/wiki)
 
 [Sensor Development - Low Cost Turbidimeter](https://github.com/AguaClara/sensor_dev/wiki) 
 
