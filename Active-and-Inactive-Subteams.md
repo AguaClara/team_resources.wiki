@@ -1,4 +1,5 @@
-Below is the list of the currently active and inactive subteams. 
+Below is the list of the currently active and inactive subteams. Clicking on the subteam you are interested in learning more about will lead you to the description of the subteam with reports and presentations. 
+
 
 ## Fall 2020 ##
 
