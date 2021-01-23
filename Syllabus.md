@@ -1,6 +1,6 @@
  | Date | Class Topic | Research Work Due | 
  | ---- | ------ | ------ | 
- | Monday, 9/7 | Monday Night Class: Administrative Essentials, Team Reveal Kimball B11, 7:30 PM | [Review Challenges Doc](https://docs.google.com/document/d/1WgtwnkNqR79-obVlurci_6iWUQLn48m2wPhof4S8xNo/edit#heading=h.wj7tcphbik9j). Create Meeting Times with team members and RAs. | 
+ | Monday, 2/15 | Monday Night Class, 7:30 PM | [Review Challenges Doc]. Create Meeting Times with team members and RAs. | 
  | Friday, 9/11 |  | Complete the Zoom Links for regular subteam meetings  | 
  | Monday, 9/14 | Monday Night Class: Orientation + Team Bonding |  | 
  | Monday, 9/21 | Monday Night Class: Professional Development by Professional Development Chair! |  | 
