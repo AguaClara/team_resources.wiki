@@ -1,28 +1,24 @@
  | Date | Class Topic | Research Work Due | 
  | ---- | ------ | ------ | 
- | Monday, 2/15 | Monday Night Class, 7:30 PM |  | 
- | Friday, 9/11 |  | Complete the Zoom Links for regular subteam meetings  | 
- | Monday, 9/14 | Monday Night Class: Orientation + Team Bonding |  | 
- | Monday, 9/21 | Monday Night Class: Professional Development by Professional Development Chair! |  | 
- | Monday, 9/28 | Monday Night Class: How Water Flows Through a Plant + New Member Orientation |  | 
- | Monday, 10/5 | Monday Night Class: Talking with AguaClara Reach  |  | 
+ | Monday, 2/15 | Monday Night Class, 7:30 PM |  |
+ | Monday, 2/22 | Monday Night Class: Orientation + Community Event, 7:30 PM |  | 
+ | Monday, 3/1 | Monday Night Class: Monroe's Motivational Speech, 7:30 PM |  | 
+ | Monday, 3/8 | Monday Night Class: Guess the Subteam, 7:30 PM |  | 
+ | Monday, 3/15 | Monday Night Class: AguaClara Reach, 7:30 PM  |  | 
  | Friday, 10/9 |  | Subteam trainings are due! |  
 | Friday, 10/10 |  | [Research Report 1 Due](https://github.com/AguaClara/team_resources/blob/master/Report_Template_Fall2020.ipynb) (Abstract, Introduction, Literature Review, Previous Work, and Initial Results) | 
- | Monday, 10/12 | Monday Night Class: Zamorano University Forum |Meet with your RA to discuss by 3/16  | 
- | Monday, 10/14 | Cornell break - No Classes | | 
- | Monday, 10/19 | Monday Night Class: Presentations on new subteams| Feedback Form 1 Due (Before Feedback meeting)  | 
- | Monday, 10/26 | Monday Night Class: Mid-semester Symposiums	| [Symposium Template](https://docs.google.com/presentation/d/1T-bT_8ocPVT6dS67-PXiT2wyKScHrunTSpmPbuC6EKw/edit#slide=id.p6) | 
- | Friday, 10/30 |  | Feedback Form 2 Due, meet with your RA to discuss by 10/30 | 
- | Monday, 11/2 | Monday Night Class: The Confusing ProCoDa| |
- | Monday, 11/9 | Monday Night Class: NSF I-Corp Program  |  |
- | Friday, 11/13 |  | Research Report 2 Due | 
- | Saturday, 11/14 | Beginning of Semi-finals - no Classes |  |  
+ | Monday, 3/22 | Monday Night Class: Professional Development Panel, 7:30 PM |  | 
+ | Monday, 3/29 | Symposiums, 7:30 PM | [Symposium Template] | 
+ | Monday, 4/5 | Monday Night Class: Games + Community Event, 7:30 PM |  | 
+ | Monday, 4/12 | Monday Night Class: , 7:30 PM | |
+ | Monday, 4/19 | Monday Night Class: Feedback Session + Talent Show, 7:30 PM  |  |
+ | Monday, 4/26 | No Classes | | 
  | Wednesday, 11/25 to Sunday, 11/29 | Thanksgiving Break- no Classes |  |  
- | Monday, 11/30 | Monday Night Class: Ohio State Neeting |  | 
- | Monday, 12/07 | Points Galore (talent show + ppt palooza) |  | 
- | Wednesday, 12/09 |  | Third Report Due to Research Adviser by 11:59PM | 
- | Friday, 12/11 |  | Final Report Due by 11:59PM | 
- | Monday, 12/14 | Leadership Transition - Mandatory for all members |  | 
- | Tuesday, 12/15 |  | Final Presentations Due @ 11:59 PM | |
- | Tuesday, 12/15 |  | Cleanup Checklist - Must be completed with your RA | 
- | Monday, 12/21 |  | Presentation Critiques due at 11:59PM | 
+ | Monday, 5/3 | Monday Night Class: ACR Volunteering, 7:30 PM |  | 
+ | Monday, 5/10 | Leadership Transition |  | 
+ | Wednesday,  |  | Third Report Due to Research Adviser by 11:59PM | 
+ | Friday,  |  | Final Report Due by 11:59PM | 
+ | Monday,  | Leadership Transition - Mandatory for all members |  | 
+ | Tuesday,  |  | Final Presentations Due @ 11:59 PM | |
+ | Tuesday, |  | Cleanup Checklist - Must be completed with your RA | 
+ | Monday,  |  | Presentation Critiques due at 11:59PM | 
