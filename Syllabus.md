@@ -6,21 +6,18 @@
  | Monday, 3/8 | Monday Night Class: Guess the Subteam, 7:30 PM |  |
  | Tuesday, 3/9 to Wednesday, 3/10 | Wellness Days - No Classes |  |
  | Monday, 3/15 | Monday Night Class: AguaClara Reach, 7:30 PM  |  | 
- | Friday,  |  | Subteam trainings are due! |  
- | Friday,  |  | [Research Report 1 Due](https://github.com/AguaClara/team_resources/blob/master/Report_Template_Fall2020.ipynb) (Abstract, Introduction, Literature Review, Previous Work, and Initial Results) | 
+ | Friday, 3/19 |  | Research Report 1 Due | [Rubric] | 
  | Monday, 3/22 | Monday Night Class: Professional Development Panel, 7:30 PM |  | 
  | Monday, 3/29 | Symposiums, 7:30 PM | [Symposium Template] | 
  | Monday, 4/5 | Monday Night Class: Games + Community Event, 7:30 PM |  | 
  | Monday, 4/12 | Monday Night Class: , 7:30 PM | |
+ | Friday, 4/16 | | Research Report 2 Due | [Rubric] |
  | Monday, 4/19 | Monday Night Class: Feedback Session + Talent Show, 7:30 PM  |  |
  | Friday, 4/23 to Monday, 4/26 | Wellness Days - No Classes |  | 
  | Monday, 5/3 | Monday Night Class: ACR Volunteering, 7:30 PM |  | 
+ | Friday 5/7 |  | Research Report 3 Due | [Rubric] |
  | Monday, 5/10 | Leadership Transition |  | 
- | Wednesday,  |  | Third Report Due to Research Adviser by 11:59PM | 
- | Friday,  |  | Final Report Due by 11:59PM | 
- | Monday,  | Leadership Transition - Mandatory for all members |  | 
- | Tuesday,  |  | Final Presentations Due @ 11:59 PM |  |
- | Tuesday, |  | Cleanup Checklist - Must be completed with your RA | 
- | Monday,  |  | Presentation Critiques due at 11:59PM | 
+ | Wednesday, 5/11 |  | Final Report Due | [Rubric] |
+ | Friday, 5/14 |  | Final Presentations Due | [Rubric] |
  | Saturday, 5/15 to Tuesday, 5/18 | Study Period |
  | Wednesday, 5/19 to Tuesday, 5/25 | Final Exams |  |
