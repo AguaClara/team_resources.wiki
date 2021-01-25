@@ -14,7 +14,6 @@
  | Monday, 4/12 | Monday Night Class: , 7:30 PM | |
  | Monday, 4/19 | Monday Night Class: Feedback Session + Talent Show, 7:30 PM  |  |
  | Friday, 4/23 to Monday, 4/26 | Wellness Days - No Classes |  | 
- | Wednesday, 11/25 to Sunday, 11/29 | Thanksgiving Break- no Classes |  |  
  | Monday, 5/3 | Monday Night Class: ACR Volunteering, 7:30 PM |  | 
  | Monday, 5/10 | Leadership Transition |  | 
  | Wednesday,  |  | Third Report Due to Research Adviser by 11:59PM | 
