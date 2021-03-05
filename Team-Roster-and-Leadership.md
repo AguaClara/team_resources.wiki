@@ -79,7 +79,6 @@
 | Nayal Zaidi | nz62 | String Digester |
 | Ben Lorence | brl73 | Textbook |
 | Lainey Reed | ekr42 | Textbook |
-| Ahad Ishfaq | ai274 | UASB |
 | Emily Wood | ew465 | UASB |
 | Erica Ruan | er439 | UASB |
 | Katrina Chen  | kc778 | UASB |
