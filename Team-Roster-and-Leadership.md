@@ -24,36 +24,41 @@
 | Christopher Chan | cmc455 | Activated Carbon |
 | Nathan Catoera | nlc63 | Activated Carbon |
 | Samantha Wang | mw842 | Activated Carbon |
-| Ashley Zeng | az342 | AIDE FeatureScript |
 | **Maitreyi Chatterjee** | **mc2259** | **AIDE Featurescript** |
+| Ashley Zeng | az342 | AIDE FeatureScript |
 | Matthew Yang | msy35 | AIDE FeatureScript |
-| Crystal Shi | cys37 | AIDE Onshape |
 | **Paul Rozzi** | **pgr38** | **AIDE Onshape** |
-| David Chen | dc854 | AIDE Python |
+| Crystal Shi | cys37 | AIDE Onshape |
+| Sinahy Fragoso-De la Paz | sf435 | AIDE Onshape |
 | **Jeffrey Shen** | **jcs528** | **AIDE Python** |
+| David Chen | dc854 | AIDE Python |
 | Qingyang Ren  | qr23 | AIDE Python |
 | Radha Patel | rdp89 | AIDE Python |
-| Aarushi Singh | as2585 | Floc App |
 | **Luke Bowsher** | **lcb98** | **Floc App** |
+| Aarushi Singh | as2585 | Floc App |
+| Ethan Stanley | ehs86 | Floc App |
 | Joseph S. Nocua  | jsn74 | Humic Acid Removal |
 | Kaleigh Soucy | krs258 | Humic Acid Removal |
 | Malini Balachandran | mvb37 | Humic Acid Removal |
-| Adam Kulaczkowski | apk73 | Investments |
 | **Alice Kim** | **ajk258** | **Investments** |
+| Adam Kulaczkowski | apk73 | Investments |
 | Eric Miao | em648 | Investments |
 | Keikei De Maqua | yad6 | Investments |
+| Alan Jiang | aj629 | Onshape Fluid Simulation |
 | Julia Ahrens | jta44 | Onshape Fluid Simulation |
 | Rachael Mends | rem367 | Onshape Fluid Simulation |
 | Lynn Shin | ms3244 | PF200 |
 | Melissa Louie | ml897 | PF200 |
 | Sandra Cangelosi | sc2749 | PF200 |
 | Son-Jay Lake | svl24 | PF200 |
-| Lawrence Xing | LX246 | POST |
+| **Will Gao** | **wg253** | **POST** |
+| Emily Hur | esh76 | POST |
+| Lawrence Xing | lx246 | POST |
 | Shirley Ren | sjr255 | POST |
 | Tina Ou | to98 | POST |
-| **Will Gao** | **wg253** | **POST** |
-| Adrian Ramirez | ar983 | Public Relations |
 | **Kimberly Garcia** | **kjg85** | **Public Relations** |
+| Adrian Ramirez | ar983 | Public Relations |
+| Carl Chen | cc2395 | Public Relations |
 | Maxine Mangubat | mnm77 | Public Relations |
 | Meher Bhatia | mb2479 | Public Relations |
 | Michaela Murphy | msm366 | Public Relations |
@@ -63,12 +68,21 @@
 | Payton Hunter | prh64 | Ram Pump |
 | **Annabel Lin** | **all273** | **Research IT** |
 | Arianna Curillo | asc327 | Research IT |
+| Vaishnavi Vinodhkanna | vv92 | Research IT |
+| Janice Lee | jl2838 | Sensor Development |
+| Mahi Narayanan Nair | mfn37 | Sensor Development |
+| Dhruv Misra | dm668 | STARS Filtration Theory |
+| Isabelle Breedveld | ikb22 | STARS Filtration Theory |
+| Rachel Lai | rml267 | STARS Filtration Theory |
 | Jing-Shan Hsu | jh2226 | String Digester |
 | Maya Shanti | ms2664 | String Digester |
 | Nayal Zaidi | nz62 | String Digester |
+| Ben Lorence | brl73 | Textbook |
 | Lainey Reed | ekr42 | Textbook |
 | Ahad Ishfaq | ai274 | UASB |
 | Emily Wood | ew465 | UASB |
+| Erica Ruan | er439 | UASB |
 | Katrina Chen  | kc778 | UASB |
+| Mohamed Aden | mya27 | UASB |
 
 Note: bolded names indicate sub-team lead.
