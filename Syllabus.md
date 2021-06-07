@@ -1,3 +1,5 @@
+ # Spring 2021
+
  | Date | Class Topic | Research Work Due | 
  | ---- | ------ | ------ | 
  | Monday, 2/15 | Monday Night Class, 7:30 PM |  |
