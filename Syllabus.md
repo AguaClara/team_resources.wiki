@@ -2,7 +2,7 @@
 
  | Date | Work Due | 
  | ---- | ------ |
- | Wednesday, 7/14 | Research Report 1 Due | [Rubric] | 
+ | Wednesday, 7/14 | Research Report Due | [Rubric] | 
  | Friday, 7/16 | Symposiums, 3 pm | [Symposium Template] | 
  | Wednesday, 8/11 | Final Report Due | [Rubric] |
  | Friday, 8/13 | Final Presentations, 3 pm | [Rubric] |
