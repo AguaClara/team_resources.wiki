@@ -1,4 +1,13 @@
- # Spring 2021
+# Summer 2021
+
+ | Date | Class Topic | Research Work Due | 
+ | ---- | ------ | ------ |
+ | Wednesday, 7/14 |  | Research Report 1 Due | [Rubric] | 
+ | Friday, 7/16 | Symposiums, 3 pm | | [Symposium Template] | 
+ | Wednesday, 8/11 |  | Final Report Due | [Rubric] |
+ | Friday, 8/13 |  | Final Presentations, 3 pm | [Rubric] |
+ 
+# Spring 2021
 
  | Date | Class Topic | Research Work Due | 
  | ---- | ------ | ------ | 
