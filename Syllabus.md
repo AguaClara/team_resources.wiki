@@ -1,3 +1,29 @@
+# Fall 2021
+
+ | Date | Class Topic | Research Work Due | 
+ | ---- | ------ | ------ | 
+ | Monday, 9/13 | Monday Night Class: Team Reveal, 7:30 PM |  |
+ | Monday, 9/20 | Monday Night Class: Theme + Community Event, 7:30 PM |  | 
+ | Monday, 9/27 | Monday Night Class, 7:30 PM |  | 
+ | Monday, 10/1 | Project Team Add/Drop Deadline |  | 
+ | Monday, 10/4 | Monday Night Class, 7:30 PM |  |
+ | Saturday, 10/9 to Tuesday, 10/12 | Fall Break - No Classes |  |
+ | Monday, 10/18 | Monday Night Class, 7:30 PM  |  | 
+ | Friday, 10/22 |  | Research Report 1 Due | [Rubric] | 
+ | Monday, 10/25 | Mid-Semester Symposiums, 7:30 PM | [Symposium Template] | 
+ | Monday, 11/1 | Monday Night Class, 7:30 PM |  | 
+ | Monday, 11/8 | Monday Night Class, 7:30 PM |  | 
+ | Friday, 11/12 | | Research Report 2 Due | [Rubric] |
+ | Monday, 11/15 | Monday Night Class, 7:30 PM | |
+ | Monday, 11/22 | Monday Night Class, 7:30 PM  |  |
+ | Wednesday, 11/24 to Sunday, 11/29 | Thanksgiving Break - No Classes |  |
+ | Monday, 11/29 | Monday Night Class, 7:30 PM |  | 
+ | Friday 12/3 |  | Research Report 3 Due | [Rubric] |
+ | Monday, 12/6 | Leadership Transition |  | 
+ | Tuesday, 12/7 |  | Final Report/Final Presentations Due | [Rubric] |
+ | Wednesday, 12/8 to Friday, 12/10 | Study Period |
+ | Saturday, 12/11 to Saturday, 12/18 | Final Exams |  |
+
 # Summer 2021
 
  | Date | Work Due | 
