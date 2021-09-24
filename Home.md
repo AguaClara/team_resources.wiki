@@ -2,7 +2,7 @@
 
 You'll be able to find important documents like the [[Syllabus]] and [[Team Roster and Leadership]] here.
 
-[Team challenges for Spring 2021](https://drive.google.com/file/d/1O4kGqB0KksRuWLDv2AuUdpdXknZBGJuz/view?usp=sharing)
+[Team challenges for Fall 2021](https://docs.google.com/document/d/1-oAAOxUyMQj56l46WEA1cbzqiCCVIeqe4-Z7QBagwHk/edit#)
 
 [Template for reports](https://colab.research.google.com/github/AguaClara/team_resources/blob/master/Report_Template_Spring2020.ipynb)
 
