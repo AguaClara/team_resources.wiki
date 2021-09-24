@@ -10,7 +10,7 @@
  | Saturday, 10/9 to Tuesday, 10/12 | Fall Break - No Classes |  |
  | Monday, 10/18 | Monday Night Class, 7:30 PM  |  | 
  | Friday, 10/22 |  | Research Report 1 Due | [Rubric] | 
- | Monday, 10/25 | Mid-Semester Symposiums, 7:30 PM | [Symposium Template] | 
+ | Monday, 10/25 | Mid-Semester Symposiums, 7:30 PM |  | 
  | Monday, 11/1 | Monday Night Class, 7:30 PM |  | 
  | Monday, 11/8 | Monday Night Class, 7:30 PM |  | 
  | Friday, 11/12 | | Research Report 2 Due | [Rubric] |
