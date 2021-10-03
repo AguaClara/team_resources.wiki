@@ -10,7 +10,7 @@
 | Sandra Cangelosi | sc2749 | Fabrication RA |
 | Eric Miao | em648 | Going Global RA  |
 | Jena Rozanski | jmr485 | Lab RA & MNC Chair |
-| Kimberley Garcia | kjg85 | Community Chair |
+| Kimberly Garcia | kjg85 | Community Chair |
 | Matthew Yang | msy35 | Community Chair |
 | Kaleigh Soucy | krs258 | Professional Development Chair |
 | Michaela Murphy | msm366 | Recruitment Chair |
@@ -28,11 +28,9 @@
 | **Maitreyi Chatterjee** | **mc2259** | **AIDE Featurescript** |
 | Ashley Zeng | az342 | AIDE FeatureScript |
 | Matthew Yang | msy35 | AIDE FeatureScript |
-| **Paul Rozzi** | **pgr38** | **AIDE Onshape** |
-| Crystal Shi | cys37 | AIDE Onshape |
+| **Crystal Shi** | **cys37** | **AIDE Onshape** |
 | Sinahy Fragoso-De la Paz | sf435 | AIDE Onshape |
-| **Jeffrey Shen** | **jcs528** | **AIDE Python** |
-| David Chen | dc854 | AIDE Python |
+| **David Chen** | **dc854** | **AIDE Python** |
 | Qingyang Ren  | qr23 | AIDE Python |
 | Radha Patel | rdp89 | AIDE Python |
 | **Luke Bowsher** | **lcb98** | **Floc App** |
@@ -43,7 +41,6 @@
 | Malini Balachandran | mvb37 | Humic Acid Removal |
 | **Alice Kim** | **ajk258** | **Investments** |
 | Adam Kulaczkowski | apk73 | Investments |
-| Eric Miao | em648 | Investments |
 | Keikei De Maqua | yad6 | Investments |
 | Alan Jiang | aj629 | Onshape Fluid Simulation |
 | Julia Ahrens | jta44 | Onshape Fluid Simulation |
