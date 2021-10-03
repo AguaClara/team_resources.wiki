@@ -8,7 +8,7 @@
 | Ada Lian | al894 | Wastewater RA |
 | Malini Balachandran | mvb37 | Particle Removal & Dissolved Species RA|
 | Sandra Cangelosi | sc2749 | Fabrication RA |
-| Eric Miao | cj369 | Going Global RA  |
+| Eric Miao | em648 | Going Global RA  |
 | Jena Rozanski | jmr485 | Lab RA & MNC Chair |
 | Kimberley Garcia | kjg85 | Community Chair |
 | Matthew Yang | msy35 | Community Chair |
