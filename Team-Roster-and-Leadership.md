@@ -1,21 +1,22 @@
 | Name            | NetID  | Position             |
 | --------------- | ------ | -------------------- |
-| Saul Bernaber | sb883 | Team Lead |
 | Alice Zhao | az297 | Team Lead |
+| Gaby Sibel | gvs27 | Team Lead |
 | Joseph Yoon | sy555 | Team Lead |
 | Natalie Isak | ngi2 | Apps & Algorithms - CS RA |
-| Oliver Leung | oal22 | Apps & Algorithms - AIDE RA |
-| Ada Lian | al894 | Particle Removal & Dissolved Species RA |
-| Gaby Sibel | gvs27 | Wastewater RA & Monday Night Class Chair |
-| Whitney Denison | wwd23 | Fabrication RA |
-| Hannah Si | hs649 | Documentation RA |
-| Cindy Jin | cj369 | Going Global RA & Apparel Chair |
+| Jeff Shen | jcs528 | Apps & Algorithms - AIDE RA |
+| Ada Lian | al894 | Wastewater RA |
+| Malini Balachandran | mvb37 | Particle Removal & Dissolved Species RA|
+| Sandra Cangelosi | sc2749 | Fabrication RA |
+| Eric Miao | cj369 | Going Global RA  |
+| Jena Rozanski | jmr485 | Lab RA & MNC Chair |
+| Kimberley Garcia | kjg85 | Community Chair |
+| Matthew Yang | msy35 | Community Chair |
 | Kaleigh Soucy | krs258 | Professional Development Chair |
-| Jena Rozanski | jmr485 | Community Chair |
-| Michaela Murphy | msm366 | Community Chair |
-| Sneha Nagarajan | sn583 | Recruitment Chair |
-| Kelly Ly | kl883 | Recruitment Chair |
-| Candela Lencina | cl922| Webmaster |
+| Michaela Murphy | msm366 | Recruitment Chair |
+| Joseph Nocua | jsn74 | Recruitment Chair |
+| Kelly Ly | kl883 | Diversity and Inclusion Chair |
+| Amber Hsu | jh2226 | Webmaster |
 
 <br> </br>
 
