@@ -72,12 +72,10 @@
 | Dhruv Misra | dm668 | STARS Filtration Theory |
 | Isabelle Breedveld | ikb22 | STARS Filtration Theory |
 | Rachel Lai | rml267 | STARS Filtration Theory |
-| Jing-Shan Hsu | jh2226 | String Digester |
+| Amber Hsu | jh2226 | String Digester |
 | Maya Shanti | ms2664 | String Digester |
-| Nayal Zaidi | nz62 | String Digester |
 | Ben Lorence | brl73 | Textbook |
 | Lainey Reed | ekr42 | Textbook |
-| Emily Wood | ew465 | UASB |
 | Erica Ruan | er439 | UASB |
 | Katrina Chen  | kc778 | UASB |
 | Mohamed Aden | mya27 | UASB |
