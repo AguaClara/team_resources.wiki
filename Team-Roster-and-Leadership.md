@@ -1,21 +1,19 @@
 | Name            | NetID  | Position             |
 | --------------- | ------ | -------------------- |
-| Alice Zhao | az297 | Team Lead |
+| Joseph Nocua | jsn74 | Team Lead |
 | Gaby Sibel | gvs27 | Team Lead |
-| Joseph Yoon | sy555 | Team Lead |
+| Samantha Wang | mw842 | Team Lead |
 | Natalie Isak | ngi2 | Apps & Algorithms - CS RA |
 | Jeff Shen | jcs528 | Apps & Algorithms - AIDE RA |
-| Ada Lian | al894 | Wastewater RA |
+| Maya Shanti | ms2664 | Wastewater RA |
 | Malini Balachandran | mvb37 | Particle Removal & Dissolved Species RA|
-| Sandra Cangelosi | sc2749 | Fabrication RA |
-| Eric Miao | em648 | Going Global RA  |
-| Jena Rozanski | jmr485 | Lab RA & MNC Chair |
-| Kimberly Garcia | kjg85 | Community Chair |
-| Matthew Yang | msy35 | Community Chair |
-| Kaleigh Soucy | krs258 | Professional Development Chair |
-| Michaela Murphy | msm366 | Recruitment Chair |
-| Joseph Nocua | jsn74 | Recruitment Chair |
-| Kelly Ly | kl883 | Diversity and Inclusion Chair |
+| Joseph Yoon | sy555 | Fabrication RA |
+| Meher Bhatia | mb2479 | Going Global RA  |
+| Katrina Chen | kc778 | Lab RA & Recruitment Chair |
+| Sinahy Fragoso-De la Paz | sf435 | Recruitment Chair |
+| Michaela Murphy | msm366 | Community Chair |
+| Jena Rozanski | jmr485 | Community Chair |
+| Alice Zhao | az297 | Professional Development Chair |
 | Amber Hsu | jh2226 | Webmaster |
 
 <br> </br>
