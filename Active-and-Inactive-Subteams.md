@@ -1,7 +1,41 @@
 Below is the list of the currently active and inactive subteams. Clicking on the subteam you are interested in learning more about will lead you to the description of the subteam with reports and presentations. 
 
 
-## Fall 2020 ##
+## Spring 2024 ##
+
+### Apps and Algorithms ###
+
+[Floc Size and Count App (Floc App)](https://github.com/AguaClara/floc_app/wiki)
+
+[Plant Operations Smartphone Tracker (POST)](https://github.com/AguaClara/POST/wiki)
+
+### Going Global ###
+
+AguaClara Connections 
+
+[Investments](https://github.com/AguaClara/investments/wiki)
+
+[Public Relations](https://github.com/AguaClara/public_relations/wiki) 
+
+### Research and Fabrication ###
+
+Experiment Execution 
+
+[Ram Pump](https://github.com/AguaClara/ram_pump/wiki) 
+
+[Dissolved Organic Matter](https://github.com/AguaClara/Dissolved-Organic-Matter)
+
+[Floc Filtration](https://github.com/AguaClara/Floc-Filtration)
+
+[Plantita](https://github.com/AguaClara/PF200)
+
+### Wastewater Treatment ###
+
+[Membrane Bio Film Reactor](https://github.com/AguaClara/Biomembrane-Reactor)
+
+---
+
+## Inactive Subteams ## 
 
 ### Apps and Algorithms ###
 
@@ -11,61 +45,23 @@ Below is the list of the currently active and inactive subteams. Clicking on the
 
 [AIDE: Python](https://github.com/AguaClara/aide/wiki)
 
-[Floc Size and Count App (Floc App)](https://github.com/AguaClara/floc_app/wiki)
-
 [Horizontal Filtration (HorFi)](https://github.com/AguaClara/horizontal_filtration-DEPRECATED/wiki)
 
 [Onshape Fluid Simulation](https://github.com/AguaClara/Onshape_Fluid_Simulation/wiki)
 
-[Plant Operations Smartphone Tracker (POST)](https://github.com/AguaClara/POST/wiki)
-
 [Research IT](https://github.com/AguaClara/aguaclara/wiki/About-the-Developers)
- 
-### Documentation ###
-
-[AC Textbook Updates](https://github.com/AguaClara/Textbook/wiki) 
-
-[AguaClara for Dummies Development](https://github.com/AguaClara/AC_for_Dummies/wiki)
-
-Animation of Water Flowing Through the Plant 
-
-### Expanding AguaClara ###
-
-[AC Conference](https://github.com/AguaClara/AC-conference/wiki)
-
-Grant Work 
-
-### Going Global ###
-
-AguaClara Connections 
-
-[Investments and Grants](https://github.com/AguaClara/investments/wiki)
-
-[Public Relations](https://github.com/AguaClara/public_relations/wiki) 
-
-### Research and Fabrication ###
-
-Experiment Execution 
-
-[Filtration Model](https://github.com/AguaClara/Filtration_Model/wiki) 
-
-[PVC Loads and Forces (PLaF)](https://github.com/AguaClara/PLaF/wiki)
-
-[Sensor Development - Low Cost Turbidimeter](https://github.com/AguaClara/sensor_dev/wiki) 
-
-[Ram Pump](https://github.com/AguaClara/ram_pump/wiki) 
-
----
-
-## Inactive Subteams ## 
-
-### Apps and Algorithms ###
 
 ### Going Global ###
 
 [Webmasters](https://github.com/AguaClara/aguaclaracornell/wiki) 
 
 ### Research and Fabrication ###
+
+[Filtration Model](https://github.com/AguaClara/Filtration_Model/wiki) 
+
+[PVC Loads and Forces (PLaF)](https://github.com/AguaClara/PLaF/wiki)
+
+[Sensor Development - Low Cost Turbidimeter](https://github.com/AguaClara/sensor_dev/wiki) 
 
 #### Dissolved Species Removal ####
 
@@ -118,3 +114,17 @@ Experiment Execution
 [PF200](https://github.com/AguaClara/PF200/wiki) 
 
 [StaRS Fine](https://github.com/AguaClara/StaRSFine-DEPRECATED/wiki) 
+
+### Documentation ###
+
+[AC Textbook Updates](https://github.com/AguaClara/Textbook/wiki) 
+
+[AguaClara for Dummies Development](https://github.com/AguaClara/AC_for_Dummies/wiki)
+
+Animation of Water Flowing Through the Plant 
+
+### Expanding AguaClara ###
+
+[AC Conference](https://github.com/AguaClara/AC-conference/wiki)
+
+Grant Work 
