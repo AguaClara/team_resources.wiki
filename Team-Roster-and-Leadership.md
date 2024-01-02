@@ -1,20 +1,18 @@
 | Name            | NetID  | Position             |
 | --------------- | ------ | -------------------- |
-| Joseph Nocua | jsn74 | Team Lead |
-| Gaby Sibel | gvs27 | Team Lead |
-| Samantha Wang | mw842 | Team Lead |
-| Natalie Isak | ngi2 | Apps & Algorithms - CS RA |
-| Jeff Shen | jcs528 | Apps & Algorithms - AIDE RA |
-| Maya Shanti | ms2664 | Wastewater RA |
-| Malini Balachandran | mvb37 | Particle Removal & Dissolved Species RA|
-| Joseph Yoon | sy555 | Fabrication RA |
-| Meher Bhatia | mb2479 | Going Global RA  |
-| Katrina Chen | kc778 | Lab RA & Recruitment Chair |
-| Sinahy Fragoso-De la Paz | sf435 | Recruitment Chair |
-| Michaela Murphy | msm366 | Community Chair |
-| Jena Rozanski | jmr485 | Community Chair |
-| Alice Zhao | az297 | Professional Development Chair |
-| Amber Hsu | jh2226 | Webmaster |
+| Isabel Crovella | isc25 | Team Lead |
+| Sarah Bae | ssb238 | Team Lead |
+| Arron Chang | mw842 | Team Lead |
+| Ashwin Char | akc95 | Apps & Algorithms - POST and Floc App RA |
+| Camden Wehrle | cw566 | Wastewater/GG - MBFR and PR RA |
+| Zachary Kwon | zk49 | Drinking Water/GG - DOM and Investments RA |
+| Katie Lee | kjl84 | Fabrication 1 - Floc Filtration and Ram Pump RA |
+| Elizabeth Bunker | elb248 | Fabrication 2 - Plantita RA |
+| Ian Lillie | iml34 | New Member Education & Recruitment Chair |
+| Ruby Pascual | rp554 | Recruitment Chair |
+| Diya Tanwar | dt422 | Monday Night Class Chair |
+| Erica Ruan | er439 | Community Chair |
+| Dora Weng | cw749 | Webmaster |
 
 <br> </br>
 
