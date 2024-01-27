@@ -29,9 +29,13 @@ Experiment Execution
 
 [Plantita](https://github.com/AguaClara/PF200)
 
+[Coagulant Dosing]()
+
 ### Wastewater Treatment ###
 
 [Membrane Bio Film Reactor](https://github.com/AguaClara/Biomembrane-Reactor)
+
+[Upflow Anaerobic Sludge Blanket (UASB)](https://github.com/AguaClara/UASB/wiki) 
 
 ---
 
@@ -102,8 +106,6 @@ Experiment Execution
 [StaRS Filtration Theory](https://github.com/AguaClara/filtration-theory/wiki) 
 
 #### Wastewater Treatment ####
-
-[Upflow Anaerobic Sludge Blanket (UASB)](https://github.com/AguaClara/UASB/wiki) 
 
 [String Digester](https://github.com/AguaClara/String-Digester/wiki) 
 
