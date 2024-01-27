@@ -11,15 +11,11 @@ Below is the list of the currently active and inactive subteams. Clicking on the
 
 ### Going Global ###
 
-AguaClara Connections 
-
 [Investments](https://github.com/AguaClara/investments/wiki)
 
 [Public Relations](https://github.com/AguaClara/public_relations/wiki) 
 
 ### Research and Fabrication ###
-
-Experiment Execution 
 
 [Ram Pump](https://github.com/AguaClara/ram_pump/wiki) 
 
